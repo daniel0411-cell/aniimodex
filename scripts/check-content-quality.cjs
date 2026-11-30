@@ -101,7 +101,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
   const { sourceById } = load('data/sources.ts');
   for (const [slug, id] of [['aniimo-mobile', 'aniimo-steam-dev-dispatch-1-2026-10-01'], ['what-is-aniimo', 'aniimo-steam-4126040']]) assert(read(`guide/${slug}`).includes(sourceById.get(id).url));
   const rewards = read('guide/aniimo-pre-registration');
-  assert(rewards.includes('2026-11-02'));
+  assert(rewards.includes('2026-11-30'));
   assert(rewards.includes('2026-09-26'));
   assert(!rewards.includes('Last official-source check: September 29'));
   assert(!rewards.includes('website currently shows'));

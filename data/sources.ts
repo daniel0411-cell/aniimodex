@@ -13,6 +13,35 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-s2-preview-2026-11-30',
+    url: 'https://www.aniimo.com/newslist/detail/100342',
+    title: 'S2 Echoes of the Singing Sea — November 27 announcement and linked preview',
+    accessedAt: '2026-11-30',
+    evidence: 'Read announcement and all five linked reservation-page tabs in background browser November 30. December 10 S2 date; preview names 69 new Aniimo, Tempestra, event-limited Frostwingel/Conchkid/Prismana Malevsera, four regions and three story chapters, new Egg Heist maps/collectibles/challenges, Starfrost Wishes and Starfrost Carols. Promotional present tense is not November 30 live availability. No full roster, skill data, unlock gates, carryover table, event dates or crop formulas established; named rewards are not all registration grants.',
+  },
+  {
+    id: 'aniimo-s2-registration-2026-11-30',
+    url: 'https://www.aniimo.com/en/version-reservation?activity_entry_source=official',
+    title: 'Official S2 reservation — Event Rules observed November 30',
+    accessedAt: '2026-11-30',
+    evidence: 'Opened Event Rules in browser. Register November 27 through December 10 14:00 UTC+8; rewards to chosen character after update; individual mail expires after 7 days. No-character users must create and claim by January 21 2027 UTC+8; distribution December 10 19:00 through January 21 14:00 UTC+8, may be delayed. These are global instants, not local server reset times. No account registration or delivery test, precise maintenance end, character transfer rule or item list inferred from separate Second Beta Rewards artwork.',
+  },
+  {
+    id: 'aniimo-s1-closeout-2026-11-30',
+    url: 'https://www.aniimo.com/newslist/detail/100312',
+    title: 'November 26 update — S1 closeout deadlines rechecked November 30',
+    accessedAt: '2026-11-30',
+    evidence: 'Reread rendered November 23 notice in browser. Carnival December 1 12:00, Home exchange December 2 03:59, Team Mode specified collectible rates +100% until December 9 23:59 on each server. Gracewing deadline is one global instant December 10 20:00 UTC0 / 16:00 UTC-4 / December 11 04:00 UTC+8. Fantasy Resonance separately ends December 17 03:59 server-local. Source remains announcement, not live-client verification; no prices, stock or guaranteed missing item.',
+  },
+  {
+    id: 'aniimo-part-two-closeout-2026-11-30',
+    url: 'https://www.aniimo.com/newslist/detail/100244',
+    title: 'Part 2 — final rotation, photo phases and Handbook closeout',
+    accessedAt: '2026-11-30',
+    evidence: 'Read Vein Abundance and subsequent sections in browser November 30. Four-form November 30 04:00–December 7 03:59 return to respective regions; no explicit replay of every concentrated spawn or repeated weekend counter. Photo/ecology end December 4 03:59 per server; Glamour Star phase3 December 4 04:00–December 11 03:59 per server, StudentII, themes announced on opening, repeated entries but each reward once. Tidal Treasures 14-day cumulative login ends December10 03:59 server-local, no catch-up mechanic established. Companion Handbook December9 23:59 UTC0 /19:59 UTC-4 /December10 07:59 UTC+8 is one global instant; distinguish free/paid editions. No new targets, carryover or current client panels verified.',
+  },
+
+  {
     id: 'aniimo-november-27-event-timing',
     url: 'https://www.aniimo.com/newslist/detail/100312',
     title: 'Carnival and Home Shop timing — November 23 notice, rechecked November 27',

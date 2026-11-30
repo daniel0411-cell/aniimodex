@@ -1,0 +1,596 @@
+[
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-pre-registration-en-diagram.webp",
+    "h1": "Aniimo S2 Pre-Registration: Deadline, Character & Mail Rewards",
+    "path": "/en/guide/aniimo-pre-registration/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-dev-dispatch-roadmap-en-diagram.webp",
+    "h1": "Aniimo S2 Preview & Roadmap: December 10 Preparation",
+    "path": "/en/guide/aniimo-dev-dispatch-roadmap/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-prismana-event-tracker-en-diagram.webp",
+    "h1": "Aniimo Dash, Prismana Snapshots & Event Schedule",
+    "path": "/en/guide/aniimo-prismana-event-tracker/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-egg-heist-en-diagram.webp",
+    "h1": "Aniimo Egg Heist: Fair PVP vs PVE / Chaos",
+    "path": "/en/guide/aniimo-egg-heist/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-rv-homeland-guide-en-diagram.webp",
+    "h1": "Aniimo Home: Magical Wonder Night Entry & Season Changes",
+    "path": "/en/guide/aniimo-rv-homeland-guide/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-harvest-gathering-farm-guide-en-diagram.webp",
+    "h1": "Aniimo Harvest Gathering: Historical Schedule & Current Home Guide",
+    "path": "/en/guide/aniimo-harvest-gathering-farm-guide/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-official-aniimo-dex-status-en-diagram.webp",
+    "h1": "AniimoDex Coverage: Available Answers and Data Limits",
+    "path": "/en/guide/official-aniimo-dex-status/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/spending-en-diagram.webp",
+    "h1": "Is Aniimo Free to Play? Purchases and Rewards",
+    "path": "/en/guide/is-aniimo-free-to-play/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-launch-checklist-known-issues-en-diagram.webp",
+    "h1": "Aniimo Known Issues, November Fixes & Whirlbite Reset",
+    "path": "/en/guide/aniimo-launch-checklist-known-issues/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-pre-registration-zh-Hans-diagram.webp",
+    "h1": "伊莫S2预约：截止时间、角色选择与邮件领奖",
+    "path": "/zh-Hans/guide/aniimo-pre-registration/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-dev-dispatch-roadmap-zh-Hans-diagram.webp",
+    "h1": "伊莫S2预告与路线图：12月10日前准备清单",
+    "path": "/zh-Hans/guide/aniimo-dev-dispatch-roadmap/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-prismana-event-tracker-zh-Hans-diagram.webp",
+    "h1": "伊莫活动：Aniimo Dash、Prismana Snapshots 与排期",
+    "path": "/zh-Hans/guide/aniimo-prismana-event-tracker/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-egg-heist-zh-Hans-diagram.webp",
+    "h1": "伊莫 Egg Heist：公平 PVP 与 PVE／Chaos 怎么选",
+    "path": "/zh-Hans/guide/aniimo-egg-heist/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-rv-homeland-guide-zh-Hans-diagram.webp",
+    "h1": "伊莫家园：Magical Wonder Night 入口与换季清单",
+    "path": "/zh-Hans/guide/aniimo-rv-homeland-guide/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-harvest-gathering-farm-guide-zh-Hans-diagram.webp",
+    "h1": "伊莫丰收聚会：历史排期与当前家园指南",
+    "path": "/zh-Hans/guide/aniimo-harvest-gathering-farm-guide/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-official-aniimo-dex-status-zh-Hans-diagram.webp",
+    "h1": "AniimoDex 资料覆盖：可用答案与数据边界",
+    "path": "/zh-Hans/guide/official-aniimo-dex-status/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/spending-zh-Hans-diagram.webp",
+    "h1": "Aniimo 伊莫是免费游戏吗？内购与奖励说明",
+    "path": "/zh-Hans/guide/is-aniimo-free-to-play/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-launch-checklist-known-issues-zh-Hans-diagram.webp",
+    "h1": "伊莫近期修复、已知问题与 Whirlbite 重置",
+    "path": "/zh-Hans/guide/aniimo-launch-checklist-known-issues/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-pre-registration-zh-Hant-diagram.webp",
+    "h1": "伊莫S2預約：截止時間、角色選擇與郵件領獎",
+    "path": "/zh-Hant/guide/aniimo-pre-registration/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-dev-dispatch-roadmap-zh-Hant-diagram.webp",
+    "h1": "伊莫S2預告與路線圖：12月10日前準備清單",
+    "path": "/zh-Hant/guide/aniimo-dev-dispatch-roadmap/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-prismana-event-tracker-zh-Hant-diagram.webp",
+    "h1": "伊莫活動：Aniimo Dash、Prismana Snapshots 與排期",
+    "path": "/zh-Hant/guide/aniimo-prismana-event-tracker/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-egg-heist-zh-Hant-diagram.webp",
+    "h1": "伊莫 Egg Heist：公平 PVP 與 PVE／Chaos 怎麼選",
+    "path": "/zh-Hant/guide/aniimo-egg-heist/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-rv-homeland-guide-zh-Hant-diagram.webp",
+    "h1": "伊莫家園：Magical Wonder Night 入口與換季清單",
+    "path": "/zh-Hant/guide/aniimo-rv-homeland-guide/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-harvest-gathering-farm-guide-zh-Hant-diagram.webp",
+    "h1": "伊莫豐收聚會：歷史排期與目前家園指南",
+    "path": "/zh-Hant/guide/aniimo-harvest-gathering-farm-guide/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-official-aniimo-dex-status-zh-Hant-diagram.webp",
+    "h1": "AniimoDex 資料涵蓋：可用答案與資料邊界",
+    "path": "/zh-Hant/guide/official-aniimo-dex-status/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/spending-zh-Hant-diagram.webp",
+    "h1": "Aniimo 伊莫是免費遊戲嗎？內購與獎勵說明",
+    "path": "/zh-Hant/guide/is-aniimo-free-to-play/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "figure": "/images/guides/task-launch-checklist-known-issues-zh-Hant-diagram.webp",
+    "h1": "伊莫近期修正、已知問題與 Whirlbite 重置",
+    "path": "/zh-Hant/guide/aniimo-launch-checklist-known-issues/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-pre-registration-en-diagram.webp",
+    "h1": "Aniimo S2 Pre-Registration: Deadline, Character & Mail Rewards",
+    "path": "/en/guide/aniimo-pre-registration/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-dev-dispatch-roadmap-en-diagram.webp",
+    "h1": "Aniimo S2 Preview & Roadmap: December 10 Preparation",
+    "path": "/en/guide/aniimo-dev-dispatch-roadmap/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-prismana-event-tracker-en-diagram.webp",
+    "h1": "Aniimo Dash, Prismana Snapshots & Event Schedule",
+    "path": "/en/guide/aniimo-prismana-event-tracker/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-egg-heist-en-diagram.webp",
+    "h1": "Aniimo Egg Heist: Fair PVP vs PVE / Chaos",
+    "path": "/en/guide/aniimo-egg-heist/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-rv-homeland-guide-en-diagram.webp",
+    "h1": "Aniimo Home: Magical Wonder Night Entry & Season Changes",
+    "path": "/en/guide/aniimo-rv-homeland-guide/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-harvest-gathering-farm-guide-en-diagram.webp",
+    "h1": "Aniimo Harvest Gathering: Historical Schedule & Current Home Guide",
+    "path": "/en/guide/aniimo-harvest-gathering-farm-guide/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-official-aniimo-dex-status-en-diagram.webp",
+    "h1": "AniimoDex Coverage: Available Answers and Data Limits",
+    "path": "/en/guide/official-aniimo-dex-status/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/spending-en-diagram.webp",
+    "h1": "Is Aniimo Free to Play? Purchases and Rewards",
+    "path": "/en/guide/is-aniimo-free-to-play/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-launch-checklist-known-issues-en-diagram.webp",
+    "h1": "Aniimo Known Issues, November Fixes & Whirlbite Reset",
+    "path": "/en/guide/aniimo-launch-checklist-known-issues/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-pre-registration-zh-Hans-diagram.webp",
+    "h1": "伊莫S2预约：截止时间、角色选择与邮件领奖",
+    "path": "/zh-Hans/guide/aniimo-pre-registration/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-dev-dispatch-roadmap-zh-Hans-diagram.webp",
+    "h1": "伊莫S2预告与路线图：12月10日前准备清单",
+    "path": "/zh-Hans/guide/aniimo-dev-dispatch-roadmap/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-prismana-event-tracker-zh-Hans-diagram.webp",
+    "h1": "伊莫活动：Aniimo Dash、Prismana Snapshots 与排期",
+    "path": "/zh-Hans/guide/aniimo-prismana-event-tracker/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-egg-heist-zh-Hans-diagram.webp",
+    "h1": "伊莫 Egg Heist：公平 PVP 与 PVE／Chaos 怎么选",
+    "path": "/zh-Hans/guide/aniimo-egg-heist/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-rv-homeland-guide-zh-Hans-diagram.webp",
+    "h1": "伊莫家园：Magical Wonder Night 入口与换季清单",
+    "path": "/zh-Hans/guide/aniimo-rv-homeland-guide/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-harvest-gathering-farm-guide-zh-Hans-diagram.webp",
+    "h1": "伊莫丰收聚会：历史排期与当前家园指南",
+    "path": "/zh-Hans/guide/aniimo-harvest-gathering-farm-guide/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-official-aniimo-dex-status-zh-Hans-diagram.webp",
+    "h1": "AniimoDex 资料覆盖：可用答案与数据边界",
+    "path": "/zh-Hans/guide/official-aniimo-dex-status/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/spending-zh-Hans-diagram.webp",
+    "h1": "Aniimo 伊莫是免费游戏吗？内购与奖励说明",
+    "path": "/zh-Hans/guide/is-aniimo-free-to-play/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-launch-checklist-known-issues-zh-Hans-diagram.webp",
+    "h1": "伊莫近期修复、已知问题与 Whirlbite 重置",
+    "path": "/zh-Hans/guide/aniimo-launch-checklist-known-issues/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-pre-registration-zh-Hant-diagram.webp",
+    "h1": "伊莫S2預約：截止時間、角色選擇與郵件領獎",
+    "path": "/zh-Hant/guide/aniimo-pre-registration/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-dev-dispatch-roadmap-zh-Hant-diagram.webp",
+    "h1": "伊莫S2預告與路線圖：12月10日前準備清單",
+    "path": "/zh-Hant/guide/aniimo-dev-dispatch-roadmap/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-prismana-event-tracker-zh-Hant-diagram.webp",
+    "h1": "伊莫活動：Aniimo Dash、Prismana Snapshots 與排期",
+    "path": "/zh-Hant/guide/aniimo-prismana-event-tracker/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-egg-heist-zh-Hant-diagram.webp",
+    "h1": "伊莫 Egg Heist：公平 PVP 與 PVE／Chaos 怎麼選",
+    "path": "/zh-Hant/guide/aniimo-egg-heist/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-rv-homeland-guide-zh-Hant-diagram.webp",
+    "h1": "伊莫家園：Magical Wonder Night 入口與換季清單",
+    "path": "/zh-Hant/guide/aniimo-rv-homeland-guide/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-harvest-gathering-farm-guide-zh-Hant-diagram.webp",
+    "h1": "伊莫豐收聚會：歷史排期與目前家園指南",
+    "path": "/zh-Hant/guide/aniimo-harvest-gathering-farm-guide/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-official-aniimo-dex-status-zh-Hant-diagram.webp",
+    "h1": "AniimoDex 資料涵蓋：可用答案與資料邊界",
+    "path": "/zh-Hant/guide/official-aniimo-dex-status/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/spending-zh-Hant-diagram.webp",
+    "h1": "Aniimo 伊莫是免費遊戲嗎？內購與獎勵說明",
+    "path": "/zh-Hant/guide/is-aniimo-free-to-play/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "clientWidth": 1350,
+    "documentWidth": 1350,
+    "figure": "/images/guides/task-launch-checklist-known-issues-zh-Hant-diagram.webp",
+    "h1": "伊莫近期修正、已知問題與 Whirlbite 重置",
+    "path": "/zh-Hant/guide/aniimo-launch-checklist-known-issues/",
+    "viewport": [
+      1365,
+      900
+    ]
+  }
+]

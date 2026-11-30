@@ -1,3 +1,4 @@
+import { getSeasonTransitionBlocks } from '@/data/season-transition';
 import { getNovember26Blocks } from '@/data/november-26-updates';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
@@ -136,7 +137,7 @@ export default async function GuidePostPage({
   const previousBody = ['getting-started', 'is-aniimo-free-to-play', 'aniimo-catching-guide', 'aniimo-launch-checklist-known-issues', 'aniimo-egg-heist'].includes(post.slug)
     ? [...originalBody, ...practicalBlocks]
     : [...practicalBlocks, ...originalBody];
-  const body = [...getNovember26Blocks(locale, post.slug), ...previousBody];
+  const body = [...getSeasonTransitionBlocks(locale, post.slug), ...getNovember26Blocks(locale, post.slug), ...previousBody];
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))
     .filter((source) => source !== undefined);
@@ -364,12 +365,6 @@ export default async function GuidePostPage({
                 ? locale === 'en' ? 'Download routes checked October 23; historical sources dated below' : locale === 'zh-Hant' ? '下載入口於 10 月 23 日核對；歷史來源日期見下方' : '下载入口于 10 月 23 日核对；历史来源日期见下方'
                 : locale === 'en' ? 'Official sources and evidence limits' : locale === 'zh-Hant' ? '官方來源與證據範圍' : '官方来源与证据范围'}</strong>
               {!['aniimo-platforms', 'how-to-download-aniimo', 'aniimo-release-date'].includes(post.slug) && <span className="ml-2">{locale === 'en' ? 'Source dates and unresolved details are listed below; source references do not imply live-game testing.' : locale === 'zh-Hant' ? '各來源日期與未確認細節見下文；引用來源不代表實機測試。' : '各来源日期与未确认细节见下文；引用来源不代表实机测试。'}</span>}
-            </div>
-          )}
-          {post.slug === 'aniimo-pre-registration' && (
-            <div className="border-l-4 border-accent bg-rose-50 px-4 py-3 text-sm leading-6 text-rose-950">
-              <strong>{locale === 'en' ? 'Post-launch status:' : locale === 'zh-Hant' ? '上線後狀態：' : '上线后状态：'}</strong>{' '}
-              {locale === 'en' ? 'Use official store links to download the game. Pre-registration reward eligibility depends on the current campaign terms, account, region and platform.' : locale === 'zh-Hant' ? '請透過官方商店連結下載遊戲；預約獎勵資格以目前活動條款、帳號、地區和平台為準。' : '请通过官方商店链接下载游戏；预约奖励资格以当前活动条款、账号、地区和平台为准。'}
             </div>
           )}
           {post.slug === 'aniimo-launch-time-preload' && (

@@ -1,7 +1,25 @@
-/** November 27 editorial plan from announced windows, not live availability. */
+/** November 30 editorial plan from primary announcements, not live client availability. */
 export function getNovemberPlanningCards(locale: string) {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
   return [
+    {
+      date: '12/10 · 14:00 UTC+8',
+      title: t('S2 registration · chosen-character rewards', 'S2预约 · 选定角色领奖', 'S2預約 · 選定角色領獎'),
+      action: t('One global cutoff: 06:00 UTC+0 / 02:00 UTC−4. Register on the official version page. Rewards go to the chosen character after the update; each mail expires after 7 days.', '全球统一截止：06:00 UTC+0／02:00 UTC−4。去官方版本页预约，更新后奖励发往选定角色；每封邮件7天过期。', '全球統一截止：06:00 UTC+0／02:00 UTC−4。去官方版本頁預約，更新後獎勵發往選定角色；每封郵件7天過期。'),
+      href: '/guide/aniimo-pre-registration',
+    },
+    {
+      date: '12/10 · S2 preview',
+      title: t('Echoes of the Singing Sea · plan by task', 'Echoes of the Singing Sea · 按目标准备', 'Echoes of the Singing Sea · 按目標準備'),
+      action: t('Review the announced Aniimo, four regions, Egg Heist changes and winter/Home events. Preview names do not establish a full roster, unlock requirements or S1 resource carryover.', '查看已预告伊莫、四个区域、夺蛋调整及冬季／家园活动；预告名称不能证明完整图鉴、解锁门槛或S1资源继承。', '查看已預告伊莫、四個區域、奪蛋調整及冬季／家園活動；預告名稱不能證明完整圖鑑、解鎖門檻或S1資源繼承。'),
+      href: '/guide/aniimo-dev-dispatch-roadmap',
+    },
+    {
+      date: '12/10 · 07:59 UTC+8',
+      title: t('Companion Handbook · free vs paid claims', 'Companion Handbook · 免费与付费领奖分开', 'Companion Handbook · 免費與付費領獎分開'),
+      action: t('One global end: December 9 23:59 UTC+0 / 19:59 UTC−4. Check your level and unclaimed Standard rewards separately from activated paid editions; S2 registration has a later, different cutoff.', '全球统一截止：欧洲12月9日23:59／美洲19:59。按等级核对Standard未领奖项，与已激活付费版本分开；S2预约在另一个更晚时刻截止。', '全球統一截止：歐洲12月9日23:59／美洲19:59。按等級核對Standard未領獎項，與已啟用付費版本分開；S2預約在另一個較晚時刻截止。'),
+      href: '/guide/is-aniimo-free-to-play',
+    },
     {
       date: '11/27 · 14:00 → 12/01 · 12:00',
       title: t('Carnival · free gift · Student I', '嘉年华 · 免费礼包 · Student I', '嘉年華 · 免費禮包 · Student I'),
@@ -24,24 +42,6 @@ export function getNovemberPlanningCards(locale: string) {
       date: '12/10 · 20:00 UTC+0 = 12/11 · 04:00 UTC+8',
       title: t('Gracewing · reset decision', 'Gracewing · 重置判断', 'Gracewing · 重置判斷'),
       action: t('One global deadline, Americas December 10 16:00 UTC-4. Check pre-balance individual eligibility and lost progress before refunding; separate from Whirlbite.', '全球同一截止，美洲12月10日16:00 UTC-4。返还前核对调整前个体资格及撤销成长，不能套用 Whirlbite 时间。', '全球同一截止，美洲12月10日16:00 UTC-4。返還前核對調整前個體資格及撤銷成長，不能套用 Whirlbite 時間。'),
-      href: '/guide/aniimo-launch-checklist-known-issues',
-    },
-    {
-      date: '11/23 → 11/30',
-      title: 'Glameep · Prismana Vein · Student II',
-      action: t('Check Crescent Bay / Echoback Landing for the announced rotation. Snapshots phase 3 is separate: confirm its designated form and missing regular types in the event panel.', '按公告轮换查看 Crescent Bay／Echoback Landing。Snapshots 第三期是另一项活动，请在面板确认指定形态和缺少的普通类型。', '按公告輪換查看 Crescent Bay／Echoback Landing。Snapshots 第三期是另一項活動，請在面板確認指定形態和缺少的普通類型。'),
-      href: '/guide/aniimo-prismana-event-tracker',
-    },
-    {
-      date: '11/26 · announced update',
-      title: 'Redrock Trail · Lv.40',
-      action: t('The announced November 26 opening is now a past date, not a live-access check. After updating, confirm the Lv.40 entry and try the solo weekly tasks; no fastest route has been tested here.', '公告11月26日开放日期已过去，不代表本站已实测入口。更新后核对40级入口及单人周任务；本站未实测最快路线。', '公告11月26日開放日期已過去，不代表本站已實測入口。更新後核對40級入口及單人週任務；本站未實測最快路線。'),
-      href: '/guide/aniimo-prismana-event-tracker',
-    },
-    {
-      date: '11/27 · 04:00',
-      title: t('Whirlbite · check your server cutoff', 'Whirlbite · 按服核对截止', 'Whirlbite · 按服核對截止'),
-      action: t('The November 27 04:00 deadline is server-local: 04:00 / 12:00 / 16:00 Beijing for Apac / Europe / Americas. If your window has passed, do not follow the old reset checklist as an available action; no extension is verified.', '11月27日各服04:00截止，换算北京时间亚太04:00／欧洲12:00／美洲16:00。所在服已过期就不要按旧清单继续操作，尚未核验延期。', '11月27日各服04:00截止，換算北京時間亞太04:00／歐洲12:00／美洲16:00。所在服已過期就不要按舊清單繼續操作，尚未核驗延期。'),
       href: '/guide/aniimo-launch-checklist-known-issues',
     },
     {

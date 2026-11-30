@@ -1,3 +1,4 @@
+import { applySeasonTransition } from './season-transition';
 import { getHandbookBlocks } from './handbook-orb-guidance';
 import { getAccessGuide } from './access-guides';
 import { getPartTwoGuide } from '@/data/part-two-guides';
@@ -3196,7 +3197,7 @@ function october15PatchBlocks(locale: string, slug: string): LaunchGuideBlock[] 
     : [];
 }
 
-export function getLaunchGuide(locale: string, slug: string): LaunchGuide | undefined {
+function getBaseLaunchGuide(locale: string, slug: string): LaunchGuide | undefined {
   const partTwoGuide = getPartTwoGuide(locale, slug);
   if (partTwoGuide) return slug === 'aniimo-launch-checklist-known-issues'
     ? { ...partTwoGuide, body: [...partTwoGuide.body, ...supportFaqBlocks(locale)] }
@@ -3424,3 +3425,7 @@ export function getPracticalSupportBlocks(locale: string, slug: string): LaunchG
 }
 
 export const launchGuideSlugs = Object.keys(english);
+
+export function getLaunchGuide(locale: string, slug: string): LaunchGuide | undefined {
+  return applySeasonTransition(locale, slug, getBaseLaunchGuide(locale, slug));
+}

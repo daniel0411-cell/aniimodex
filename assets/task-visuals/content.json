@@ -380,44 +380,45 @@
   {
     "slug": "aniimo-pre-registration",
     "kind": "task-pre-registration",
-    "mode": "flow",
+    "mode": "sequence",
     "locales": {
       "en": [
-        "Reward display is not account entitlement",
+        "S2: registration to reward mail",
         [
-          "Historical campaign display",
-          "Check current terms + account",
-          "Match region, deadline and mail",
-          "Missing? Contact official support"
+          "Sign in; check chosen character",
+          "Register by Dec 10 14:00 UTC+8",
+          "After update: chosen mailbox",
+          "Claim mail within its 7-day expiry"
         ],
-        "No universal claim deadline or reward delivery verified."
+        "Distribution window ≠ individual mail lifetime."
       ],
       "zh-Hans": [
-        "展示过奖励，不等于账号可领取",
+        "S2预约到邮件领奖",
         [
-          "历史活动奖励展示",
-          "核对当前条款与账号",
-          "对照地区、期限与邮件",
-          "仍缺失？联系官方客服"
+          "登录并核对选定角色",
+          "12月10日14:00 UTC+8前预约",
+          "更新后检查该角色邮箱",
+          "按该封邮件7天有效期领取"
         ],
-        "未确认统一领取期限，也未验证奖励到账。"
+        "奖励发放期不等于单封邮件有效期。"
       ],
       "zh-Hant": [
-        "展示過獎勵，不等於帳號可領取",
+        "S2預約到郵件領獎",
         [
-          "歷史活動獎勵展示",
-          "核對目前條款與帳號",
-          "對照地區、期限與郵件",
-          "仍缺失？聯絡官方客服"
+          "登入並核對選定角色",
+          "12月10日14:00 UTC+8前預約",
+          "更新後檢查該角色信箱",
+          "按該封郵件7天有效期領取"
         ],
-        "未確認統一領取期限，也未驗證獎勵到帳。"
+        "獎勵發放期不等於單封郵件有效期。"
       ]
     },
     "afterHeading": {
-      "en": "Which next step matches my situation?",
-      "zh-Hans": "哪种下一步符合我的情况？",
-      "zh-Hant": "哪種下一步符合我的情況？"
-    }
+      "en": "How do I claim the S2 registration reward?",
+      "zh-Hans": "S2预约奖励怎么领取？",
+      "zh-Hant": "S2預約獎勵怎麼領取？"
+    },
+    "observedAt": "2026-11-30"
   },
   {
     "slug": "aniimo-prismana-event-tracker",

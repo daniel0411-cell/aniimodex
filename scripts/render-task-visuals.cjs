@@ -71,7 +71,7 @@ function wrap(s, max) {
    alt:`${title}: ${explanation}.`,
    caption:locale==='zh-Hant'?`AniimoDex 原創解釋圖：${title}。${boundary} 依據本頁已註明日期的正文與來源整理；不是實機截圖，未新增遊戲驗證。`:cn?`AniimoDex 原创解释图：${title}。${boundary} 依据本页已注明日期的正文与来源整理；不是实机截图，未新增游戏验证。`:`Original AniimoDex explanation: ${title}. ${boundary} Based on this page’s dated text and sources, not a game capture or new gameplay verification.`,
    source:`/${locale}/guide/${row.slug}/#official-sources`, rights:'Original AniimoDex SVG geometry and editorial wording, rasterized to WebP with Sharp. No copied game artwork, UI or external media. Owned site illustration; underlying game names remain their owners’ property.',
-   observedAt:'2026-11-27',previewUsage:'body-only',previewReason:'Task-specific labelled relationship diagram; helps interpret the HTML answer but is text-led, so not selected as a preferred search/social image.'};
+   observedAt:row.observedAt??'2026-11-27',previewUsage:'body-only',previewReason:'Task-specific labelled relationship diagram; helps interpret the HTML answer but is text-led, so not selected as a preferred search/social image.'};
  }
  fs.writeFileSync(`${root}/manifest.json`,JSON.stringify(manifest,null,2)+'\n');
  fs.writeFileSync('data/editorial-images.json',JSON.stringify(registry,null,2)+'\n');
