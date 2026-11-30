@@ -1,0 +1,331 @@
+{
+  "observedAt": "2026-11-30T03:27:32.684Z",
+  "contentCommit": "e161d44",
+  "pages": [
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-dev-dispatch-roadmap/",
+      "status": 200,
+      "title": "Aniimo S2 Preview &amp; Roadmap: December 10 Preparation | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-13\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-pre-registration/",
+      "status": 200,
+      "title": "Aniimo S2 Pre-Registration: Deadline, Character &amp; Mail Rewards | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-09-26\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-egg-heist/",
+      "status": 200,
+      "title": "Aniimo Egg Heist: Fair PVP vs PVE / Chaos | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-prismana-event-tracker/",
+      "status": 200,
+      "title": "Aniimo Dash, Prismana Snapshots &amp; Event Schedule | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-13\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-rv-homeland-guide/",
+      "status": 200,
+      "title": "Aniimo Home: Magical Wonder Night Entry &amp; Season Changes | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-harvest-gathering-farm-guide/",
+      "status": 200,
+      "title": "Aniimo Harvest Gathering: Historical Schedule &amp; Current Home Guide | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/official-aniimo-dex-status/",
+      "status": 200,
+      "title": "AniimoDex Coverage: Available Answers and Data Limits | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-08-30\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/is-aniimo-free-to-play/",
+      "status": 200,
+      "title": "Is Aniimo Free to Play? Purchases and Rewards | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-08-30\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-pre-registration/",
+      "status": 200,
+      "title": "伊莫S2预约：截止时间、角色选择与邮件领奖 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-09-26\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-dev-dispatch-roadmap/",
+      "status": 200,
+      "title": "伊莫S2预告与路线图：12月10日前准备清单 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-13\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/en/guide/aniimo-launch-checklist-known-issues/",
+      "status": 200,
+      "title": "Aniimo Known Issues, November Fixes &amp; Whirlbite Reset | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-rv-homeland-guide/",
+      "status": 200,
+      "title": "伊莫家园：Magical Wonder Night 入口与换季清单 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-prismana-event-tracker/",
+      "status": 200,
+      "title": "伊莫活动：Aniimo Dash、Prismana Snapshots 与排期 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-13\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-egg-heist/",
+      "status": 200,
+      "title": "伊莫 Egg Heist：公平 PVP 与 PVE／Chaos 怎么选 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-harvest-gathering-farm-guide/",
+      "status": 200,
+      "title": "伊莫丰收聚会：历史排期与当前家园指南 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/is-aniimo-free-to-play/",
+      "status": 200,
+      "title": "Aniimo 伊莫是免费游戏吗？内购与奖励说明 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-08-30\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-pre-registration/",
+      "status": 200,
+      "title": "伊莫S2預約：截止時間、角色選擇與郵件領獎 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-09-26\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/aniimo-launch-checklist-known-issues/",
+      "status": 200,
+      "title": "伊莫近期修复、已知问题与 Whirlbite 重置 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/guide/official-aniimo-dex-status/",
+      "status": 200,
+      "title": "AniimoDex 资料覆盖：可用答案与数据边界 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-08-30\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-dev-dispatch-roadmap/",
+      "status": 200,
+      "title": "伊莫S2預告與路線圖：12月10日前準備清單 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-13\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-prismana-event-tracker/",
+      "status": 200,
+      "title": "伊莫活動：Aniimo Dash、Prismana Snapshots 與排期 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-13\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-egg-heist/",
+      "status": 200,
+      "title": "伊莫 Egg Heist：公平 PVP 與 PVE／Chaos 怎麼選 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-rv-homeland-guide/",
+      "status": 200,
+      "title": "伊莫家園：Magical Wonder Night 入口與換季清單 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/official-aniimo-dex-status/",
+      "status": 200,
+      "title": "AniimoDex 資料涵蓋：可用答案與資料邊界 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-08-30\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-harvest-gathering-farm-guide/",
+      "status": 200,
+      "title": "伊莫豐收聚會：歷史排期與目前家園指南 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/is-aniimo-free-to-play/",
+      "status": 200,
+      "title": "Aniimo 伊莫是免費遊戲嗎？內購與獎勵說明 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-08-30\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/guide/aniimo-launch-checklist-known-issues/",
+      "status": 200,
+      "title": "伊莫近期修正、已知問題與 Whirlbite 重置 | AniimoDex",
+      "articleDates": [
+        "\"datePublished\":\"2026-10-16\"",
+        "\"dateModified\":\"2026-11-30\""
+      ],
+      "mainMatchesLocal": true
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://aniimodex.com/images/guides/task-pre-registration-en-diagram.webp",
+      "status": 200,
+      "type": "image/webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 23974,
+      "sha256": "4bd485570e2e186b8aed8bdf64d6e65c2fef6092c12a2942810bbf1fc0a29d53"
+    },
+    {
+      "url": "https://aniimodex.com/images/guides/task-pre-registration-zh-Hans-diagram.webp",
+      "status": 200,
+      "type": "image/webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 24538,
+      "sha256": "a8cef4dbbc577c7326ee275527504f66e97e6f961ec5b4adb9007e4981459309"
+    },
+    {
+      "url": "https://aniimodex.com/images/guides/task-pre-registration-zh-Hant-diagram.webp",
+      "status": 200,
+      "type": "image/webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 24860,
+      "sha256": "c2d3ec6857ce6c0d8d61086d8780bf9068db042c7bb74fdb0bd2c591809bef46"
+    }
+  ],
+  "home": [
+    {
+      "url": "https://aniimodex.com/en/",
+      "status": 200,
+      "reservationEntry": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hans/",
+      "status": 200,
+      "reservationEntry": true
+    },
+    {
+      "url": "https://aniimodex.com/zh-Hant/",
+      "status": 200,
+      "reservationEntry": true
+    }
+  ],
+  "sitemap": {
+    "status": 200,
+    "exactMatch": true,
+    "urls": 211
+  },
+  "controls": {
+    "missing404Noindex": true,
+    "robotsAllow": true
+  }
+}

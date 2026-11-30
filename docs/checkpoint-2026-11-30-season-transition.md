@@ -116,9 +116,26 @@ future licensed-source/contributor task, not a request for the owner to play.
 
 ## Release / follow-up
 
-Pending final pre-push freshness check, Git-integrated Cloudflare deployment,
-formal HTML/image verification and desktop/mobile screenshots. Update this section
-with actual results after publication.
+Pre-push fresh fetch remained 0/0 at 8cc02f9; content commit **e161d44** was
+pushed to main and the existing Git-integrated deployment completed.
+
+Formal verification on aniimodex.com passed for 27 guide pages and 3 homepages.
+Every guide's title, Article dates and complete main HTML matched the final local
+export. Three updated WebP files returned HTTP 200 with image MIME, exact SHA-256
+matches and decoded 640×640 dimensions. Formal sitemap exactly matched the local
+211-URL export; robots allowed crawling and a missing page retained 404/noindex.
+See verification/2026-11-30-season-transition-live.json.
+
+Production browser inspected English registration at **1365×900**, Simplified
+registration at **390×900**, English roadmap at **1365×900**, and Traditional
+roadmap at **390×900**. No document overflow in the inspected states. Registration
+image decoded at 640×640. Formal desktop/mobile JPEGs are saved in verification/.
+They are content crops from those actual viewports (desktop 1350×730, phone
+375×590), to exclude advertising from the evidence. Existing Auto ads produced an
+overlay during phone inspection; no advertising settings or ad creatives were
+clicked/changed. This content release does not audit or resolve ad density.
+A navigation wait timed out once, but the subsequent DOM read confirmed the
+correct formal page; no unavailable check is counted as passed.
 
 Revisit when full S2 patch notes / carryover table / live event task rules arrive.
 Then verify individual new Aniimo entries, event acquisition routes, winter seed
