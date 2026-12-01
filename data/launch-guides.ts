@@ -1,3 +1,4 @@
+import { getCoDevGuide } from './december-guides';
 import { applySeasonTransition } from './season-transition';
 import { getHandbookBlocks } from './handbook-orb-guidance';
 import { getAccessGuide } from './access-guides';
@@ -7,7 +8,7 @@ import { getOfficialAniimoDetail } from '@/data/aniimo-details';
 import { sourceById } from '@/data/sources';
 
 export type LaunchGuideBlock =
-  { t: 'p' | 'h' | 'li' | 'quote'; c: string } | { t: 'link'; c: string; href: string } | { t: 'prismanaSchedule' | 'sparklingDecision' } | { t: 'table'; head: string[]; rows: string[][] };
+  { t: 'p' | 'h' | 'li' | 'quote'; c: string } | { t: 'link'; c: string; href: string } | { t: 'prismanaSchedule' | 'sparklingDecision' | 'eventDeadlines' } | { t: 'table'; head: string[]; rows: string[][] };
 
 export type LaunchGuide = {
   title: string;
@@ -3427,5 +3428,6 @@ export function getPracticalSupportBlocks(locale: string, slug: string): LaunchG
 export const launchGuideSlugs = Object.keys(english);
 
 export function getLaunchGuide(locale: string, slug: string): LaunchGuide | undefined {
+  if (slug === 'aniimo-co-dev-contest') return getCoDevGuide(locale);
   return applySeasonTransition(locale, slug, getBaseLaunchGuide(locale, slug));
 }

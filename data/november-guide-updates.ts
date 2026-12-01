@@ -1,5 +1,4 @@
 import type { LaunchGuideBlock } from '@/data/launch-guides';
-import { getNovemberPlanningCards } from '@/data/november-planning';
 
 export function getNovemberHomeBlocks(locale: string): LaunchGuideBlock[] {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
@@ -62,9 +61,6 @@ export function getNovember12Blocks(locale: string, eggOnly = false): LaunchGuid
 export function getNovemberEventBlocks(locale: string): LaunchGuideBlock[] {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
   return [
-    { t: 'h', c: t('November 27–30: claims, phase changes and deadlines', '11月27–30日：领取、换期与截止', '11月27–30日：領取、換期與截止') },
-    { t: 'p', c: t('Plan revised November 27 after rereading the October 27 and November 23 official notices. The table uses each announced server clock: Apac UTC+8, Europe UTC+0 and Americas UTC-4. Confirm the in-game event panel; scheduled availability is not a live access check.', '11月27日重读10月27日与11月23日官方公告后修订。下表按公告各服时钟：亚太 UTC+8、欧洲 UTC+0、美洲 UTC-4。请核对游戏活动面板，公告排期不等于实时入口已验证。', '11月27日重讀10月27日與11月23日官方公告後修訂。下表按公告各服時鐘：亞太 UTC+8、歐洲 UTC+0、美洲 UTC-4。請核對遊戲活動面板，公告排期不等於即時入口已驗證。') },
-    { t: 'table', head: [t('2026 server date / time', '2026年服务器日期／时间', '2026年伺服器日期／時間'), t('Task / gate', '任务／门槛', '任務／門檻'), t('Next action', '下一步', '下一步')], rows: getNovemberPlanningCards(locale).map(card => [card.date, card.title, card.action]) },
     { t: 'p', c: t('Do not mix the two photo activities: Who’s That Aniimo and Idyll Ecological Investigation phase 3 run November 27 04:00–December 4 03:59 on each server. Their November 27 starts are 04:00 Apac / 12:00 Europe / 16:00 Americas in Beijing time. Prismana Snapshots uses a different phase calendar; its November 23 changeover does not set today’s photo or ecology targets.', '两套摄影活动不要混用：Who’s That Aniimo 与 Idyll Ecological Investigation 第三期为各服11月27日04:00至12月4日03:59；11月27日开始换算北京时间为亚太04:00／欧洲12:00／美洲16:00。Prismana Snapshots 是另一套排期，其11月23日换期不能用来判断今天的摄影或生态目标。', '兩套攝影活動不要混用：Who’s That Aniimo 與 Idyll Ecological Investigation 第三期為各服11月27日04:00至12月4日03:59；11月27日開始換算北京時間為亞太04:00／歐洲12:00／美洲16:00。Prismana Snapshots 是另一套排期，其11月23日換期不能用來判斷今天的攝影或生態目標。') },
     { t: 'link', href: '/guide/aniimo-launch-checklist-known-issues', c: t('Whirlbite: check whether your server’s reset window has closed', 'Whirlbite：先核对所在服重置窗口是否已截止', 'Whirlbite：先核對所在服重置視窗是否已截止') },
     { t: 'h', c: t('Phase 3 checklist: reuse valid photos, avoid duplicate targets', '第三期检查：复用有效照片，避免重复目标', '第三期檢查：重用有效照片，避免重複目標') },

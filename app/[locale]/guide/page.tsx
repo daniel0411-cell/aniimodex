@@ -115,6 +115,7 @@ export default async function GuidePage({ params }: { params: Promise<{ locale: 
     {
       key: 'updates',
       slugs: [
+        'aniimo-co-dev-contest',
         'aniimo-dev-dispatch-roadmap',
         'aniimo-version-1-1-update',
         'aniimo-language-controller-support',

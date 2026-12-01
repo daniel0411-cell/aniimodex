@@ -1,3 +1,5 @@
+import { getDecemberBlocks } from '@/data/december-guides';
+import EventDeadlines from '@/components/guide/EventDeadlines';
 import { getSeasonTransitionBlocks } from '@/data/season-transition';
 import { getNovember26Blocks } from '@/data/november-26-updates';
 import type { Metadata } from 'next';
@@ -49,7 +51,7 @@ export function generateStaticParams() {
 /** 文章正文块类型 */
 type Block =
   | { t: 'p' | 'h' | 'h3' | 'li' | 'quote'; c: string }
-  | { t: 'prismanaSchedule' | 'sparklingDecision' }
+  | { t: 'prismanaSchedule' | 'sparklingDecision' | 'eventDeadlines' }
   | { t: 'link'; c: string; href: string }
   | { t: 'table'; head: string[]; rows: string[][] };
 
@@ -137,7 +139,7 @@ export default async function GuidePostPage({
   const previousBody = ['getting-started', 'is-aniimo-free-to-play', 'aniimo-catching-guide', 'aniimo-launch-checklist-known-issues', 'aniimo-egg-heist'].includes(post.slug)
     ? [...originalBody, ...practicalBlocks]
     : [...practicalBlocks, ...originalBody];
-  const body = [...getSeasonTransitionBlocks(locale, post.slug), ...getNovember26Blocks(locale, post.slug), ...previousBody];
+  const body = [...getDecemberBlocks(locale, post.slug), ...getSeasonTransitionBlocks(locale, post.slug), ...getNovember26Blocks(locale, post.slug), ...previousBody];
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))
     .filter((source) => source !== undefined);
@@ -146,7 +148,7 @@ export default async function GuidePostPage({
     ''
   );
   const outline = body
-    .map((block, index) => block.t === 'h' || block.t === 'h3' ? { index, id: `section-${index}`, label: block.c, level: block.t } : null)
+    .map((block, index) => block.t === 'h' || block.t === 'h3' ? { index, id: post.slug === 'aniimo-forms-explained' && index === 0 ? 'prismana-troubleshooting' : `section-${index}`, label: block.c, level: block.t } : null)
     .filter((item) => item !== null);
   if (post.dataTopic && post.dataTopic !== 'elements') {
     outline.push({ index: body.length, id: 'published-data', label: dataGuide(`${post.dataTopic}Title`), level: 'h' });
@@ -262,7 +264,7 @@ export default async function GuidePostPage({
     if (i === figureIndex && figure) renderedBody.push(figure);
     if (block.t === 'h') {
       renderedBody.push(
-        <h2 id={`section-${i}`} key={i} className="scroll-mt-24 mb-3 mt-8 text-xl font-bold text-text-primary">
+        <h2 id={post.slug === 'aniimo-forms-explained' && i === 0 ? 'prismana-troubleshooting' : `section-${i}`} key={i} className="scroll-mt-24 mb-3 mt-8 text-xl font-bold text-text-primary">
           {block.c}
         </h2>
       );
@@ -272,6 +274,8 @@ export default async function GuidePostPage({
           {block.c}
         </h3>
       );
+    } else if (block.t === 'eventDeadlines') {
+      renderedBody.push(<EventDeadlines key={i} locale={locale} />);
     } else if (block.t === 'prismanaSchedule') {
       renderedBody.push(<PrismanaSchedule key={i} locale={locale} />);
     } else if (block.t === 'sparklingDecision') {

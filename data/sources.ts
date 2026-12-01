@@ -13,6 +13,27 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-prismana-world-2026-12-01',
+    url: 'https://www.aniimo.com/newslist/detail/100244',
+    title: 'October 27 update — own-world Prismatic Energy and Prismana Flow',
+    accessedAt: '2026-12-01',
+    evidence: 'Rendered primary spawning paragraph read December 1. Lucky/superLucky in another world adds own-world energy; after Prismana Flow triggers there via full energy or surge, return to own world and see spawned Prismana on its map. No fixed Nurture count, 6% claim, refresh timer, guaranteed catch or live test inferred from community discussion.',
+  },
+  {
+    id: 'aniimo-co-dev-rules-2026-12-01',
+    url: 'https://www.aniimo.com/newslist/detail/100323',
+    title: 'An Aniimo Is Born — November 26 Co-Dev contest rules',
+    accessedAt: '2026-12-01',
+    evidence: 'Read full rendered rules December 1: deadline February14 2027 23:59 UTC+8; template, Facebook/X/Instagram post with two hashtags and Google Form all required. PNG/JPG <=10MB, full body/name/concept, at least two distinct creation-stage records, preserve originals. Eight listed types, originality and no AI/other IP, prior-publication restriction, license and selected-winner consent. Regional eligibility deferred to full terms. No entry submission, design reuse or acceptance test.',
+  },
+  {
+    id: 'aniimo-co-dev-faq-2026-12-01',
+    url: 'https://www.aniimo.com/newslist/detail/100322',
+    title: 'November 26 Co-Dev FAQ — entries, corrections and traditional art',
+    accessedAt: '2026-12-01',
+    evidence: 'Rendered FAQ read December 1: no AI or other IP, multiple entries but one award per participant, earlier highly similar design favored, no editing but another submission allowed, photographed/scanned traditional art accepted; required template may have extra art. Eligibility refers to campaign terms; no global eligibility inferred.',
+  },
+  {
     id: 'aniimo-s2-preview-2026-11-30',
     url: 'https://www.aniimo.com/newslist/detail/100342',
     title: 'S2 Echoes of the Singing Sea — November 27 announcement and linked preview',

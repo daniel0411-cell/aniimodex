@@ -29,7 +29,9 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
   const events = read(locale, 'guide/aniimo-prismana-event-tracker');
   for (const term of ['Pouchwisp', 'Royalby', 'Jeburst', 'Glameep', '2026-11-02', '2026-12-07', 'Student II', 'UTC+8', 'UTC+0', 'UTC-4', '2026-11-01', '687520329382238609', '686395063661496366']) assert(events.includes(term), `${locale}: ${term}`);
   assert(events.includes('data-testid="prismana-schedule"'));
-  assert.equal((events.match(/data-status="unknown"/g) ?? []).length, 5);
+  const rotation = events.match(/<div id="prismana-schedule"[\s\S]*?<\/table>/)?.[0];
+  assert(rotation, 'Rotation selector must remain present beside deadline widget');
+  assert.equal((rotation.match(/data-status="unknown"/g) ?? []).length, 5);
   assert(!events.includes('No replacement event has been verified here'));
   assert(!events.includes('noindex'));
   for (const term of ['Aniimo Dash', 'Fantasy Resonance', 'Lv.40', 'Student I', '2026-11-19 10:00', '2026-11-26 update', '2026-12-17 03:59', '2122102376811090146', '2026-12-10 07:59', '2026-12-09 23:59', '2026-12-09 19:59', 'Greenfield Shallows', 'Gullcove Cliffs', 'Redrock Trail', 'Prismana Snapshots', '18:00–24:00', '100298', '100244']) assert(events.includes(term), `${locale}: missing November event fact ${term}`);
@@ -100,7 +102,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
     const raw = readFileSync(`out/${locale}/guide/${slug}/index.html`, 'utf8');
     const article = [...raw.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
       .flatMap(match => JSON.parse(match[1])['@graph'] ?? []).find(item => item['@type'] === 'Article');
-    assert.equal(article?.dateModified, slug === 'aniimo-version-1-1-update' ? '2026-11-25' : '2026-11-30');
+    assert.equal(article?.dateModified, slug === 'aniimo-version-1-1-update' ? '2026-11-25' : slug === 'aniimo-prismana-event-tracker' ? '2026-12-01' : '2026-11-30');
   }
   const egg = read(locale, 'guide/aniimo-egg-heist');
   const items = read(locale, 'guide/aniimo-prismana-potential-breeding-guide');

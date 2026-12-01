@@ -80,7 +80,9 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
     assert(html.includes('2026-11-27'));
   }
   const home = read(locale, '');
-  assert(home.includes('11/27 · 14:00'));
+  assert(home.includes('data-deadline="carnival"'));
+  assert(home.includes('2026-12-01 12:00'));
+  assert(home.includes('id="home-deadlines"'));
   assert(!home.includes('11/27 · 10:00'));
   assert(!home.includes('11/26 · UTC+8 14:00'));
   assert(home.includes('Resource Exchange'));

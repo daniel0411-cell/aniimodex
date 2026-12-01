@@ -7,6 +7,13 @@ import type { GuidePost } from '@/types/guide';
  */
 export const guidePosts: GuidePost[] = [
   {
+    slug: 'aniimo-co-dev-contest',
+    date: '2026-12-01',
+    readMinutes: 6,
+    relatedSlugs: ['aniimo-prismana-event-tracker', 'aniimo-dev-dispatch-roadmap'],
+    sourceIds: ['aniimo-co-dev-rules-2026-12-01', 'aniimo-co-dev-faq-2026-12-01'],
+  },
+  {
     slug: 'game-info',
     element: '暗',
     date: '2026-08-28',
@@ -289,11 +296,12 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-prismana-event-tracker',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-01',
     date: '2026-10-13',
     readMinutes: 8,
     relatedToolHrefs: ['/dex'],
     relatedSlugs: [
+      'aniimo-co-dev-contest',
       'aniimo-forms-explained',
       'aniimo-version-1-1-update',
       'aniimo-catching-guide',
@@ -530,7 +538,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-forms-explained',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-01',
     date: '2026-10-11',
     readMinutes: 8,
     relatedToolHrefs: ['/dex'],
@@ -543,7 +551,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-dev-dispatch-roadmap',
       'aniimo-launch-checklist-known-issues',
     ],
-    sourceIds: ['aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-prismana-world-2026-12-01', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-official-wiki-basic-2026-10-23',
       'aniimo-s1-part-two-2026-10-27',
       'aniimo-official-sparkling-disclosure-2026-10-27',
