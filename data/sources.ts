@@ -13,6 +13,20 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-cube-choice-2026-12-01',
+    url: 'https://www.aniimo.com/formula-multipliers',
+    title: 'World capture guarantees and Sparkling style disclosure',
+    accessedAt: '2026-12-01',
+    evidence: 'Rendered official tables read December 1; no publication date displayed. Ultra and Sparkling Cube Guaranteed Success, with a separate scripted-story caveat. World Cube column: Type I–X 9.9% each, Dazzling 1%, Shadow 0%. Egg Heist egg column differs. No selected-style or improved-Potential guarantee inferred. October 27 notice separately rechecked for November 30–December 7 Royalby regions.',
+  },
+  {
+    id: 'aniimo-collectible-scope-2026-12-01',
+    url: 'https://www.aniimo.com/newslist/detail/100312',
+    title: 'November 23 notice — collectible rate-up and Dark Iris scope',
+    accessedAt: '2026-12-01',
+    evidence: 'Rendered notice read December 1. Team Mode all difficulties common/prized chest/Umbral collectible rates +100% through December 9 23:59 each server; Dark Iris explicitly added to Team Mode Chaos. No individual probabilities, fixed rooms or complete variant pool supplied. Selection/shop statements retain their existing separately cited developer-feedback evidence.',
+  },
+  {
     id: 'aniimo-prismana-world-2026-12-01',
     url: 'https://www.aniimo.com/newslist/detail/100244',
     title: 'October 27 update — own-world Prismatic Energy and Prismana Flow',
