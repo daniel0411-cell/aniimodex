@@ -1,0 +1,204 @@
+[
+  {
+    "path": "/en/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "AniimoDex - Official-Source Aniimo Database &amp; Tools",
+    "widget": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/en/guide/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "Aniimo Guides: Download, Crossplay, Beginner Help &amp; Systems | AniimoDex",
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/en/guide/aniimo-forms-explained/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "Aniimo Prismana, Umbral and Sparkling Forms Explained | AniimoDex",
+    "dec1": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/en/guide/aniimo-prismana-event-tracker/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "Aniimo Dash, Prismana Snapshots &amp; Event Schedule | AniimoDex",
+    "dec1": true,
+    "widget": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/en/guide/aniimo-co-dev-contest/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "Aniimo Co-Dev Contest: Entry Checklist &amp; Deadline | AniimoDex",
+    "dec1": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hans/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "AniimoDex - 伊莫图鉴、Twine 反查与元素克制工具",
+    "widget": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hans/guide/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "伊莫攻略 | AniimoDex",
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-forms-explained/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "Aniimo 伊莫 Prismana、Umbral 与闪耀形态说明 | AniimoDex",
+    "dec1": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-prismana-event-tracker/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "伊莫活动：Aniimo Dash、Prismana Snapshots 与排期 | AniimoDex",
+    "dec1": true,
+    "widget": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-co-dev-contest/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "伊莫共创比赛：投稿检查清单与截止时间 | AniimoDex",
+    "dec1": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hant/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "AniimoDex - 伊莫圖鑑、Twine 反查與元素剋制工具",
+    "widget": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hant/guide/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "伊莫攻略 | AniimoDex",
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-forms-explained/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "Aniimo 伊莫 Prismana、Umbral 與閃耀形態說明 | AniimoDex",
+    "dec1": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-prismana-event-tracker/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "伊莫活動：Aniimo Dash、Prismana Snapshots 與排期 | AniimoDex",
+    "dec1": true,
+    "widget": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-co-dev-contest/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "伊莫共創比賽：投稿檢查清單與截止時間 | AniimoDex",
+    "dec1": true,
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "xRobots": null,
+    "title": "",
+    "robots": []
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "xRobots": null,
+    "title": "",
+    "robots": [],
+    "contest": 15
+  },
+  {
+    "path": "/not-a-real-page-dec1/",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "404: This page could not be found.",
+    "robots": [
+      "noindex"
+    ]
+  },
+  {
+    "path": "/images/guides/task-prismana-event-tracker-zh-Hans-diagram.webp",
+    "status": 200,
+    "type": "image/webp",
+    "xRobots": null,
+    "decoded": [
+      "  pixelWidth: 640",
+      "  pixelHeight: 640"
+    ]
+  }
+]

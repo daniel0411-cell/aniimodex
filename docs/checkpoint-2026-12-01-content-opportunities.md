@@ -108,3 +108,7 @@ December 4 Glamour phase and Starfrost farming above. Prefer extending existing
 pages. Suggested next execution: collectible scope and Prismana resource decision
 first; then EXP/currency after authoritative details are verified. Do not publish
 these research leads as established mechanics or manufacture missing numbers.
+
+Rechecked official /newslist after implementation: first visible item remains
+November27 S2 announcement100342, followed by November26 contest/FAQ and
+November23 update100312. No newer complete S2 patch/carryover data established.

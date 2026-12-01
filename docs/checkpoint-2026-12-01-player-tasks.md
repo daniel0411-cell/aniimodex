@@ -54,5 +54,19 @@ Human editorial review covered claims, relevance and this rights gap.
 
 ## Release
 
-Pending fresh remote comparison, push through Cloudflare Git integration and
-production HTML/resource/browser verification. No manual duplicate deployment.
+Fresh pre-push fetch: still 0/0 against b7aeff1. Committed b7d9adf and pushed
+main; Cloudflare Git deployment became visible at the canonical host. No manual
+upload performed. Verified 15 three-language article/home/hub URLs return200;
+9 updated/new article dates and widgets match. robots.txt/sitemap200; unknown
+URL404 with noindex. Existing tracker diagram200 image/webp, decoded640x640.
+Canonical pages preserve max-image-preview:large. See production.json.
+Python urllib lacked a usable local certificate chain; repeated using system
+curl with certificate verification enabled. No TLS checks disabled.
+Optional Wrangler status query unavailable because package was not installed;
+actual formal-host responses and browser content establish publication.
+
+Production browser screenshots: desktop.jpg actual1365x900, mobile.jpg actual
+390x900. Both tracker views show the live deadline widget with no document
+horizontal overflow. The viewport capability affected the most recently created
+tab; measured actual dimensions and captured desktop from that tab. Restored the
+default viewport after testing. No ad clicks or account settings changed.
