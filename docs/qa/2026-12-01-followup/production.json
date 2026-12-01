@@ -1,0 +1,77 @@
+[
+  {
+    "path": "/en/guide/aniimo-egg-heist/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "large": true,
+    "newContent": true
+  },
+  {
+    "path": "/en/guide/aniimo-forms-explained/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "large": true,
+    "newContent": true
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-egg-heist/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "large": true,
+    "newContent": true
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-forms-explained/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "large": true,
+    "newContent": true
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-egg-heist/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "large": true,
+    "newContent": true
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-forms-explained/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "large": true,
+    "newContent": true
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "mime": "text/plain; charset=utf-8"
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "mime": "application/xml"
+  },
+  {
+    "path": "/images/guides/task-egg-heist-en-diagram.webp",
+    "status": 200,
+    "mime": "image/webp"
+  },
+  {
+    "path": "/images/guides/missing-qa-20261201.webp",
+    "status": 404,
+    "mime": "text/html; charset=utf-8",
+    "noindex": true
+  },
+  {
+    "path": "/en/qa-missing-20261201/",
+    "status": 404,
+    "mime": "text/html; charset=utf-8",
+    "noindex": true
+  }
+]

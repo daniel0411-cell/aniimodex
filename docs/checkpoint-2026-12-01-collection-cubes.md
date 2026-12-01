@@ -78,3 +78,13 @@ reviewed. Existing image build checks preserve body/social/schema consistency.
 
 Pre-push fresh fetch succeeded; remote remained d0f6b38. Production verification
 and screenshots to be recorded after the Cloudflare Git deployment completes.
+
+Released content commit c2d8e67 to main via Cloudflare Git integration. All six
+localized guides verified200 with new content, Dec1 modified date and large
+image preview policy. robots/sitemap200; retained English diagram200 image/webp,
+decoded640x640 using sips. Unknown page and missing image404 with noindex.
+See production.json. Browser verified actual1365x900 desktop Egg Heist and
+390x900 mobile forms on formal canonical host, new content visible and no
+whole-document overflow. Mobile tables retain their existing internal horizontal
+scroll, so all columns require a swipe. Saved desktop.jpg/mobile.jpg; restored
+default viewport. QA does not establish gameplay outcomes or search thumbnails.
