@@ -1,0 +1,162 @@
+{
+  "live": false,
+  "cases": [
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "home",
+      "serverSwitch": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "pigment",
+      "unknownBlocked": true,
+      "renewal": true,
+      "swap": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "forms",
+      "anchorPreserved": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "events",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "home",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "pigment",
+      "unknownBlocked": true,
+      "renewal": true,
+      "swap": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "forms",
+      "anchorPreserved": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "events",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "home",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "pigment",
+      "unknownBlocked": true,
+      "renewal": true,
+      "swap": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "forms",
+      "anchorPreserved": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "events",
+      "serverSwitch": true
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "home",
+      "serverSwitch": true
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "pigment",
+      "unknownBlocked": true,
+      "renewal": true,
+      "swap": true
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "forms",
+      "anchorPreserved": true
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "events",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "home",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "pigment",
+      "unknownBlocked": true,
+      "renewal": true,
+      "swap": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "forms",
+      "anchorPreserved": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "events",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "home",
+      "serverSwitch": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "pigment",
+      "unknownBlocked": true,
+      "renewal": true,
+      "swap": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "forms",
+      "anchorPreserved": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "events",
+      "serverSwitch": true
+    }
+  ],
+  "allowedAdRequests": 0
+}

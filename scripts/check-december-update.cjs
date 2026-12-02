@@ -35,7 +35,7 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
  for(const slug of ['aniimo-forms-explained','aniimo-prismana-event-tracker','aniimo-co-dev-contest']) {
   const html=read(slug);
   const plain=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
-  assert(html.includes('"dateModified":"2026-12-01"'));
+  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : '"dateModified":"2026-12-02"'));
   for(const m of plain.matchAll(/href="(\/[^"]+)"/g)) {
    const [path,hash]=m[1].split('#');
    if(!path.startsWith(`/${locale}/guide/`)||path.includes('?')) continue;
@@ -43,7 +43,10 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
    if(hash) assert(target.includes(`id="${hash}"`),`Broken anchor ${m[1]}`);
   }
  }
+ const pigment=read('aniimo-prismana-potential-breeding-guide');
+ for(const value of ['10.99%', '9.95%', '0.55%', '0.50%', '0.00%', 'Renewal Pigment']) assert(pigment.includes(value));
  const forms=read('aniimo-forms-explained');
+ for(const value of ['3%', '0.20%', '0.10%', '0.05%', '1,000', '3,000']) assert(forms.includes(value));
  assert(forms.includes('id="prismana-troubleshooting"')&&forms.includes('Prismana Flow'));
  const contest=read('aniimo-co-dev-contest');
  for(const term of ['#AnAniimoIsBorn','10 MB','2027-02-14 23:59','2027-02-14 15:59','2027-02-14 11:59','100323','100322']) assert(contest.includes(term),`${locale}: missing ${term}`);

@@ -296,7 +296,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-prismana-event-tracker',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-02',
     date: '2026-10-13',
     readMinutes: 8,
     relatedToolHrefs: ['/dex'],
@@ -307,7 +307,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-catching-guide',
       'aniimo-holo-battle-interlink',
     ],
-    sourceIds: ['aniimo-part-two-closeout-2026-11-30', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-27-photo-ecology', 'aniimo-november-27-event-timing', 'aniimo-november-26-announcement-2026-11-25', 'aniimo-dev-feedback-2026-11-25', 'aniimo-weekly-planning-2026-11-23', 'aniimo-jaguaraun-delay-2026-11-16', 'aniimo-handbook-orb-2026-11-23', 'aniimo-event-planning-2026-11-21', 'aniimo-snapshots-dash-2026-11-21', 'aniimo-november-12-update-2026-11-12', 'aniimo-prismana-calendar-2026-11-08', 'aniimo-s1-part-two-2026-10-27', 'aniimo-patch-1-1-3857679-2026-10-30', 'aniimo-steam-update-1-1-2026-09-23'],
+    sourceIds: ['aniimo-phase-closeout-2026-12-02', 'aniimo-part-two-closeout-2026-11-30', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-27-photo-ecology', 'aniimo-november-27-event-timing', 'aniimo-november-26-announcement-2026-11-25', 'aniimo-dev-feedback-2026-11-25', 'aniimo-weekly-planning-2026-11-23', 'aniimo-jaguaraun-delay-2026-11-16', 'aniimo-handbook-orb-2026-11-23', 'aniimo-event-planning-2026-11-21', 'aniimo-snapshots-dash-2026-11-21', 'aniimo-november-12-update-2026-11-12', 'aniimo-prismana-calendar-2026-11-08', 'aniimo-s1-part-two-2026-10-27', 'aniimo-patch-1-1-3857679-2026-10-30', 'aniimo-steam-update-1-1-2026-09-23'],
   },
   {
     slug: 'aniimo-pre-registration',
@@ -538,7 +538,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-forms-explained',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-02',
     date: '2026-10-11',
     readMinutes: 8,
     relatedToolHrefs: ['/dex'],
@@ -551,7 +551,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-dev-dispatch-roadmap',
       'aniimo-launch-checklist-known-issues',
     ],
-    sourceIds: ['aniimo-cube-choice-2026-12-01', 'aniimo-prismana-world-2026-12-01', 'aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-probability-2026-12-02', 'aniimo-cube-choice-2026-12-01', 'aniimo-prismana-world-2026-12-01', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-official-wiki-basic-2026-10-23',
       'aniimo-s1-part-two-2026-10-27',
       'aniimo-official-sparkling-disclosure-2026-10-27',
@@ -609,7 +609,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-prismana-potential-breeding-guide',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-02',
     element: '暗',
     date: '2026-10-16',
     readMinutes: 7,
@@ -620,7 +620,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-catching-guide',
       'aniimo-dev-dispatch-roadmap',
     ],
-    sourceIds: ['aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-probability-2026-12-02', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-handbook-orb-2026-11-23',
       'aniimo-official-wiki-basic-2026-10-23',
       'aniimo-official-sparkling-disclosure-2026-10-27',

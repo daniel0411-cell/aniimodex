@@ -23,6 +23,11 @@ assert.equal(decide('swap', 'yes', 'no', 'other'), 'locked');
 assert.equal(decide('swap', 'yes', 'yes', 'other'), 'swap');
 assert.equal(decide('original', 'yes', 'unknown', 'unknown'), 'original');
 assert.equal(decide('reroll', 'yes', 'no', 'unknown'), 'reroll');
+for (const status of ['unknown', 'yes', 'no']) assert.equal(decide('renewal', status, 'unknown', 'unknown'), 'renewal');
+assert(details.renewal[0].includes('excluding Shadow and Dazzling'));
+assert(details.reroll[0].includes('currently applied style'));
+assert(!details.reroll[0].includes('gives no hue distribution'));
+
 assert.equal(decide('pod', 'yes', 'unknown', 'unknown'), 'checkSpecies');
 assert.equal(decide('pod', 'yes', 'unknown', 'other'), 'pod');
 for (const key of Object.keys(titles)) {
@@ -51,6 +56,6 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
   assert(!html.includes('noindex'));
   const sitemap = readFileSync('out/sitemap.xml', 'utf8');
   const entry = [...sitemap.matchAll(/<url>(.*?)<\/url>/gs)].find((m) => m[1].includes(`<loc>https://aniimodex.com/${locale}/guide/${slug}/</loc>`));
-  assert(entry?.[1].includes('<lastmod>2026-11-25</lastmod>'));
+  assert(entry?.[1].includes('<lastmod>2026-12-02</lastmod>'));
 }
 console.log('Sparkling operation checks passed: unknown inputs, exclusions, individual unlocks, preserved Potential and three-locale static fallback.');

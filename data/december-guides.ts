@@ -4,6 +4,9 @@ const text = (locale: string) => (en: string, hans: string, hant: string) => loc
 export function getDecemberBlocks(locale: string, slug: string): B[] {
   const t = text(locale);
   if (slug === 'aniimo-prismana-event-tracker') return [
+    {t:'h',c:t('December 2–4: finish this phase before starting the next','12月2–4日：先收尾，再看下一期','12月2–4日：先收尾，再看下一期')},
+    {t:'p',c:t('Carnival’s published window has ended. Home Resource Exchange ends December 2 at 03:59 in each server clock; use the status below rather than assuming every server changes at Beijing midnight. Next, check photo/ecology phase-3 targets and unlocked claims before December 4 03:59. Glamour Star phase 3 begins at 04:00 that day, but its actual theme and scoring requirements still need the in-game panel. Do not copy an older phase’s outfit as a verified solution.','嘉年华公告窗口已结束。家园 Resource Exchange 按各服12月2日03:59截止，请按下方状态核对，不要按北京时间零点判断所有服。接着在12月4日03:59前检查摄影／生态第三期目标与已解锁奖励；当天04:00开始 Glamour Star 第三期，实际主题与评分条件仍须看游戏面板，不能把旧一期搭配当本期确定答案。','嘉年華公告視窗已結束。家園 Resource Exchange 按各服12月2日03:59截止，請按下方狀態核對，不要按北京時間零點判斷所有服。接著在12月4日03:59前檢查攝影／生態第三期目標與已解鎖獎勵；當天04:00開始 Glamour Star 第三期，實際主題與評分條件仍須看遊戲面板，不能把舊一期搭配當本期確定答案。')},
+    {t:'link',href:'https://www.aniimo.com/newslist/detail/100244',c:t('Published photo/ecology and Glamour phase windows','官方摄影／生态及Glamour换期排程','官方攝影／生態及Glamour換期排程')},
     {t:'h',c:t('Choose your server: next deadlines and personal checks','选择服务器：下一截止与自查清单','選擇伺服器：下一截止與自查清單')},
     {t:'eventDeadlines'},
     {t:'link',href:'/guide/aniimo-forms-explained#prismana-troubleshooting',c:t('Nurture triggered but no Prismana? Check the world and map','培育触发后没找到Prismana？核对世界与地图','培育觸發後沒找到Prismana？核對世界與地圖')},
@@ -25,6 +28,7 @@ export function getDecemberBlocks(locale: string, slug: string): B[] {
   return [
     {t:'h',c:t('Nurture but no Prismana: which world should I check?','培育后没遇到Prismana：该查看哪个世界？','培育後沒遇到Prismana：該查看哪個世界？')},
     {t:'p',c:t('If Prismana Flow triggered while you were visiting another player, return to your own world and check its map. The October 27 official update explicitly places that spawned Prismana in your own world. Repeatedly searching the host’s world can miss this step. This is an announced mechanic, not our gameplay test.','如果在好友世界触发了Prismana Flow，先回自己的世界查看地图。10月27日官方更新明确说明，此时生成的Prismana在自己的世界；一直搜索房主世界可能漏掉这一步。这是公告机制说明，不是本站实机测试。','如果在好友世界觸發了Prismana Flow，先回自己的世界查看地圖。10月27日官方更新明確說明，此時生成的Prismana在自己的世界；一直搜尋房主世界可能漏掉這一步。這是公告機制說明，不是本站實機測試。')},
+    ...prismanaProbabilityBlocks(locale),
     {t:'table',head:[t('What happened?','遇到的情况','遇到的情況'),t('Next check','下一步检查','下一步檢查')],rows:[
       [t('Lucky / superLucky in another world','在别人世界触发Lucky／superLucky','在別人世界觸發Lucky／superLucky'),t('The added Prismatic Energy goes to your own world; a surge can spawn Prismana. Energy gain alone does not mean every action spawned one.','增加的Prismatic Energy归自己的世界；触发surge时有机会生成Prismana。获得能量不代表每次操作都已生成。','增加的Prismatic Energy歸自己的世界；觸發surge時有機會生成Prismana。獲得能量不代表每次操作都已生成。')],
       [t('Prismana Flow triggered elsewhere','在别人世界触发Prismana Flow','在別人世界觸發Prismana Flow'),t('The notice describes full energy or a Lucky / superLucky surge. Return home and inspect your own-world map before repeating Nurture.','公告列明满能量或Lucky／superLucky触发surge的情况；继续培育前，先回自己世界检查地图。','公告列明滿能量或Lucky／superLucky觸發surge的情況；繼續培育前，先回自己世界檢查地圖。')],
@@ -82,4 +86,46 @@ export function getCoDevGuide(locale: string): LaunchGuide {
       {t:'li',c:t('Eligibility and license have been read; private contact fields are correct; retain your submission record.','已阅读资格与授权条款，私密联系字段无误，并保留投稿记录。','已閱讀資格與授權條款，私密聯絡欄位無誤，並保留投稿紀錄。')},
     ],
   };
+}
+
+/** Scoped official disclosure, observed December 2; not a new patch date. */
+export function pigmentProbabilityBlocks(locale: string): B[] {
+  const t = text(locale);
+  return [
+    {t:'h',c:t('Ordinary Pigment: start with the current style','普通 Pigment：先看当前使用的样式','普通 Pigment：先看目前使用的樣式')},
+    {t:'p',c:t('The current official disclosure publishes three Pigment tables. It excludes the style currently applied, not every style this individual has unlocked before. A return to an earlier unlocked style remains possible. Percentages below are rounded by the source; do not normalize them into new exact probabilities. On phones, swipe the table sideways to see all columns.','官方当前披露分三张 Pigment 表，排除当前使用样式，不是排除这个体以前解锁过的所有样式。仍可能回到先前解锁色。下列百分比由来源四舍五入，不要重新归一化成新的精确概率；手机可左右滑动表格查看全部列。','官方目前披露分三張 Pigment 表，排除目前使用樣式，不是排除這個體以前解鎖過的所有樣式。仍可能回到先前解鎖色。下列百分比由來源四捨五入，不要重新正規化成新的精確機率；手機可左右滑動表格查看全部欄。')},
+    {t:'table',head:[t('Current style','当前样式','目前樣式'),t('Ordinary Type I–X outcome','普通 Type I–X 结果','普通 Type I–X 結果'),'Dazzling','Shadow'],rows:[
+      [t('One ordinary Type I–X','某一普通 Type I–X','某一普通 Type I–X'),t('Current type 0.00%; each other ordinary type 10.99%','当前类型0.00%；其他普通类型各10.99%','目前類型0.00%；其他普通類型各10.99%'),'0.55%','0.55%'],
+      ['Dazzling',t('Each ordinary type 9.95%','各普通类型9.95%','各普通類型9.95%'),'0.00%','0.50%'],
+      ['Shadow',t('Each ordinary type 9.95%','各普通类型9.95%','各普通類型9.95%'),'0.50%','0.00%'],
+    ]},
+    {t:'h',c:t('Same goal, different operation: do not substitute item rules','目标相似，道具规则不能互换','目標相似，道具規則不能互換')},
+    {t:'table',head:[t('Operation','操作','操作'),t('What is established','已确认范围','已確認範圍')],rows:[
+      ['Hue Swap',t('Select a hue unlocked on this exact individual; uses the displayed Credits cost. No random roll is needed.','选择这个体已解锁的指定色，按界面消耗 Credits，不需要随机重洗。','選擇這個體已解鎖的指定色，按介面消耗 Credits，不需要隨機重洗。')],
+      ['Sparkling Pigment',t('Random style using the starting-style table above. Previously unlocked outcomes can repeat; the announcement lists 2 Sigils for duplicates, not a Pigment refund.','按上表起始样式随机换色，可能重复先前解锁结果；公告列重复返还2枚 Sigil，不是退回 Pigment。','按上表起始樣式隨機換色，可能重複先前解鎖結果；公告列重複返還2枚 Sigil，不是退回 Pigment。')],
+      ['Renewal Pigment',t('The November 26 notice says one Sparkling Pigment not already owned, excluding Shadow and Dazzling. This does not establish direct recoloring, exact-color selection or a form unlock. Check the actual item pool.','11月26日公告说获得1个尚未拥有的 Sparkling Pigment，排除 Shadow、Dazzling；不是已确认的直接换色、指定颜色自选或解锁形态，须核对实际道具池。','11月26日公告說取得1個尚未擁有的 Sparkling Pigment，排除 Shadow、Dazzling；不是已確認的直接換色、指定顏色自選或解鎖形態，須核對實際道具池。')],
+      [t('Cube / Sigil','Cube／Sigil','Cube／Sigil'),t('Use their own source column. World capture, non-Heist eggs, Heist eggs and Sigil application are different rows of conditions; Pigment odds do not apply to them.','按各自来源栏核对。野外捕获、非夺蛋蛋、夺蛋蛋与 Sigil 使用条件不同，不能套用 Pigment 概率。','按各自來源欄核對。野外捕獲、非奪蛋蛋、奪蛋蛋與 Sigil 使用條件不同，不能套用 Pigment 機率。')],
+    ]},
+    {t:'p',c:t('These are disclosed single-operation outcomes, not a guaranteed number of attempts, a fixed budget or tested gameplay results. The old October announcement did not contain this table; use the current disclosure alongside its operation rules. No price or purchase recommendation is supplied.','以上为披露的单次操作结果，不保证若干次必得，也不是固定预算或实机测量。旧10月公告未包含此表，应结合当前概率页与原操作规则阅读；这里不提供价格或购买建议。','以上為披露的單次操作結果，不保證若干次必得，也不是固定預算或實機測量。舊10月公告未包含此表，應結合目前機率頁與原操作規則閱讀；這裡不提供價格或購買建議。')},
+    {t:'link',href:'https://www.aniimo.com/formula-multipliers',c:t('Official Pigment/style disclosure — checked December 2, no revision date displayed','官方 Pigment／样式披露——12月2日核对，页面未显示修订日期','官方 Pigment／樣式披露——12月2日核對，頁面未顯示修訂日期')},
+  ];
+}
+
+function prismanaProbabilityBlocks(locale: string): B[] {
+  const t = text(locale);
+  return [
+    {t:'h',c:t('Four separate checks: Nurture, energy, lucky and capture','四个环节：培育、能量、lucky 与捕获','四個環節：培育、能量、lucky 與捕獲')},
+    {t:'table',head:[t('System','环节','環節'),t('Official disclosure and next check','官方披露与下一步','官方披露與下一步')],rows:[
+      [t('Nurture using Vein Essence','使用 Vein Essence 培育','使用 Vein Essence 培育'),t('Direct Prismana Flow trigger: 3%. This is not the capture chance, the chance of a particular form or a promise every fixed number of actions.','直接触发 Prismana Flow 为3%；不是捕获率、指定形态概率，也不代表固定若干次必出。','直接觸發 Prismana Flow 為3%；不是捕獲率、指定形態機率，也不代表固定若干次必出。')],
+      [t('Energy progress','能量进度','能量進度'),t('Read your region/world energy and trigger message. A complete conversion between actions and energy, including regional conditions, is not verified here; we do not turn the displayed energy into a guaranteed action count.','核对地区／世界能量与触发提示。本站未确认包括地区条件在内的完整操作与能量换算，不能据显示能量保证固定操作次数。','核對地區／世界能量與觸發提示。本站未確認包括地區條件在內的完整操作與能量換算，不能據顯示能量保證固定操作次數。')],
+      ['lucky / superlucky',t('Checks follow eligible successful catches after the required progress; superlucky is checked first. These are not Vein Essence Nurture attempts. Weekly trigger count changes the probability and guarantee threshold.','达到规定进度后，符合条件的成功捕获参与判定，先判 superlucky；这些判定次数不是 Vein Essence 培育次数。每周触发次数影响概率与保底门槛。','達到規定進度後，符合條件的成功捕獲參與判定，先判 superlucky；這些判定次數不是 Vein Essence 培育次數。每週觸發次數影響機率與保底門檻。')],
+      [t('Catch the spawned Aniimo','捕获已出现目标','捕獲已出現目標'),t('Verify the encounter identity and separate capture conditions. A Flow trigger or lucky guarantee does not promise capture or a desired Sparkling style.','确认遭遇身份，再核对独立捕获条件；Flow 触发或 lucky 保底不保证捕获，也不保证想要的闪光样式。','確認遭遇身分，再核對獨立捕獲條件；Flow 觸發或 lucky 保底不保證捕獲，也不保證想要的閃光樣式。')],
+    ]},
+    {t:'h',c:t('Weekly lucky counters: count checks, not all catches','每周 lucky 计数：判定次数不等于全部捕获数','每週 lucky 計數：判定次數不等於全部捕獲數')},
+    {t:'table',head:[t('Weekly trigger position','本周第几次触发','本週第幾次觸發'),t('Published base chance','披露基础概率','披露基礎機率'),t('Guarantee check threshold','保底判定门槛','保底判定門檻')],rows:[
+      ['lucky · 1–10','1.00%','200'],['lucky · 11+','0.50%','400'],['superlucky · 1','0.20%','500'],['superlucky · 2','0.10%','1,000'],['superlucky · 3+','0.05%','3,000'],
+    ]},
+    {t:'p',c:t('Weekly trigger totals reset Monday 04:00 on each announced server offset (APAC UTC+8, Europe UTC+0, Americas UTC−4). Tumbler checks each successfully caught eligible individual separately; after lucky or superlucky triggers, remaining individuals in that same batch no longer enter checks or add to either guarantee counter. Do not treat one batch as one check, or every caught individual as a check regardless of the trigger. These are different systems from the disclosed 3% direct Flow trigger.','每周触发数量按公告各服偏移在周一04:00重置（亚太 UTC+8、欧洲 UTC+0、美洲 UTC−4）。Tumbler 对每个符合条件且成功捕获的个体单独判定；同批一旦触发 lucky 或 superlucky，剩余个体不再判定，也不累计两种保底。不能把整批当一次，也不能无视中途触发而把每只都算一次。这与披露的3%直接 Flow 触发是不同系统。','每週觸發數量按公告各服偏移在週一04:00重置（亞太 UTC+8、歐洲 UTC+0、美洲 UTC−4）。Tumbler 對每個符合條件且成功捕獲的個體單獨判定；同批一旦觸發 lucky 或 superlucky，剩餘個體不再判定，也不累計兩種保底。不能把整批當一次，也不能無視中途觸發而把每隻都算一次。這與披露的3%直接 Flow 觸發是不同系統。')},
+    {t:'link',href:'https://www.aniimo.com/formula-multipliers',c:t('Official Nurture and lucky disclosure — checked December 2; no publication date shown','官方培育与 lucky 披露——12月2日核对，未显示发布日期','官方培育與 lucky 披露——12月2日核對，未顯示發布日期')},
+  ];
 }

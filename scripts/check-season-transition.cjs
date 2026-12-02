@@ -18,7 +18,7 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
   const html = fs.readFileSync(`out/${locale}/guide/${slug}/index.html`,'utf8');
   const schema = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(m=>{const value=JSON.parse(m[1]);return value['@graph']||[value];}).find(o=>o['@type']==='Article');
   assert(schema,`${locale}/${slug}: Article missing`);
-  assert.equal(schema.dateModified,slug==='aniimo-prismana-event-tracker'?'2026-12-01':'2026-11-30');
+  assert.equal(schema.dateModified,slug==='aniimo-prismana-event-tracker'?'2026-12-02':slug==='aniimo-egg-heist'?'2026-12-01':'2026-11-30');
   assert(schema.datePublished<'2026-11-30',`${slug}: original publication date lost`);
   assert(html.includes('https://www.aniimo.com/en/version-reservation?activity_entry_source=official'));
   const plain = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');

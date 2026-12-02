@@ -13,6 +13,20 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-probability-2026-12-02',
+    url: 'https://www.aniimo.com/formula-multipliers',
+    title: 'Official Pigment, Nurture and lucky probability disclosure — observed December 2',
+    accessedAt: '2026-12-02',
+    evidence: 'Current public HTML read December 2, no publication/revision date shown. Pigment tables separate current ordinary/Dazzling/Shadow styles and exclude the current style, not all previously unlocked hues. Values rounded by source. Vein Essence direct Flow 3%; eligible successful-capture lucky checks, weekly trigger counts and distinct guarantee thresholds; batch checks stop after lucky/superlucky. Adjacent 480/10500 English labels are not used to infer a universal action count. Full dated extracts in checkpoint-2026-12-02-probability-update.md. Not client tests or a newly dated patch.',
+  },
+  {
+    id: 'aniimo-phase-closeout-2026-12-02',
+    url: 'https://www.aniimo.com/newslist/detail/100244',
+    title: 'Photo/ecology closeout and Glamour phase 3 — October 27 notice rechecked December 2',
+    accessedAt: '2026-12-02',
+    evidence: 'Focused reread December 2: photo/ecology phase 3 ends December 4 03:59 per server, Glamour phase 3 begins December 4 04:00 and ends December 11 03:59, Student II. Actual theme/score targets require the panel; no winning outfit or exact threshold invented. Existing event clock handling retained.',
+  },
+  {
     id: 'aniimo-cube-choice-2026-12-01',
     url: 'https://www.aniimo.com/formula-multipliers',
     title: 'World capture guarantees and Sparkling style disclosure',

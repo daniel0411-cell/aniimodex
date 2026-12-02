@@ -13,7 +13,7 @@ export default function SparklingIllustrations({ locale }: { locale: string }) {
       image: 'hue-reroll-editorial',
       title: 'Hue Reroll',
       alt: t('A brush, die and question mark above two identical color swatches illustrate a possible duplicate result.', '画笔、骰子和问号下方是两张相同色卡，表示随机结果可能重复。', '畫筆、骰子和問號下方是兩張相同色卡，表示隨機結果可能重複。'),
-      description: t('Pigment gives a random result and may repeat an unlocked hue. A duplicate returns 2 Sparkling Sigil, not a Pigment refund or a guaranteed new hue.', 'Pigment 结果随机，可能重复已解锁色。重复返还2枚 Sparkling Sigil，不是返还 Pigment，也不保证下次出新色。', 'Pigment 結果隨機，可能重複已解鎖色。重複返還2枚 Sparkling Sigil，不是返還 Pigment，也不保證下次出新色。'),
+      description: t('Ordinary Pigment excludes the current style but may repeat a previously unlocked hue. A duplicate returns 2 Sparkling Sigil, not a Pigment refund or a guaranteed new hue.', '普通 Pigment 排除当前样式，但可能重复先前解锁色。重复返还2枚 Sparkling Sigil，不是返还 Pigment，也不保证下次出新色。', '普通 Pigment 排除目前樣式，但可能重複先前解鎖色。重複返還2枚 Sparkling Sigil，不是返還 Pigment，也不保證下次出新色。'),
     },
     {
       image: 'legendary-pod-editorial',

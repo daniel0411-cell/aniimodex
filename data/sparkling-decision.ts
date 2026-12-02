@@ -1,10 +1,11 @@
-export type SparklingGoal = '' | 'swap' | 'original' | 'reroll' | 'pod' | 'potential';
+export type SparklingGoal = '' | 'swap' | 'original' | 'reroll' | 'renewal' | 'pod' | 'potential';
 export type Confirmation = 'unknown' | 'yes' | 'no';
 export type PodSpecies = 'unknown' | 'other' | 'Irisalis' | 'Helion' | 'Lunara';
 
 export function sparklingDecision(goal: SparklingGoal, sparkling: Confirmation, hue: Confirmation, species: PodSpecies) {
   if (!goal) return 'choose';
   if (goal === 'potential') return 'potential';
+  if (goal === 'renewal') return 'renewal';
   if (goal === 'pod' && ['Irisalis', 'Helion', 'Lunara'].includes(species)) return 'excluded';
   if (sparkling !== 'yes') return 'checkSparkling';
   if (goal === 'original') return 'original';
@@ -13,7 +14,7 @@ export function sparklingDecision(goal: SparklingGoal, sparkling: Confirmation, 
   return hue === 'yes' ? 'swap' : hue === 'no' ? 'locked' : 'checkHue';
 }
 
-// Result wording follows the October 27 announcement, re-read November 3.
+// October/November operation rules plus the disclosure checked December 2.
 export const sparklingDecisionCopy = {
   choose: [
     'Choose the result you want',
@@ -38,6 +39,7 @@ export const sparklingDecisionCopy = {
   swap: ['Use Hue Swap for the unlocked hue', '已解锁色彩对应 Hue Swap', '已解鎖色彩對應 Hue Swap'],
   original: ['Preview Sparkling Original', '查看 Sparkling Original 预览', '查看 Sparkling Original 預覽'],
   reroll: ['Pigment produces a random result', 'Pigment 对应随机结果', 'Pigment 對應隨機結果'],
+  renewal: ['Check Renewal Pigment’s not-owned pool', '核对 Renewal Pigment 的未拥有池', '核對 Renewal Pigment 的未擁有池'],
   checkSpecies: ['Verify the species before replacing the pod', '换球前先确认物种', '換球前先確認物種'],
   excluded: ['The Legendary Aniipod replacement excludes this species', '传奇 Aniipod 替换不适用于这个物种', '傳說 Aniipod 替換不適用於這個物種'],
   pod: ['The announced action replaces the bound pod', '公告中的操作是替换绑定球', '公告中的操作是替換綁定球'],
@@ -76,9 +78,14 @@ export const sparklingDecisionDetail: Record<keyof typeof sparklingDecisionCopy,
     '公告說明任意 Sparkling 伊莫自動獲得 Sparkling Original，即帶閃光效果的初始配色。為隨機替代色消耗 Pigment 前先看此預覽；這裡沒有公布固定切換價格。',
   ],
   reroll: [
-    'A duplicate unlocked hue returns 2 Sparkling Sigil. That is not a Pigment refund or a guaranteed new hue. The announcement gives no hue distribution or guarantee counter, so no number of rolls or spending budget can be promised.',
-    '重复已解锁色彩返还2枚 Sparkling Sigil，不是返还 Pigment，也不是保证下一次出新色。公告未给色彩分布或保底计数，不能承诺次数或预算。',
-    '重複已解鎖色彩返還2枚 Sparkling Sigil，不是返還 Pigment，也不是保證下一次出新色。公告未給色彩分布或保底計數，不能承諾次數或預算。',
+    'Ordinary Pigment excludes the currently applied style, not every hue unlocked before. The official disclosure has different tables for ordinary, Dazzling and Shadow starting styles. An already unlocked result returns 2 Sparkling Sigil under the announcement; this is not a Pigment refund. Check the table below, not Cube or Sigil probabilities. No fixed number of rolls or cost is promised.',
+    '普通 Pigment 排除当前使用样式，不排除所有已解锁色。官方披露按普通、Dazzling、Shadow 起始样式分表。按公告，重复已解锁结果返还2枚 Sparkling Sigil，不是返还 Pigment。请看下方换色表，不要套用 Cube 或 Sigil 概率；不承诺固定次数或费用。',
+    '普通 Pigment 排除目前使用樣式，不排除所有已解鎖色。官方披露按普通、Dazzling、Shadow 起始樣式分表。按公告，重複已解鎖結果返還2枚 Sparkling Sigil，不是返還 Pigment。請看下方換色表，不要套用 Cube 或 Sigil 機率；不承諾固定次數或費用。',
+  ],
+  renewal: [
+    'The November 26 notice says Renewal Pigment grants one Sparkling Pigment you do not already own, excluding Shadow and Dazzling varieties. It does not establish a selector for one exact color, a direct form unlock or a change to Potential. Check the item’s actual eligible pool and owned-item list; this is separate from ordinary Hue Reroll.',
+    '11月26日公告说明 Renewal Pigment 获得1个尚未拥有的 Sparkling Pigment，排除 Shadow 与 Dazzling。它不是已确认的指定颜色自选、直接解锁形态或提升潜能功能。请核对道具实际池与已拥有道具清单；不能与普通 Hue Reroll 混用。',
+    '11月26日公告說明 Renewal Pigment 取得1個尚未擁有的 Sparkling Pigment，排除 Shadow 與 Dazzling。它不是已確認的指定顏色自選、直接解鎖形態或提升潛能功能。請核對道具實際池與已擁有道具清單；不能與普通 Hue Reroll 混用。',
   ],
   checkSpecies: [
     'The announcement expressly excludes Irisalis, Helion and Lunara. Confirm the actual species, then check that the current client offers Use Legendary Aniipod for the exact target and item.',
