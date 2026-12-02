@@ -218,10 +218,10 @@ export function getPartTwoGuide(locale: string, slug: string): LaunchGuide | und
     ],
   };
   if (slug === 'aniimo-version-1-1-update') return {
-    title: t('Aniimo S1 Part 2: Whisperwake Unlock & Level 60–70 Checklist', '伊莫 S1 后半段：Whisperwake 解锁与60–70级成长清单', '伊莫 S1 後半段：Whisperwake 解鎖與60–70級成長清單'),
-    subtitle: t('Check November 26 Lv.45/50 story gates and the revised Breezy/Whisperwake title handoff before spending on Ascension or level 60–70 growth.', '先查11月26日45／50级剧情门槛和 Breezy／Whisperwake 晋升交接，再投入 Ascension 与60–70级成长。', '先查11月26日45／50級劇情門檻和 Breezy／Whisperwake 晉升交接，再投入 Ascension 與60–70級成長。'),
+    title: t('Aniimo EXP & Level Blocked: Handbook, Affinity and 60–70 Gates', '伊莫经验与等级卡点：手册、亲密度和60–70级门槛', '伊莫經驗與等級卡點：手冊、親密度和60–70級門檻'),
+    subtitle: t('Identify which progress stopped, then check its own limits, title and story requirements before spending growth materials.', '先判断哪条进度停止，再核对该系统的上限、称号和剧情条件，避免用错养成材料。', '先判斷哪條進度停止，再核對該系統的上限、稱號和劇情條件，避免用錯養成材料。'),
     tag: t('Progression', '成长清单', '成長清單'),
-    lead: t('For the October 29 update, check story access before spending growth materials. Reaching level 60 does not by itself complete the island story or unlock every level cap. Use the table to identify which gate is blocking your next goal.', '10月29日更新后，先核对剧情入口，再消耗养成材料。达到60级本身不等于完成岛屿剧情或解除所有等级上限；按下表定位当前目标被哪项条件阻挡。', '10月29日更新後，先核對劇情入口，再消耗養成材料。達到60級本身不等於完成島嶼劇情或解除所有等級上限；按下表定位目前目標被哪項條件阻擋。'),
+    lead: t('Start with the exact progress bar. The Hypnyto Handbook has no weekly EXP cap, while each Aniimo has daily and weekly Affinity gain limits. Character and Aniimo level caps have separate promotion requirements. Use the checks below to choose the next useful action.', '先确认具体进度条：Hypnyto 手册没有每周经验上限，单只伊莫的 Affinity 则有每日、每周获得限制；角色和伊莫的等级上限还需分别检查晋升条件。按下表定位，再决定下一步。', '先確認具體進度條：Hypnyto 手冊沒有每週經驗上限，單隻伊莫的 Affinity 則有每日、每週取得限制；角色和伊莫的等級上限還需分別檢查晉升條件。按下表定位，再決定下一步。'),
     body: [
       { t: 'h', c: t('Start here: which goal is blocked?', '先定位：你卡在哪个目标？', '先定位：你卡在哪個目標？') },
       { t: 'link', href: sourceById.get('aniimo-s1-part-two-2026-10-27')!.url, c: t('Checklist updated November 3: October 29 growth announcement', '11月3日更新检查流程：查看10月29日成长公告', '11月3日更新檢查流程：查看10月29日成長公告') },
@@ -254,7 +254,7 @@ export function getPartTwoGuide(locale: string, slug: string): LaunchGuide | und
   };
   if (slug === 'aniimo-egg-heist') return {
     title: t('Aniimo Egg Heist: Fair PVP vs PVE / Chaos', '伊莫 Egg Heist：公平 PVP 与 PVE／Chaos 怎么选', '伊莫 Egg Heist：公平 PVP 與 PVE／Chaos 怎麼選'),
-    subtitle: t('Compare the November 26 collectible boost, missing-item selection and random boxes, plus clarified fair PVP Held Item rules.', '对照11月26日藏品加成、补缺自选与随机箱，再核对公平 PVP 携带装备规则。', '對照11月26日藏品加成、補缺自選與隨機箱，再核對公平 PVP 攜帶裝備規則。'),
+    subtitle: t('Choose a mode and target, prepare resources, check rewards and diagnose missing progress; dated patches are kept in a separate archive.', '按模式、目标、资源准备、领奖与故障排查完成一局；历史补丁单独收起，方便查找。', '按模式、目標、資源準備、領獎與故障排查完成一局；歷史補丁單獨收起，方便查找。'),
     tag: 'Egg Heist',
     lead: t('Choose the mode before preparing a loadout. The October 29 fair PVP test has three competing teams and balanced deployed stats; it is different from the existing PVE / Chaos progression. The final Twine owner wins, not necessarily the team that built most activation.', '先选模式，再准备装备。10月29日新增公平 PVP 测试为三队争夺、出战属性平衡调整，与既有 PVE／Chaos 成长玩法不同。最终 Twine 归属决定胜负，不是累计激活最多的队伍必胜。', '先選模式，再準備裝備。10月29日新增公平 PVP 測試為三隊爭奪、出戰屬性平衡調整，與既有 PVE／Chaos 成長玩法不同。最終 Twine 歸屬決定勝負，不是累計啟用最多的隊伍必勝。'),
     body: [

@@ -233,7 +233,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-egg-heist',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-02',
     date: '2026-10-16',
     readMinutes: 6,
     relatedToolHrefs: ['/dex', '/tools/catch'],
@@ -482,7 +482,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-version-1-1-update',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-02',
     date: '2026-10-11',
     readMinutes: 7,
     relatedToolHrefs: ['/dex', '/tools/catch'],
@@ -494,7 +494,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-holo-battle-interlink',
       'aniimo-prismana-event-tracker',
     ],
-    sourceIds: ['aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-exp-gates-2026-12-02', 'aniimo-affinity-limits-2026-12-02', 'aniimo-november-12-update-2026-11-12', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-steam-update-1-1-2026-09-23',
       'aniimo-s1-part-two-2026-10-27',
       'aniimo-steam-patch-1-0-3616231-2026-09-29',

@@ -1,0 +1,86 @@
+[
+  {
+    "figures": [
+      {
+        "complete": true,
+        "h": 640,
+        "src": "/images/guides/task-version-1-1-update-en-diagram.webp",
+        "w": 640
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "url": "http://127.0.0.1:8765/en/guide/aniimo-version-1-1-update/#section-28",
+    "width": 390
+  },
+  {
+    "figures": [
+      {
+        "complete": true,
+        "h": 640,
+        "src": "/images/guides/task-version-1-1-update-zh-Hans-diagram.webp",
+        "w": 640
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "url": "http://127.0.0.1:8765/zh-Hans/guide/aniimo-version-1-1-update/#section-28",
+    "width": 390
+  },
+  {
+    "figures": [
+      {
+        "complete": true,
+        "h": 640,
+        "src": "/images/guides/task-version-1-1-update-zh-Hant-diagram.webp",
+        "w": 640
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "url": "http://127.0.0.1:8765/zh-Hant/guide/aniimo-version-1-1-update/#section-28",
+    "width": 390
+  },
+  {
+    "figures": [
+      {
+        "complete": true,
+        "h": 640,
+        "src": "/images/guides/task-version-1-1-update-en-diagram.webp",
+        "w": 640
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "url": "http://127.0.0.1:8765/en/guide/aniimo-version-1-1-update/#section-28",
+    "width": 1365
+  },
+  {
+    "figures": [
+      {
+        "complete": true,
+        "h": 640,
+        "src": "/images/guides/task-version-1-1-update-zh-Hans-diagram.webp",
+        "w": 640
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "url": "http://127.0.0.1:8765/zh-Hans/guide/aniimo-version-1-1-update/#section-28",
+    "width": 1365
+  },
+  {
+    "figures": [
+      {
+        "complete": true,
+        "h": 640,
+        "src": "/images/guides/task-version-1-1-update-zh-Hant-diagram.webp",
+        "w": 640
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "url": "http://127.0.0.1:8765/zh-Hant/guide/aniimo-version-1-1-update/#section-28",
+    "width": 1365
+  }
+]

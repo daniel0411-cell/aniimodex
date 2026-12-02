@@ -44,6 +44,21 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
   }
  }
  const pigment=read('aniimo-prismana-potential-breeding-guide');
+ const egg=read('aniimo-egg-heist').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
+ const archive=egg.match(/<details id="patch-history"[^>]*>([\s\S]*?)<\/details>/);
+ assert(archive,`${locale}: dated history needs a native disclosure`);
+ assert(!archive[0].match(/^<details[^>]*\bopen(?:\s|=|>)/),`${locale}: history should start collapsed`);
+ assert(archive[1].includes('Erlath')&&archive[1].includes('100298'),`${locale}: historical evidence lost`);
+ const headings=[...egg.slice(0,egg.indexOf('<details id="patch-history"')).matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m=>m[1]);
+ for(let i=1;i<=5;i++) assert(headings[i-1]?.startsWith(`${i}.`),`${locale}: Egg Heist task order ${i}`);
+ assert(egg.includes('href="#patch-history"'),`${locale}: archive navigation missing`);
+ const growth=read('aniimo-version-1-1-update').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
+ for(const term of ['Handbook','Affinity','Trailblazer II','Trailblazer III','100244','100298']) assert(growth.includes(term));
+ for(const [slug,html] of [['aniimo-egg-heist',egg],['aniimo-version-1-1-update',growth]]) {
+  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  assert.equal(new Set(ids).size,ids.length,`${locale}/${slug}: duplicate anchor`);
+  for(const m of html.matchAll(/href="#([^"]+)"/g)) assert(ids.includes(m[1]),`${locale}/${slug}: broken outline anchor`);
+ }
  for(const value of ['10.99%', '9.95%', '0.55%', '0.50%', '0.00%', 'Renewal Pigment']) assert(pigment.includes(value));
  const forms=read('aniimo-forms-explained');
  for(const value of ['3%', '0.20%', '0.10%', '0.05%', '1,000', '3,000']) assert(forms.includes(value));

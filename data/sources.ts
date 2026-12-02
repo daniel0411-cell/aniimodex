@@ -13,6 +13,20 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-exp-gates-2026-12-02',
+    url: 'https://www.aniimo.com/newslist/detail/100244',
+    title: 'October 27 growth and Handbook rules — reread December 2',
+    accessedAt: '2026-12-02',
+    evidence: 'Browser reread: no weekly Companion Handbook EXP cap; each quest once; weekly quests Monday04:00, season prerequisites and Institute Guide Daily Activity. Dr. Lewis contacts level60+ for assessments; Trailblazer II unlocks Aniimo60–65, III character/Aniimo65–70. No universal daily character EXP cap, fastest farm or guaranteed completion date inferred.',
+  },
+  {
+    id: 'aniimo-affinity-limits-2026-12-02',
+    url: 'https://www.aniimo.com/newslist/detail/100298',
+    title: 'November 12 update notice, published November 9 — Affinity limits reread December 2',
+    accessedAt: '2026-12-02',
+    evidence: 'Browser reread confirms each Aniimo has daily and weekly Affinity gain limits, and Party/Home placement as a gain route. Exact caps and reset hours absent from this notice; not Handbook EXP or character EXP limits. No live-client testing.',
+  },
+  {
     id: 'aniimo-probability-2026-12-02',
     url: 'https://www.aniimo.com/formula-multipliers',
     title: 'Official Pigment, Nurture and lucky probability disclosure — observed December 2',

@@ -1,4 +1,5 @@
 import { getDecemberBlocks } from '@/data/december-guides';
+import { curateEggHeist, getExperienceTriage, type PlayerTaskBlock } from '@/data/player-task-guidance';
 import EventDeadlines from '@/components/guide/EventDeadlines';
 import { getSeasonTransitionBlocks } from '@/data/season-transition';
 import { getNovember26Blocks } from '@/data/november-26-updates';
@@ -16,7 +17,7 @@ import { localizedLanguages } from '@/lib/i18n-metadata';
 import { getGuidePost, getPublishedGuidePosts } from '@/data/guides';
 import { locales } from '@/i18n/routing';
 import { sourceById } from '@/data/sources';
-import { getLaunchGuide, getPracticalSupportBlocks } from '@/data/launch-guides';
+import { getLaunchGuide, getPracticalSupportBlocks, type LaunchGuideBlock } from '@/data/launch-guides';
 import { formIndex } from '@/data/forms';
 import { getAniimoByNumber, getAniimoByName } from '@/lib/aniimo';
 import AniimoLinkList from '@/components/dex/AniimoLinkList';
@@ -50,7 +51,8 @@ export function generateStaticParams() {
 
 /** 文章正文块类型 */
 type Block =
-  | { t: 'p' | 'h' | 'h3' | 'li' | 'quote'; c: string }
+  | PlayerTaskBlock
+  | { t: 'h3'; c: string }
   | { t: 'prismanaSchedule' | 'sparklingDecision' | 'eventDeadlines' }
   | { t: 'link'; c: string; href: string }
   | { t: 'table'; head: string[]; rows: string[][] };
@@ -139,7 +141,13 @@ export default async function GuidePostPage({
   const previousBody = ['getting-started', 'is-aniimo-free-to-play', 'aniimo-catching-guide', 'aniimo-launch-checklist-known-issues', 'aniimo-egg-heist'].includes(post.slug)
     ? [...originalBody, ...practicalBlocks]
     : [...practicalBlocks, ...originalBody];
-  const body = [...getDecemberBlocks(locale, post.slug), ...getSeasonTransitionBlocks(locale, post.slug), ...getNovember26Blocks(locale, post.slug), ...previousBody];
+  const december = getDecemberBlocks(locale, post.slug);
+  const season = getSeasonTransitionBlocks(locale, post.slug);
+  const november = getNovember26Blocks(locale, post.slug);
+  const body: Block[] = post.slug === 'aniimo-egg-heist'
+    ? curateEggHeist(locale, originalBody as LaunchGuideBlock[], practicalBlocks, december, november, season)
+    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...december, ...season, ...november, ...previousBody];
+  const historyStart = body.findIndex(block => block.t === 'history');
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))
     .filter((source) => source !== undefined);
@@ -148,7 +156,7 @@ export default async function GuidePostPage({
     ''
   );
   const outline = body
-    .map((block, index) => block.t === 'h' || block.t === 'h3' ? { index, id: post.slug === 'aniimo-forms-explained' && index === 0 ? 'prismana-troubleshooting' : `section-${index}`, label: block.c, level: block.t } : null)
+    .map((block, index) => (historyStart < 0 || index <= historyStart) && (block.t === 'h' || block.t === 'h3' || block.t === 'history') ? { index, id: block.t === 'history' ? 'patch-history' : post.slug === 'aniimo-forms-explained' && index === 0 ? 'prismana-troubleshooting' : `section-${index}`, label: block.c, level: block.t === 'h3' ? 'h3' : 'h' } : null)
     .filter((item) => item !== null);
   if (post.dataTopic && post.dataTopic !== 'elements') {
     outline.push({ index: body.length, id: 'published-data', label: dataGuide(`${post.dataTopic}Title`), level: 'h' });
@@ -241,6 +249,7 @@ export default async function GuidePostPage({
 
   // 按段落渲染正文块
   const renderedBody: ReactNode[] = [];
+  let historyRenderIndex = -1;
   let listBuffer: string[] = [];
   const flushList = (key: string) => {
     if (listBuffer.length) {
@@ -262,7 +271,9 @@ export default async function GuidePostPage({
     }
     flushList(`list-${i}`);
     if (i === figureIndex && figure) renderedBody.push(figure);
-    if (block.t === 'h') {
+    if (block.t === 'history') {
+      historyRenderIndex = renderedBody.length;
+    } else if (block.t === 'h') {
       renderedBody.push(
         <h2 id={post.slug === 'aniimo-forms-explained' && i === 0 ? 'prismana-troubleshooting' : `section-${i}`} key={i} className="scroll-mt-24 mb-3 mt-8 text-xl font-bold text-text-primary">
           {block.c}
@@ -306,7 +317,9 @@ export default async function GuidePostPage({
       );
     } else if (block.t === 'table') {
       renderedBody.push(
-        <div key={i} className="my-4 overflow-x-auto rounded-lg border border-ink-border" role="region" aria-label={block.head.join(' / ')} tabIndex={0}>
+        <div key={i} className="my-4 min-w-0">
+        {['aniimo-egg-heist', 'aniimo-version-1-1-update'].includes(post.slug) && <p className="mb-2 text-xs text-text-secondary md:hidden">{locale === 'en' ? 'Swipe the table sideways to read every column.' : locale === 'zh-Hant' ? '左右滑動表格可查看全部欄位。' : '左右滑动表格可查看全部列。'}</p>}
+        <div className="overflow-x-auto rounded-lg border border-ink-border" role="region" aria-label={block.head.join(' / ')} tabIndex={0}>
           <table className="w-full min-w-[480px] border-collapse text-sm">
             <thead>
               <tr className="bg-ink-card">
@@ -332,11 +345,22 @@ export default async function GuidePostPage({
             </tbody>
           </table>
         </div>
+        </div>
       );
     }
   });
   flushList('list-end');
   if (figureIndex < 0 && figure) renderedBody.push(figure);
+  const history = historyStart >= 0 ? body[historyStart] : undefined;
+  if (history?.t === 'history' && historyRenderIndex >= 0) {
+    const entries = renderedBody.splice(historyRenderIndex);
+    renderedBody.push(
+      <details id="patch-history" key="patch-history" className="scroll-mt-24 my-8 rounded-lg border border-ink-border p-4">
+        <summary className="cursor-pointer font-semibold text-primary-light">{history.c}</summary>
+        {entries}
+      </details>
+    );
+  }
 
   return (
     <div className="space-y-6">
