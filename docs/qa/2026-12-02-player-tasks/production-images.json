@@ -1,0 +1,194 @@
+[
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-egg-heist-en-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/en/guide/aniimo-egg-heist/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 0,
+        "loaded": false,
+        "src": "/images/guides/task-version-1-1-update-en-diagram.webp",
+        "width": 0
+      }
+    ],
+    "overflow": false,
+    "url": "/en/guide/aniimo-version-1-1-update/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-egg-heist-zh-Hans-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hans/guide/aniimo-egg-heist/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-version-1-1-update-zh-Hans-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hans/guide/aniimo-version-1-1-update/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-egg-heist-zh-Hant-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hant/guide/aniimo-egg-heist/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-version-1-1-update-zh-Hant-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hant/guide/aniimo-version-1-1-update/",
+    "viewport": [
+      390,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-egg-heist-en-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/en/guide/aniimo-egg-heist/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-version-1-1-update-en-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/en/guide/aniimo-version-1-1-update/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-egg-heist-zh-Hans-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hans/guide/aniimo-egg-heist/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-version-1-1-update-zh-Hans-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hans/guide/aniimo-version-1-1-update/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-egg-heist-zh-Hant-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hant/guide/aniimo-egg-heist/",
+    "viewport": [
+      1365,
+      900
+    ]
+  },
+  {
+    "figures": [
+      {
+        "height": 640,
+        "loaded": true,
+        "src": "/images/guides/task-version-1-1-update-zh-Hant-diagram.webp",
+        "width": 640
+      }
+    ],
+    "overflow": false,
+    "url": "/zh-Hant/guide/aniimo-version-1-1-update/",
+    "viewport": [
+      1365,
+      900
+    ]
+  }
+]

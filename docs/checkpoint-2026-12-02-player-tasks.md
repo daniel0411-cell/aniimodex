@@ -69,4 +69,24 @@ remain unknown. Do not turn the workflow into claims of tested mechanics.
 
 ## Production
 
-Pending push and formal-host verification; record actual results below.
+Content commit 31f2f8a pushed to main. Cloudflare Pages check completed success;
+deployment ID 6d24aa47-d679-416d-bf4e-47467963062f.
+
+Formal aniimodex.com verification: all six article URLs HTTP200, dateModified
+December2 and max-image-preview:large. These body-only diagrams still have no
+OG preferred-image claim. All six WebP resources HTTP200, image/webp, byte-for-byte
+equal to built assets (23–27KB). robots.txt/sitemap.xml HTTP200; a nonexistent
+English URL HTTP404 with noindex. See production-http.json.
+
+Browser production: both articles x3 locales x390x900/1365x900, all new headings
+present, no document overflow; history initially closed, opens to Erlath content
+and closes using keyboard Space. All six figures decoded at real 640x640 on
+desktop; phone English EXP was still pending at the first post-scroll sample,
+then decoded on desktop. Local phone English after-scroll decoding had passed.
+This is a timing observation, not an assertion that every initial lazy sample
+loaded immediately. Other production phone figures decoded correctly.
+Saved production-browser.json, production-images.json and four screenshots.
+Viewport restored; temporary QA/research tabs and local server closed.
+
+These checks establish publication and the tested reading paths, not actual
+gameplay, future search-image selection or traffic improvements.

@@ -1,0 +1,159 @@
+[
+  {
+    "path": "/en/guide/aniimo-egg-heist/",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "preview": true,
+    "history": true,
+    "triage": true,
+    "og": [],
+    "articleDate": [
+      "2026-12-02"
+    ]
+  },
+  {
+    "path": "/en/guide/aniimo-version-1-1-update/",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "preview": true,
+    "history": false,
+    "triage": true,
+    "og": [],
+    "articleDate": [
+      "2026-12-02"
+    ]
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-egg-heist/",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "preview": true,
+    "history": true,
+    "triage": true,
+    "og": [],
+    "articleDate": [
+      "2026-12-02"
+    ]
+  },
+  {
+    "path": "/zh-Hans/guide/aniimo-version-1-1-update/",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "preview": true,
+    "history": false,
+    "triage": true,
+    "og": [],
+    "articleDate": [
+      "2026-12-02"
+    ]
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-egg-heist/",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "preview": true,
+    "history": true,
+    "triage": true,
+    "og": [],
+    "articleDate": [
+      "2026-12-02"
+    ]
+  },
+  {
+    "path": "/zh-Hant/guide/aniimo-version-1-1-update/",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/html; charset=utf-8",
+    "updated": true,
+    "preview": true,
+    "history": false,
+    "triage": true,
+    "og": [],
+    "articleDate": [
+      "2026-12-02"
+    ]
+  },
+  {
+    "path": "/images/guides/task-egg-heist-en-diagram.webp",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "image/webp",
+    "bytes": 23424,
+    "matchesBuild": true,
+    "sha256": "ebe971e4b8e2de5c9085b311089f1e36dcd4fd35eef9daf1a36f163e40137101"
+  },
+  {
+    "path": "/images/guides/task-version-1-1-update-en-diagram.webp",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "image/webp",
+    "bytes": 26412,
+    "matchesBuild": true,
+    "sha256": "668d38696ef3554c6c14c84f10a9893b931fd899451b7c61d350b8d6cf59de43"
+  },
+  {
+    "path": "/images/guides/task-egg-heist-zh-Hans-diagram.webp",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "image/webp",
+    "bytes": 24040,
+    "matchesBuild": true,
+    "sha256": "e74a0e07536726cf35b0a2517d4d244d2d52fec0089c8c0cd9adb0cec79f58cf"
+  },
+  {
+    "path": "/images/guides/task-version-1-1-update-zh-Hans-diagram.webp",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "image/webp",
+    "bytes": 24816,
+    "matchesBuild": true,
+    "sha256": "f9ced1e78be41e715309d8ddf6bfd28a2438109b484e3f19fdbed332b547956c"
+  },
+  {
+    "path": "/images/guides/task-egg-heist-zh-Hant-diagram.webp",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "image/webp",
+    "bytes": 24400,
+    "matchesBuild": true,
+    "sha256": "955a9108f97e502706dcd6346ac466d63bf7526bad0256318a9e46c27198f7b2"
+  },
+  {
+    "path": "/images/guides/task-version-1-1-update-zh-Hant-diagram.webp",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "image/webp",
+    "bytes": 25940,
+    "matchesBuild": true,
+    "sha256": "5bfe6f4f323028a86cd5a10397e63c301f252315b25649bbeed888f437a38a62"
+  },
+  {
+    "path": "/robots.txt",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "text/plain; charset=utf-8"
+  },
+  {
+    "path": "/sitemap.xml",
+    "exit": 0,
+    "status": "HTTP/2 200 ",
+    "mime": "application/xml"
+  },
+  {
+    "path": "/en/nonexistent-player-tasks-qa/",
+    "exit": 0,
+    "status": "HTTP/2 404 ",
+    "mime": "text/html; charset=utf-8",
+    "noindex": true
+  }
+]
