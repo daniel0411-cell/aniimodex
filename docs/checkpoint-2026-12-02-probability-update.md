@@ -109,3 +109,24 @@ No new GSC/Bing traffic attribution, gameplay, price/stock, full energy model,
 fixed desired-color guarantee, actual Glamour theme or S2 carryover established.
 Review after the official probability page changes, December4 phase panel, or
 full S2 rules. Prioritize those primary details over another generic preview.
+
+## Production result
+
+Final pre-push fetch remained 3de8d1a, 0/0. Content commit eb503b5 pushed to
+main. Cloudflare Pages deployment 940d1b3f-2488-4ed7-9142-c01e63171a12 succeeded.
+The deployment-specific Pages URL and canonical aniimodex.com both returned
+the new tables and December2 article dates.
+
+Repeated 24 actual formal-host page/viewport cases, three locales x390/1365:
+home current copy/server selection, ordinary-reroll unknown gate, Renewal
+without an irrelevant individual-state gate, Hue Swap individual unlock,
+Pigment table scrolling/values, forms named anchor/new stages and event
+server selection. All passed with no page errors/document overflow.
+Requests to external hosts, including advertising/measurement, were aborted;
+no test inventory/clicks. All independent Chrome instances closed.
+
+Final screenshot review confirms source links separated and readable phone
+content. Saved production.json and phone/desktop screenshots in
+docs/qa/2026-12-02/. Existing images retained; no new asset rights claimed.
+This validates publication and tested reading paths, not actual gameplay,
+search indexing/thumbnail selection, traffic improvement or ad revenue.
