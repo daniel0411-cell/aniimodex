@@ -1,0 +1,294 @@
+{
+  "live": false,
+  "cases": [
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "events",
+      "threeServerClocks": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "egg",
+      "historyKeyboard": true,
+      "tableScroll": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "is-aniimo-free-to-play"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "aniimo-holo-battle-interlink"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "aniimo-rv-homeland-guide"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "aniimo-harvest-gathering-farm-guide"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "aniimo-launch-checklist-known-issues"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "aniimo-forms-explained"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "aniimo-dev-dispatch-roadmap"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "events",
+      "threeServerClocks": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "egg",
+      "historyKeyboard": true,
+      "tableScroll": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "is-aniimo-free-to-play"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "aniimo-holo-battle-interlink"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "aniimo-rv-homeland-guide"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "aniimo-harvest-gathering-farm-guide"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "aniimo-launch-checklist-known-issues"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "aniimo-forms-explained"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "page": "aniimo-dev-dispatch-roadmap"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "events",
+      "threeServerClocks": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "egg",
+      "historyKeyboard": true,
+      "tableScroll": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "is-aniimo-free-to-play"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "aniimo-holo-battle-interlink"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "aniimo-rv-homeland-guide"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "aniimo-harvest-gathering-farm-guide"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "aniimo-launch-checklist-known-issues"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "aniimo-forms-explained"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 390,
+      "page": "aniimo-dev-dispatch-roadmap"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "events",
+      "threeServerClocks": true
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "egg",
+      "historyKeyboard": true,
+      "tableScroll": true
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "is-aniimo-free-to-play"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "aniimo-holo-battle-interlink"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "aniimo-rv-homeland-guide"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "aniimo-harvest-gathering-farm-guide"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "aniimo-launch-checklist-known-issues"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "aniimo-forms-explained"
+    },
+    {
+      "locale": "en",
+      "width": 1365,
+      "page": "aniimo-dev-dispatch-roadmap"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "events",
+      "threeServerClocks": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "egg",
+      "historyKeyboard": true,
+      "tableScroll": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "is-aniimo-free-to-play"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "aniimo-holo-battle-interlink"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "aniimo-rv-homeland-guide"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "aniimo-harvest-gathering-farm-guide"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "aniimo-launch-checklist-known-issues"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "aniimo-forms-explained"
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 1365,
+      "page": "aniimo-dev-dispatch-roadmap"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "events",
+      "threeServerClocks": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "egg",
+      "historyKeyboard": true,
+      "tableScroll": true
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "is-aniimo-free-to-play"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "aniimo-holo-battle-interlink"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "aniimo-rv-homeland-guide"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "aniimo-harvest-gathering-farm-guide"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "aniimo-launch-checklist-known-issues"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "aniimo-forms-explained"
+    },
+    {
+      "locale": "zh-Hant",
+      "width": 1365,
+      "page": "aniimo-dev-dispatch-roadmap"
+    }
+  ],
+  "externalRequestsAllowed": 0
+}

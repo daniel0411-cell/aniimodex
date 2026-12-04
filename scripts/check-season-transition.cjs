@@ -18,7 +18,7 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
   const html = fs.readFileSync(`out/${locale}/guide/${slug}/index.html`,'utf8');
   const schema = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(m=>{const value=JSON.parse(m[1]);return value['@graph']||[value];}).find(o=>o['@type']==='Article');
   assert(schema,`${locale}/${slug}: Article missing`);
-  assert.equal(schema.dateModified,['aniimo-prismana-event-tracker','aniimo-egg-heist'].includes(slug)?'2026-12-02':'2026-11-30');
+  assert.equal(schema.dateModified,slug==='aniimo-pre-registration'||slug==='official-aniimo-dex-status'?'2026-11-30':'2026-12-04');
   assert(schema.datePublished<'2026-11-30',`${slug}: original publication date lost`);
   assert(html.includes('https://www.aniimo.com/en/version-reservation?activity_entry_source=official'));
   const plain = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
@@ -33,8 +33,8 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
  assert(registration.includes(`task-pre-registration-${locale}-diagram.webp`));
  const guide=applySeasonTransition(locale,slugs[0],{body:[]});
  assert(guide.title.includes('S2'));
- const texts=JSON.stringify(getSeasonTransitionBlocks(locale,'aniimo-egg-heist'));
- assert(texts.includes('200')&&texts.includes('100%'));
+ const texts=read('aniimo-egg-heist');
+ assert(texts.includes('100%')&&texts.includes('2026-12-10 06:30')&&texts.includes('100359'));
  const home=fs.readFileSync(`out/${locale}/index.html`,'utf8');
  assert(home.includes(`/${locale}/guide/aniimo-pre-registration/`));
  assert(home.includes('14:00 UTC+8'));

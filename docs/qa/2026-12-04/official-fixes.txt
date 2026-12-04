@@ -1,0 +1,39 @@
+Known Issues & Fixes | aniimo
+Aniimo Official Website - Global Launch Announced!
+News Center
+Download Now
+Home
+News Center
+News Details
+Back to News Center
+Known Issues & Fixes
+2026-12-02
+Dear Pathfinders:
+To improve your experience, the Polaris Institute will continue to refine the game and fix known issues. Here’s what we fixed in this update:
+December 1
+[Improvements and Adjustments]
+1. Reduced the number of guards that spawn when you uncover a Prismatic Ancient Relic in a Sanctum in "Operation: Egg Heist".
+2. Shortened the cooldown between turn-ins in the "Nighttime Gathering" event.
+3. Deploying a Giant Magmarex no longer yields Magmarex Eggs of the same size class.
+[Bug Fixes]
+1. Fixed an issue that sometimes prevented players from interacting with Jack during the Journey Quest "Song of Memory".
+2. Fixed an issue that prevented players from completing "Lumin Marking: Dragon’s Vision".
+November 27
+[Bug Fixes]
+1. Fixed an issue that prevented players from using the "Double-Cost Ticket (7 Days)" obtained from Daily Quests in the "Return to Idyll" event.
+2. Fixed an issue that caused incorrect messages to appear in "Operation: Egg Heist".
+3. Fixed an issue where Anii-lytics sometimes failed to display correctly.
+4. Fixed an issue that prevented "Fast-Growing Agave" from mutating.
+5. Fixed an issue that incorrectly reported insufficient items when dyeing outfits.
+6. Fixed an issue where Daily Quests did not refresh correctly in the "Return to Idyll" event.
+7. Fixed an issue that prevented some Pathfinders from claiming survey rewards.
+8. Fixed an issue where switching Face Presets or Makeup Presets had no effect while an affected makeup look was applied.
+9. Fixed an issue with the visual effects of Lunara’s skills.
+——The Polaris Institute Team
+Terms of Use
+Privacy Policy
+Cookies Policy
+Usage Rules for Digital Goods
+Probability Details
+Aniimo Derivative Works Guidelines
+©2025 Pawprint Interactive Entertainment Pte. Ltd. All rights reserved.

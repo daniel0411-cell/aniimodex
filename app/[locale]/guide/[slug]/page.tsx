@@ -1,3 +1,4 @@
+import { getSeasonWrapupBlocks, getCurrentFixBlocks } from '@/data/season-wrapup';
 import { getDecemberBlocks } from '@/data/december-guides';
 import { curateEggHeist, getExperienceTriage, type PlayerTaskBlock } from '@/data/player-task-guidance';
 import EventDeadlines from '@/components/guide/EventDeadlines';
@@ -142,11 +143,12 @@ export default async function GuidePostPage({
     ? [...originalBody, ...practicalBlocks]
     : [...practicalBlocks, ...originalBody];
   const december = getDecemberBlocks(locale, post.slug);
-  const season = getSeasonTransitionBlocks(locale, post.slug);
+  const wrapup = getSeasonWrapupBlocks(locale, post.slug);
+  const season = wrapup.length ? wrapup : getSeasonTransitionBlocks(locale, post.slug);
   const november = getNovember26Blocks(locale, post.slug);
   const body: Block[] = post.slug === 'aniimo-egg-heist'
     ? curateEggHeist(locale, originalBody as LaunchGuideBlock[], practicalBlocks, december, november, season)
-    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...december, ...season, ...november, ...previousBody];
+    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...getCurrentFixBlocks(locale, post.slug), ...december, ...season, ...november, ...previousBody];
   const historyStart = body.findIndex(block => block.t === 'history');
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))

@@ -17,22 +17,18 @@ export function curateEggHeist(locale: string, base: B[], practical: B[], decemb
   const finish = section(base, t('2. Understand the Giga-Egg finish condition', '2. 理解 Giga-Egg 终局判定', '2. 理解 Giga-Egg 終局判定'));
   const recovery = section(base, t('3. PVE recovery and collection checks', '3. PVE 恢复与收集检查', '3. PVE 恢復與收集檢查'));
   const equipment = section(november, t('Fair PVP: which equipment effects still matter?', '公平 PVP：哪些装备效果仍然生效？', '公平 PVP：哪些裝備效果仍然生效？'));
-  const boost = section(november, t('Missing collectibles: rate-up, selection and random boxes', '藏品缺项：加成、自选与随机箱怎么选', '藏品缺項：加成、自選與隨機箱怎麼選'));
   const rewards = section(base, t('November 17 rewards: collectible choice or blind box?', '11月17日奖励：自选收藏品还是盲盒？', '11月17日獎勵：自選收藏品還是盲盒？'));
   const handling = section(base, t('Giga-Egg handling: separate delivered changes from plans', 'Giga-Egg 操作：区分已列调整与后续计划', 'Giga-Egg 操作：區分已列調整與後續計畫'));
   const oldFixHeading = t('Dated fixes: match a remaining symptom', '历史修复：按仍存在的症状排查', '歷史修正：按仍存在的症狀排查');
   const historyStart = base.findIndex(b => b.t === 'h' && b.c === oldFixHeading);
   if (historyStart < 0) throw new Error('Missing Egg Heist history boundary');
-  const seasonTable = season.find(b => b.t === 'table');
-  const carryover = seasonTable?.t === 'table' ? seasonTable.rows.at(-1) : undefined;
-  if (!carryover) throw new Error('Missing season carryover caveat');
   return [
     ...mode,
     { t: 'h', c: t('2. Choose the target before spending a ticket', '2. 用门票前先选目标', '2. 用門票前先選目標') },
     { t: 'p', c: t('Choose one main goal: a hatchable egg, a missing collectible, or rank progress. Compare the selected difficulty’s reward preview and completion requirements. Rank entry, ticket cost and points are separate checks; playing with a lower-rank friend does not establish the points you will receive.', '先选一个主要目标：可孵化的蛋、缺少的藏品，或段位进度。对照所选难度的奖励预览和完成条件；组队准入、门票消耗和段位积分分别核对，与低段位朋友组队不能证明结算会获得多少积分。', '先選一個主要目標：可孵化的蛋、缺少的藏品，或段位進度。對照所選難度的獎勵預覽和完成條件；組隊准入、門票消耗和段位積分分別核對，與低段位朋友組隊不能證明結算會取得多少積分。') },
     ...december.slice(1),
     // Keep the exact rate-up scope once, beside the missing-item decision.
-    ...boost.filter(b => b.t === 'p'),
+    {t:'p',c:t('The older November 26 notice gives +100% common/prized chest and Umbral collectible rates in Team Mode, not a guaranteed missing item. For your last run, the newer December 3 notice closes Egg Heist at December 10 06:30 UTC+8 / December 9 22:30 UTC+0 / 18:30 UTC−4; do not use the older rate-up end as permission to play after closure.','旧11月26日公告列Team Mode宝箱及Umbral普通／珍贵藏品掉率＋100%，不保证补缺；最后一局按新12月3日公告的北京时间12月10日06:30／欧洲12月9日22:30／美洲18:30关闭，不把旧加成截止当作关闭后仍可游玩的依据。','舊11月26日公告列Team Mode寶箱及Umbral普通／珍貴藏品掉率＋100%，不保證補缺；最後一局按新12月3日公告的北京時間12月10日06:30／歐洲12月9日22:30／美洲18:30關閉，不把舊加成截止當作關閉後仍可遊玩的依據。')},
     { t: 'h', c: t('3. Prepare equipment, recovery and a stopping point', '3. 准备装备、恢复资源和停止条件', '3. 準備裝備、恢復資源和停止條件') },
     ...equipment.filter(b => b.t === 'table'),
     { t: 'p', c: t('For PVE / Chaos, agree on the required objective, displayed time limit, keys and recovery budget before entering. Before an optional room, compare the remaining time and resources with that objective. An unknown reward is not guaranteed progress; no fastest Sanctum route or universal loadout has been tested here.', 'PVE／Chaos 入场前与队友约定必须完成的目标、面板时限、钥匙和恢复资源预算。进可选房间前，对照剩余时间与资源能否支撑原目标；未知奖励不计为必得进度。本站未实测最快 Sanctum 路线或通用配装。', 'PVE／Chaos 入場前與隊友約定必須完成的目標、面板時限、鑰匙和恢復資源預算。進可選房間前，對照剩餘時間與資源能否支撐原目標；未知獎勵不計為必得進度。本站未實測最快 Sanctum 路線或通用配裝。') },
@@ -43,6 +39,7 @@ export function curateEggHeist(locale: string, base: B[], practical: B[], decemb
     ...rewards.slice(1),
     ...recovery.filter(b => b.t === 'p' || b.t === 'link'),
     { t: 'h', c: t('5. Diagnose the symptom before another run', '5. 再开一局前按症状排查', '5. 再開一局前按症狀排查') },
+    {t:'p',c:t('December 1 rolling fix: fewer guards spawn when uncovering a Prismatic Ancient Relic in a Sanctum. November 27 also fixes incorrect mode messages. No exact guard count, location-specific drop chance or faster-run result is published; retry the exact symptom on the updated client rather than assuming a new guaranteed route.','12月1日滚动调整：Sanctum揭开Prismatic Ancient Relic时守卫减少；11月27日另修复玩法错误提示。未给具体守卫数、房间掉率或速刷结果，更新后按具体症状复测，不据此推定新保底路线。','12月1日滾動調整：Sanctum揭開Prismatic Ancient Relic時守衛減少；11月27日另修正玩法錯誤提示。未給具體守衛數、房間掉率或速刷結果，更新後按具體症狀複測，不據此推定新保底路線。')},
     { t: 'table', head: [t('Symptom', '症状', '症狀'), t('Next useful check', '下一步检查', '下一步檢查')], rows: [
       [t('Cannot enter', '不能入场', '不能入場'), t('Compare the selected ruleset, everyone’s level/title, current opening window and displayed ticket cost. Do not use the Chaos gate for fair PVP.', '核对所选规则组、全员等级／称号、当前开放时段和门票消耗；不用 Chaos 门槛判断公平 PVP。', '核對所選規則組、全員等級／稱號、目前開放時段和門票消耗；不用 Chaos 門檻判斷公平 PVP。')],
       [t('Settlement egg missing', '结算蛋没找到', '結算蛋沒找到'), t('Match the result’s exact egg and check Inventory Warehouse first. Preserve result, server time and inventory evidence if still missing; repeating the match is not a verified repair.', '先按结算中的准确蛋名检查 Inventory Warehouse；仍缺失则保留结算、服务器时间和库存证据。重打一局不是已确认的修复办法。', '先按結算中的準確蛋名檢查 Inventory Warehouse；仍缺失則保留結算、伺服器時間和庫存證據。重打一局不是已確認的修正辦法。')],
@@ -50,11 +47,9 @@ export function curateEggHeist(locale: string, base: B[], practical: B[], decemb
       [t('Door, Twine or control issue', '门、Twine或操控异常', '門、Twine或操控異常'), t('Update/restart, then reproduce the exact action once. Compare the dated fixes below; capture mode, difficulty, version and trigger if it persists. Historical fixes do not prove every similar symptom is resolved.', '更新重启后复测一次具体操作，对照下方历史修复；仍复现则记录模式、难度、版本与触发步骤。旧修复不能证明全部相似症状均已解决。', '更新重啟後複測一次具體操作，對照下方歷史修正；仍重現則記錄模式、難度、版本與觸發步驟。舊修正不能證明全部相似症狀均已解決。')],
     ] },
     { t: 'link', href: '/guide/aniimo-launch-checklist-known-issues', c: t('Prepare a useful official-support report', '整理可供官方排查的反馈', '整理可供官方排查的回報') },
-    { t: 'h', c: t('Before S2: what is still unknown?', 'S2前：哪些规则仍未确认？', 'S2前：哪些規則仍未確認？') },
-    { t: 'p', c: carryover[1] },
-    ...season.filter(b => b.t === 'link'),
+    ...season,
     ...november.filter(b => b.t === 'link'),
-    { t: 'quote', c: t('This is a curated reading workflow based on the dated official sources below, not a gameplay test. Exact item pools, numeric collectible rates, cross-rank scoring and S2 carryover remain unverified.', '本页按下列有日期的官方来源整理操作顺序，不是实机测试；完整物品池、藏品数值掉率、跨段计分和S2继承仍未核验。', '本頁按下列有日期的官方來源整理操作順序，不是實機測試；完整物品池、藏品數值掉率、跨段計分和S2繼承仍未核驗。') },
+    { t: 'quote', c: t('This is a curated reading workflow based on the dated official sources below, not a gameplay test. Exact item pools, numeric collectible rates, cross-rank scoring remain unverified; named S2 carryover now follows the December 3 notice.', '本页按下列有日期的官方来源整理操作顺序，不是实机测试；完整物品池、藏品数值掉率、跨段计分仍未核验；已点名的S2继承按12月3日公告。', '本頁按下列有日期的官方來源整理操作順序，不是實機測試；完整物品池、藏品數值掉率、跨段計分仍未核驗；已點名的S2繼承按12月3日公告。') },
     { t: 'history', c: t('Dated patches and older developer guidance', '历史补丁与较早开发者说明', '歷史補丁與較早開發者說明') },
     ...finish.slice(1, -1),
     ...handling,

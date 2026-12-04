@@ -13,6 +13,20 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-season-wrapup-2026-12-04',
+    url: 'https://www.aniimo.com/newslist/detail/100359',
+    title: 'Season 1 wrap-up — December 3, read December 4',
+    accessedAt: '2026-12-04',
+    evidence: 'Complete public text read December 4. Egg Heist closes/settles at December 10 06:30 UTC+8; S1 ends07:00. Named asset, old egg/box pool, rank/talent, Home conversion/order and claimed/unclaimed reward rules. Sim rewards lost; Interlink prior-period rewards mailed; qualified Handbook/Achievement/rank rewards mailed; some existing S1 mail expires. Regional energy and spawned uncaught Prismana retained. Exact extracts in docs/qa/2026-12-04/official-wrapup.txt. No actual account settlement or S2 client access tested; unspecified conversion rates, future exchange dates and unnamed item rules stay unknown.',
+  },
+  {
+    id: 'aniimo-december-fixes-2026-12-04',
+    url: 'https://www.aniimo.com/newslist/detail/100275',
+    title: 'Known Issues & Fixes — December 2 page, November 27 / December 1 body',
+    accessedAt: '2026-12-04',
+    evidence: 'Public current text read December 4, retained in docs/qa/2026-12-04/official-fixes.txt. Fewer Sanctum relic guards, shorter Nighttime Gathering turn-in cooldown; Jack/Song of Memory and Dragon’s Vision fixes. November27 Return to Idyll ticket/daily refresh, Agave mutation and survey claim fixes. Announcement scope only, not gameplay tests, exact counts/timers, mutation rates or universal compensation.',
+  },
+  {
     id: 'aniimo-exp-gates-2026-12-02',
     url: 'https://www.aniimo.com/newslist/detail/100244',
     title: 'October 27 growth and Handbook rules — reread December 2',

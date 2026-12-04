@@ -1,7 +1,14 @@
-/** December 1 editorial plan from primary announcements, not live client availability. */
+/** December 4 editorial plan from primary announcements, not live client availability. */
 export function getNovemberPlanningCards(locale: string) {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
   return [
+    {
+      date: '12/10 · 06:30 → 07:00 UTC+8',
+      title:t('S1 closes: claim before the right cutoff','S1关闭：分清领奖截止','S1關閉：分清領獎截止'),
+      action:t('Egg Heist closes at 06:30, S1 at 07:00 Beijing time. Sim unclaimed rewards are lost; Interlink prior-period rewards are mailed. Check the updated item-by-item handoff.','北京时间06:30夺蛋关闭，07:00结束S1；Sim未领奖励失效，Interlink上期未领邮件发放。按更新后的逐项规则交接。','北京時間06:30奪蛋關閉，07:00結束S1；Sim未領獎勵失效，Interlink上期未領郵件發放。按更新後的逐項規則交接。'),
+      href:'/guide/aniimo-prismana-event-tracker',
+    },
+
     {
       date: '12/10 · 14:00 UTC+8',
       title: t('S2 registration · chosen-character rewards', 'S2预约 · 选定角色领奖', 'S2預約 · 選定角色領獎'),
@@ -11,7 +18,7 @@ export function getNovemberPlanningCards(locale: string) {
     {
       date: '12/10 · S2 preview',
       title: t('Echoes of the Singing Sea · plan by task', 'Echoes of the Singing Sea · 按目标准备', 'Echoes of the Singing Sea · 按目標準備'),
-      action: t('Review the announced Aniimo, four regions, Egg Heist changes and winter/Home events. Preview names do not establish a full roster, unlock requirements or S1 resource carryover.', '查看已预告伊莫、四个区域、夺蛋调整及冬季／家园活动；预告名称不能证明完整图鉴、解锁门槛或S1资源继承。', '查看已預告伊莫、四個區域、奪蛋調整及冬季／家園活動；預告名稱不能證明完整圖鑑、解鎖門檻或S1資源繼承。'),
+      action: t('Review the announced Aniimo, four regions, Egg Heist changes and winter/Home events. Preview names do not establish a full roster or unlock requirements; use the December 3 wrap-up for named S1 carryover.', '查看已预告伊莫、四个区域、夺蛋调整及冬季／家园活动；预告名称不能证明完整图鉴或解锁门槛；点名S1继承以12月3日收尾公告为准。', '查看已預告伊莫、四個區域、奪蛋調整及冬季／家園活動；預告名稱不能證明完整圖鑑或解鎖門檻；點名S1繼承以12月3日收尾公告為準。'),
       href: '/guide/aniimo-dev-dispatch-roadmap',
     },
     {

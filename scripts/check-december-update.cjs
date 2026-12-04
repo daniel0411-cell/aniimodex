@@ -10,7 +10,7 @@ assert.equal(deadlineEnd(get('carnival'),8),Date.parse('2026-12-01T04:00Z'));
 assert.equal(deadlineEnd(get('carnival'),0),Date.parse('2026-12-01T12:00Z'));
 assert.equal(deadlineEnd(get('carnival'),-4),Date.parse('2026-12-01T16:00Z'));
 for(const offset of [8,0,-4]) {
- for(const id of ['handbook','registration','gracewing']) assert.equal(deadlineEnd(get(id),offset),deadlineEnd(get(id),8));
+ for(const id of ['egg','sim','handbook','registration','gracewing']) assert.equal(deadlineEnd(get(id),offset),deadlineEnd(get(id),8));
  for(const item of items) {
   const end=deadlineEnd(item,offset);
   assert.equal(deadlineStatus(item,offset,end),'ended');
@@ -21,7 +21,11 @@ for(const offset of [8,0,-4]) {
 }
 assert.equal(deadlineEnd(get('home'),8),Date.parse('2026-12-01T20:00Z'));
 assert.equal(deadlineClock(get('registration'),-4),'2026-12-10 02:00');
-assert.equal(deadlineClock(get('handbook'),0),'2026-12-09 23:59');
+assert.equal(deadlineClock(get('handbook'),0),'2026-12-09 23:00');
+assert.equal(deadlineClock(get('egg'),8),'2026-12-10 06:30');
+assert.equal(deadlineClock(get('egg'),-4),'2026-12-09 18:30');
+assert.equal(deadlineEnd(get('sim'),8),deadlineEnd(get('handbook'),8));
+assert.equal(deadlineEnd(get('handbook'),8)-deadlineEnd(get('egg'),8),30*60*1000);
 assert.equal(deadlineClock(get('gracewing'),-4),'2026-12-10 16:00');
 const during=Date.parse('2026-12-01T06:00Z');
 assert.equal(deadlineStatus(get('carnival'),8,during),'ended');
@@ -35,7 +39,7 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
  for(const slug of ['aniimo-forms-explained','aniimo-prismana-event-tracker','aniimo-co-dev-contest']) {
   const html=read(slug);
   const plain=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
-  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : '"dateModified":"2026-12-02"'));
+  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : '"dateModified":"2026-12-04"'));
   for(const m of plain.matchAll(/href="(\/[^"]+)"/g)) {
    const [path,hash]=m[1].split('#');
    if(!path.startsWith(`/${locale}/guide/`)||path.includes('?')) continue;
@@ -52,6 +56,12 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
  const headings=[...egg.slice(0,egg.indexOf('<details id="patch-history"')).matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(m=>m[1]);
  for(let i=1;i<=5;i++) assert(headings[i-1]?.startsWith(`${i}.`),`${locale}: Egg Heist task order ${i}`);
  assert(egg.includes('href="#patch-history"'),`${locale}: archive navigation missing`);
+ for(const term of ['100359','2026-12-10 06:30','Rookie Egg Hunter III','Rising Egg Scout III','Pro Egg Snatcher IV','Honeyglow Starine']) assert(egg.includes(term),`${locale}: missing carryover ${term}`);
+ const budget=read('is-aniimo-free-to-play').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
+ assert(budget.includes('2026-12-10 07:00')&&!budget.includes('2026-12-10 07:59'),`${locale}: conflicting Handbook closure`);
+ assert(budget.includes('1:2000')&&budget.includes('100359'));
+ const holo=read('aniimo-holo-battle-interlink').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
+ assert(holo.includes(locale==='en'?'no longer':'不再')&&holo.includes(locale==='en'?'mailed':'邮件')||locale==='zh-Hant'&&holo.includes('郵件'));
  const growth=read('aniimo-version-1-1-update').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
  for(const term of ['Handbook','Affinity','Trailblazer II','Trailblazer III','100244','100298']) assert(growth.includes(term));
  for(const [slug,html] of [['aniimo-egg-heist',egg],['aniimo-version-1-1-update',growth]]) {
