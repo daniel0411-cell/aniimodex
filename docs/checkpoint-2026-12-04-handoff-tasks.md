@@ -69,4 +69,25 @@ phone screenshot overwritten with the final build. All three localized Stamp
 examples independently checked for 1:2000 arithmetic, including zero remainder.
 
 Pre-publication fresh fetch: main a307f74, 0 local /0 remote.
-Production deployment and captures: pending.
+
+## Production result
+
+Content commit bc4843c pushed to main. Cloudflare Pages check completed success;
+deployment1c57a158-4698-4206-b3b4-2958510aefb2. All nine canonical article URLs
+returned200 and contain the new content, December4 dateModified, primary source
+and max-image-preview:large. robots.txt and sitemap.xml returned200; the reused
+catch body image returned image/webp and decoded808x475, matching its registry.
+An unknown path returns404 with noindex. See production-http.json (13 URLs).
+
+Production browser18 cases: three owners ×three languages ×390x900/1365x900.
+No document overflow, broken in-page anchors or broken completed image loads;
+new content present in all cases. All phone pages show the table swipe hint.
+Traditional Chinese desktop Stamp section and Simplified Chinese phone Irisalis
+section inspected visually; captures saved. Phone ArrowRight moves the table
+120px inside its341px region (480px content), without widening the page.
+Browser viewport reset and QA tab closed. No ad clicks or gameplay testing.
+
+Python's bundled certificate chain initially could not validate HTTPS. HTTP QA
+was rerun successfully with system curl and normal certificate validation;
+no TLS verification was disabled. No new code after production acceptance.
+No claim of Google recrawl, preferred image selection, CTR or traffic increase.

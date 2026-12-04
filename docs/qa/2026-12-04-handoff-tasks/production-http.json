@@ -1,0 +1,109 @@
+[
+  {
+    "url": "https://aniimodex.com/en/guide/aniimo-catching-guide/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/en/guide/aniimo-prismana-event-tracker/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/en/guide/is-aniimo-free-to-play/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hans/guide/aniimo-catching-guide/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hans/guide/aniimo-prismana-event-tracker/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hans/guide/is-aniimo-free-to-play/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hant/guide/aniimo-catching-guide/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hant/guide/aniimo-prismana-event-tracker/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hant/guide/is-aniimo-free-to-play/",
+    "status": 200,
+    "mime": "text/html",
+    "source": true,
+    "modified": true,
+    "preview": true,
+    "content": true
+  },
+  {
+    "url": "https://aniimodex.com/robots.txt",
+    "status": 200,
+    "mime": "text/plain"
+  },
+  {
+    "url": "https://aniimodex.com/sitemap.xml",
+    "status": 200,
+    "mime": "application/xml"
+  },
+  {
+    "url": "https://aniimodex.com/images/guides/catch-tool-zh-Hans.webp",
+    "status": 200,
+    "mime": "image/webp",
+    "bytes": 18538,
+    "dimensions": [
+      808,
+      475
+    ]
+  },
+  {
+    "url": "https://aniimodex.com/zh-Hans/handoff-qa-not-a-real-page/",
+    "status": 404,
+    "mime": "text/html",
+    "noindex": true
+  }
+]
