@@ -67,3 +67,27 @@ captures. All third-party requests including ads blocked, no ad clicks. Browser
 closed in finally. Existing diagrams unchanged; this is not a gameplay test.
 
 Pre-publication fresh fetch remained b38410c, 0 local / 0 remote.
+
+## Production result
+
+Content commit464bc0c pushed and remote main confirmed at
+464bc0c216ef8aada7529f066133c002eb949410. Cloudflare Pages check succeeded;
+deploymentade803e3-66dc-489a-8e5a-4c0d1340aa85. Its dedicated hostname
+https://ade803e3.aniimodex.pages.dev/en/guide/aniimo-egg-heist/ returns200 and
+contains the new06:30 cutoff and named carryover materials.
+
+Canonical host: all27 article URLs returned200, dateModifiedDecember4 and
+max-image-preview:large, with current primary-source links. robots.txt,
+sitemap.xml and the reused Egg diagram returned200 (image/webp for the image).
+See `production-http.json`. No claim of Google recrawl or improved rankings.
+
+Production browser:54 cases passed, same three locales and390x900/1365x900
+viewports,9article owners plus home, no page errors or document overflow.
+Server switches show06:30/22:30/18:30; mobile tables scroll within their region;
+history initially closed and responds to click/keyboard; form anchor retained.
+Six screenshots and `production-browser.json` saved. Visually inspected English
+phone and Traditional Chinese desktop production captures. All external hosts
+blocked, no actual ad loading/clicks, isolated Chrome closed in finally.
+
+Post-release fresh fetch still0/0 at464bc0c before this evidence-only record.
+No site code or content changes after production acceptance.
