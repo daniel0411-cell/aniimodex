@@ -207,7 +207,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-catching-guide',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-04',
     relatedToolHrefs: ['/tools/catch'],
     date: '2026-10-14',
     readMinutes: 5,
@@ -216,7 +216,7 @@ export const guidePosts: GuidePost[] = [
       'what-is-aniimo',
       'aniimo-launch-checklist-known-issues',
     ],
-    sourceIds: ['aniimo-dev-feedback-2026-11-25',
+    sourceIds: ['aniimo-season-wrapup-2026-12-04', 'aniimo-dev-feedback-2026-11-25',
       'aniimo-playstation-10018491',
       'aniimo-official-catch-disclosure-2026-10-27',
       'aniimo-steam-patch-1-0-3616231-2026-09-29',

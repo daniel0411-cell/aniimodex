@@ -320,7 +320,7 @@ export default async function GuidePostPage({
     } else if (block.t === 'table') {
       renderedBody.push(
         <div key={i} className="my-4 min-w-0">
-        {['aniimo-egg-heist', 'aniimo-version-1-1-update'].includes(post.slug) && <p className="mb-2 text-xs text-text-secondary md:hidden">{locale === 'en' ? 'Swipe the table sideways to read every column.' : locale === 'zh-Hant' ? '左右滑動表格可查看全部欄位。' : '左右滑动表格可查看全部列。'}</p>}
+        {['aniimo-egg-heist', 'aniimo-version-1-1-update', 'aniimo-catching-guide', 'aniimo-prismana-event-tracker', 'is-aniimo-free-to-play'].includes(post.slug) && <p className="mb-2 text-xs text-text-secondary md:hidden">{locale === 'en' ? 'Swipe the table sideways to read every column.' : locale === 'zh-Hant' ? '左右滑動表格可查看全部欄位。' : '左右滑动表格可查看全部列。'}</p>}
         <div className="overflow-x-auto rounded-lg border border-ink-border" role="region" aria-label={block.head.join(' / ')} tabIndex={0}>
           <table className="w-full min-w-[480px] border-collapse text-sm">
             <thead>
