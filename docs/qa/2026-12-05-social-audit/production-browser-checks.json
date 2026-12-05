@@ -1,0 +1,164 @@
+[
+  {
+    "locale": "zh-Hans",
+    "egg": "可保留并在S2开启，但S1藏品池不增加S2藏品。囤此箱不能补S2藏品；它是藏品容器，不是可孵化伊莫蛋。",
+    "rank": "S2起始段位：Pro Egg Snatcher IV",
+    "layout": {
+      "height": 900,
+      "images": [
+        {
+          "h": 640,
+          "loaded": true,
+          "w": 640
+        }
+      ],
+      "scroll": 390,
+      "width": 390
+    }
+  },
+  {
+    "locale": "zh-Hans",
+    "unknown": "尚未选中对应规则。不要套用相似道具规则，请把游戏内全名与公告核对。"
+  },
+  {
+    "locale": "zh-Hant",
+    "egg": "可保留並在S2開啟，但S1藏品池不增加S2藏品。囤此箱不能補S2藏品；它是藏品容器，不是可孵化伊莫蛋。",
+    "rank": "S2起始段位：Pro Egg Snatcher IV",
+    "layout": {
+      "height": 900,
+      "images": [
+        {
+          "h": 0,
+          "loaded": false,
+          "w": 0
+        }
+      ],
+      "scroll": 390,
+      "width": 390
+    }
+  },
+  {
+    "locale": "zh-Hant",
+    "unknown": "尚未選中對應規則。不要套用相似道具規則，請把遊戲內全名與公告核對。"
+  },
+  {
+    "locale": "en",
+    "kind": "home-seeds",
+    "result": "Record each exact item and quantity; these convert to Home Coin at an unspecified rate. Do not count them as S2 planting seeds. Check the actual conversion after the update.",
+    "layout": {
+      "height": 900,
+      "scroll": 390,
+      "width": 390
+    }
+  },
+  {
+    "locale": "en",
+    "kind": "home-crops",
+    "result": "Keep obtained crops. Separate harvested inventory from seeds and unfinished products; seed conversion is not permission to delete harvested crops. New orders and crop values still need checking."
+  },
+  {
+    "locale": "en",
+    "kind": "home-unknown",
+    "result": "No matching rule selected. Do not apply a similar item’s rule; compare the full in-game name with the official notice."
+  },
+  {
+    "locale": "zh-Hans",
+    "kind": "home-seeds",
+    "result": "分别记录准确道具及数量；按未公布比例转Home Coin，不能计入S2待种种子。更新后核对实际转换结果。",
+    "layout": {
+      "height": 900,
+      "scroll": 390,
+      "width": 390
+    }
+  },
+  {
+    "locale": "zh-Hans",
+    "kind": "home-crops",
+    "result": "已获得作物保留。收获库存、种子和未完成产品分开；种子转换不等于要清掉已收获作物，新订单及价值仍需核对。"
+  },
+  {
+    "locale": "zh-Hans",
+    "kind": "home-unknown",
+    "result": "尚未选中对应规则。不要套用相似道具规则，请把游戏内全名与公告核对。"
+  },
+  {
+    "locale": "zh-Hant",
+    "kind": "home-seeds",
+    "result": "分別記錄準確道具及數量；按未公布比例轉Home Coin，不能計入S2待種種子。更新後核對實際轉換結果。",
+    "layout": {
+      "height": 900,
+      "scroll": 390,
+      "width": 390
+    }
+  },
+  {
+    "locale": "zh-Hant",
+    "kind": "home-crops",
+    "result": "已取得作物保留。收穫庫存、種子和未完成產品分開；種子轉換不等於要清掉已收穫作物，新訂單及價值仍需核對。"
+  },
+  {
+    "locale": "zh-Hant",
+    "kind": "home-unknown",
+    "result": "尚未選中對應規則。不要套用相似道具規則，請把遊戲內全名與公告核對。"
+  },
+  {
+    "locale": "en",
+    "slug": "aniimo-egg-heist",
+    "desktop": {
+      "height": 900,
+      "scrollWidth": 1365,
+      "width": 1365
+    },
+    "result": "S2 starting rank: Pro Egg Snatcher IV"
+  },
+  {
+    "locale": "en",
+    "slug": "aniimo-rv-homeland-guide",
+    "desktop": {
+      "height": 900,
+      "scrollWidth": 1365,
+      "width": 1365
+    },
+    "result": "Record the active cycle and collect its output when ready. That current cycle can finish, then production stops; this does not establish that another S1 cycle can be started after closure."
+  },
+  {
+    "locale": "zh-Hans",
+    "slug": "aniimo-egg-heist",
+    "desktop": {
+      "height": 900,
+      "scrollWidth": 1365,
+      "width": 1365
+    },
+    "result": "S2起始段位：Pro Egg Snatcher IV"
+  },
+  {
+    "locale": "zh-Hans",
+    "slug": "aniimo-rv-homeland-guide",
+    "desktop": {
+      "height": 900,
+      "scrollWidth": 1365,
+      "width": 1365
+    },
+    "result": "记录当前周期，完成后收取产出。允许完成当前周期，之后生产停止；不证明关闭后还能再开S1周期。"
+  },
+  {
+    "locale": "zh-Hant",
+    "slug": "aniimo-egg-heist",
+    "desktop": {
+      "height": 900,
+      "scrollWidth": 1365,
+      "width": 1365
+    },
+    "result": "S2起始段位：Pro Egg Snatcher IV"
+  },
+  {
+    "locale": "zh-Hant",
+    "slug": "aniimo-rv-homeland-guide",
+    "desktop": {
+      "height": 900,
+      "scrollWidth": 1365,
+      "width": 1365
+    },
+    "result": "記錄目前週期，完成後收取產出。允許完成目前週期，之後生產停止；不證明關閉後還能再開S1週期。"
+  }
+]

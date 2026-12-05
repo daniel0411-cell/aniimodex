@@ -51,7 +51,7 @@ Images: no social artwork copied, no gameplay/UI fabricated. Existing owned diag
 
 ## Verification / deployment
 
-In progress; append actual completed checks, viewports, screenshot paths and production commit after verification. No production success claimed yet.
+Deployment completed in the follow-up authorized release below. Earlier blocker notes are retained as historical evidence, not the current release status.
 
 ### Completed checks and current blocker
 
@@ -68,3 +68,14 @@ In progress; append actual completed checks, viewports, screenshot paths and pro
 Final saved sources: `npm run build` completed successfully (498 static pages generated), including type checking, image sitemap enrichment, image checks and both December/season-lookup checks. Image verification: 93 editorial records, 306 Dex pages, 111 canonical image-sitemap URLs. Full log: `docs/qa/2026-12-05-social-audit/build.log`. No code/content edits occurred after this final build started.
 
 All changes are held in a local Git commit, not pushed/deployed. Production is unchanged. Actual accepted responsive viewports: **none this task**, due to the browser connection failure; neither viewport nor screenshot acceptance is claimed. Next release step is browser QA of native selectors (normal/unknown/rank boundary values), 1365×900 desktop and 390×900 mobile, images and overflow, then fresh fetch/push/deployment/production checks under the existing authorization.
+
+### Authorized release and production acceptance — December 5
+
+The user subsequently explicitly requested direct deployment. Browser access recovered. Fresh fetch succeeded with the command-local direct connection; main was clean at `5a106fc695d246867be9966d11e1a0838840237d`, one local-only / zero remote-only commits relative to `fa103c9`. Pushed main without force. GitHub's Cloudflare Pages check completed **success** for this exact content commit (deployment `6e3fba93-d0b1-4d55-84f9-8decf7d7dbb3`). This supersedes the earlier local-only hold.
+
+- All 24 changed production pages returned successfully and contained their new task-specific answers, official preview citation, substantive December 5 modification date and `max-image-preview:large`. See `docs/qa/2026-12-05-social-audit/production-pages.json`.
+- Actual browser viewports: **1365×900 desktop** and **390×900 phone**. Both changed interactive owners were checked in all three languages at both sizes. Document scroll widths matched viewport widths (1365 / 390); wide data tables remain locally scrollable on mobile.
+- Interactions verified: named hatchable egg versus collectible box; rank boundaries (Pro Egg Snatcher IV → Rookie Egg Hunter III, Elite Egg Seeker I → Rising Egg Scout III, Egg Emperor → Pro Egg Snatcher IV); unknown fallback; Home seed conversion versus retained harvested crops and current production cycle. Localized results and unknown messages worked. See `production-browser-checks.json` (supplemented by these observed English boundary checks).
+- Existing localized Egg Heist diagrams decoded at their true **640×640** dimensions in the browser; initial offscreen lazy loading was rechecked after loading. All three first-party files returned HTTP 200 / `image/webp`. Robots returned 200; `/en/404/` retained HTTP 404 and noindex. See `production-resources.json`.
+- Screenshots: `production-desktop.jpg` (1365×720 crop from the actual 1365×900 desktop viewport, omitting the bottom advertising area) and `production-mobile.jpg` (390×900). These show this site's published query UI, not gameplay. The temporary viewport override was reset. No ad links were clicked; an obstructing interstitial was dismissed using Close ad.
+- No content, source data, UI or image asset changed after the successful local build. This follow-up only adds release evidence. Unverified gameplay, asset-rights and detailed-mechanics gaps above remain unresolved; deployment does not establish search indexing, thumbnail selection or traffic gains.

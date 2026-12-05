@@ -1,0 +1,43 @@
+[
+  {
+    "url": "https://aniimodex.com/images/guides/task-egg-heist-en-diagram.webp",
+    "status": "HTTP/2 200 ",
+    "mime": [
+      "content-type: image/webp"
+    ],
+    "bytes": 23424
+  },
+  {
+    "url": "https://aniimodex.com/images/guides/task-egg-heist-zh-Hans-diagram.webp",
+    "status": "HTTP/2 200 ",
+    "mime": [
+      "content-type: image/webp"
+    ],
+    "bytes": 24040
+  },
+  {
+    "url": "https://aniimodex.com/images/guides/task-egg-heist-zh-Hant-diagram.webp",
+    "status": "HTTP/2 200 ",
+    "mime": [
+      "content-type: image/webp"
+    ],
+    "bytes": 24400
+  },
+  {
+    "url": "https://aniimodex.com/robots.txt",
+    "status": "HTTP/2 200 ",
+    "mime": [
+      "content-type: text/plain; charset=utf-8"
+    ],
+    "bytes": 2743
+  },
+  {
+    "url": "https://aniimodex.com/en/404/",
+    "status": "HTTP/2 404 ",
+    "mime": [
+      "content-type: text/html; charset=utf-8"
+    ],
+    "bytes": 5657,
+    "noindex": true
+  }
+]
