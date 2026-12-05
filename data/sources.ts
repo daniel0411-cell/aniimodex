@@ -13,6 +13,13 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-s2-illustrated-2026-12-05',
+    url: 'https://www.aniimo.com/newslist/detail/100372',
+    title: 'December 3 illustrated S2 preview — factual panels read December 5',
+    accessedAt: '2026-12-05',
+    evidence: 'Original image panels read in browser: three dated Year-End Gift mails; exact gift quantities; named four ecosystem Prismana; dated Vein Abundance region pairs; Tempestra and returning Legendary Dec18–Mar3; Frostwingel Handbook and Malevsera Achievement Dec10–Jan20; Conchkid Starfrost Wishes Dec18–Jan20; Home Starfrost Ode Dec10–Jan20, base/mutated crop labels and activity sequence; Egg Heist five maps/seven Collectibles. Date ranges lack timezone/hours, no exact cutoffs inferred. December11–13 row has no clearly named exclusive; no species assigned. No live S2 tests, full choice-egg pool, Handbook edition, recipes, rates, prices or access gates established. Research scope in docs/checkpoint-2026-12-05-social-audit.md.',
+  },
+  {
     id: 'aniimo-season-wrapup-2026-12-04',
     url: 'https://www.aniimo.com/newslist/detail/100359',
     title: 'Season 1 wrap-up — December 3, read December 4',

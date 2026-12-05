@@ -1,3 +1,5 @@
+import {getDecemberPreviewBlocks} from '@/data/december-preview';
+import SeasonLookup from '@/components/guide/SeasonLookup';
 import { getSeasonWrapupBlocks, getCurrentFixBlocks } from '@/data/season-wrapup';
 import { getDecemberBlocks } from '@/data/december-guides';
 import { curateEggHeist, getExperienceTriage, type PlayerTaskBlock } from '@/data/player-task-guidance';
@@ -55,6 +57,7 @@ type Block =
   | PlayerTaskBlock
   | { t: 'h3'; c: string }
   | { t: 'prismanaSchedule' | 'sparklingDecision' | 'eventDeadlines' }
+  | {t:'seasonLookup';kind:'egg'|'rank'|'home'}
   | { t: 'link'; c: string; href: string }
   | { t: 'table'; head: string[]; rows: string[][] };
 
@@ -143,12 +146,13 @@ export default async function GuidePostPage({
     ? [...originalBody, ...practicalBlocks]
     : [...practicalBlocks, ...originalBody];
   const december = getDecemberBlocks(locale, post.slug);
+  const previewBlocks = getDecemberPreviewBlocks(locale, post.slug);
   const wrapup = getSeasonWrapupBlocks(locale, post.slug);
   const season = wrapup.length ? wrapup : getSeasonTransitionBlocks(locale, post.slug);
   const november = getNovember26Blocks(locale, post.slug);
   const body: Block[] = post.slug === 'aniimo-egg-heist'
-    ? curateEggHeist(locale, originalBody as LaunchGuideBlock[], practicalBlocks, december, november, season)
-    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...getCurrentFixBlocks(locale, post.slug), ...december, ...season, ...november, ...previousBody];
+    ? curateEggHeist(locale, originalBody as LaunchGuideBlock[], practicalBlocks, december, november, [...previewBlocks, ...season])
+    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...getCurrentFixBlocks(locale, post.slug), ...(post.slug === 'aniimo-forms-explained' ? [...december, ...previewBlocks] : [...previewBlocks, ...december]), ...season, ...november, ...previousBody];
   const historyStart = body.findIndex(block => block.t === 'history');
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))
@@ -287,6 +291,8 @@ export default async function GuidePostPage({
           {block.c}
         </h3>
       );
+    } else if (block.t === 'seasonLookup') {
+      renderedBody.push(<SeasonLookup key={i} locale={locale} kind={block.kind} />);
     } else if (block.t === 'eventDeadlines') {
       renderedBody.push(<EventDeadlines key={i} locale={locale} />);
     } else if (block.t === 'prismanaSchedule') {

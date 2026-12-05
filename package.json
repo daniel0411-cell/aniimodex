@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && npm run sitemap:images && npm run images:check && npm run content:december",
-    "content:december": "node scripts/check-december-update.cjs",
+    "content:december": "node scripts/check-december-update.cjs && node scripts/check-season-lookup.cjs",
     "lint": "next lint",
     "seo:audit": "node scripts/seo-audit.mjs",
     "seo:indexnow": "node scripts/submit-indexnow.mjs",

@@ -1,0 +1,140 @@
+
+> game-tools-station@0.1.0 build
+> next build && npm run sitemap:images && npm run images:check && npm run content:december
+
+  ▲ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/498) ...
+   Generating static pages (124/498) 
+   Generating static pages (248/498) 
+   Generating static pages (373/498) 
+ ✓ Generating static pages (498/498)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    2.7 kB          111 kB
+├ ○ /_not-found                          873 B          88.3 kB
+├ ● /[locale]                            1.09 kB         124 kB
+├   ├ /en
+├   ├ /zh-Hant
+├   └ /zh-Hans
+├ ● /[locale]/abilities                  2 kB            118 kB
+├   ├ /en/abilities
+├   ├ /zh-Hant/abilities
+├   └ /zh-Hans/abilities
+├ ● /[locale]/about                      2.7 kB          111 kB
+├   ├ /en/about
+├   ├ /zh-Hant/about
+├   └ /zh-Hans/about
+├ ● /[locale]/contact                    2.7 kB          111 kB
+├   ├ /en/contact
+├   ├ /zh-Hant/contact
+├   └ /zh-Hans/contact
+├ ● /[locale]/dex                        8.32 kB         173 kB
+├   ├ /en/dex
+├   ├ /zh-Hant/dex
+├   └ /zh-Hans/dex
+├ ● /[locale]/dex/[number]               306 B           116 kB
+├   ├ /en/dex/001
+├   ├ /en/dex/002
+├   ├ /en/dex/003
+├   └ [+303 more paths]
+├ ● /[locale]/elements/[element]         1.62 kB         118 kB
+├   ├ /en/elements/light
+├   ├ /en/elements/fire
+├   ├ /en/elements/ice
+├   └ [+24 more paths]
+├ ● /[locale]/evolutions                 306 B           116 kB
+├   ├ /en/evolutions
+├   ├ /zh-Hant/evolutions
+├   └ /zh-Hans/evolutions
+├ ● /[locale]/guide                      306 B           116 kB
+├   ├ /en/guide
+├   ├ /zh-Hant/guide
+├   └ /zh-Hans/guide
+├ ● /[locale]/guide/[slug]               12 kB           134 kB
+├   ├ /en/guide/aniimo-co-dev-contest
+├   ├ /en/guide/getting-started
+├   ├ /en/guide/aniimo-release-date
+├   └ [+105 more paths]
+├ ● /[locale]/guide/how-we-verify        1.62 kB         118 kB
+├   ├ /en/guide/how-we-verify
+├   ├ /zh-Hant/guide/how-we-verify
+├   └ /zh-Hans/guide/how-we-verify
+├ ● /[locale]/locations                  2.94 kB         119 kB
+├   ├ /en/locations
+├   ├ /zh-Hant/locations
+├   └ /zh-Hans/locations
+├ ● /[locale]/privacy                    2.7 kB          111 kB
+├   ├ /en/privacy
+├   ├ /zh-Hant/privacy
+├   └ /zh-Hans/privacy
+├ ● /[locale]/terms                      2.69 kB         111 kB
+├   ├ /en/terms
+├   ├ /zh-Hant/terms
+├   └ /zh-Hans/terms
+├ ● /[locale]/tools                      3.87 kB         113 kB
+├   ├ /en/tools
+├   ├ /zh-Hant/tools
+├   └ /zh-Hans/tools
+├ ● /[locale]/tools/catch                6.34 kB         115 kB
+├   ├ /en/tools/catch
+├   ├ /zh-Hant/tools/catch
+├   └ /zh-Hans/tools/catch
+├ ● /[locale]/tools/team-builder         5.95 kB         171 kB
+├   ├ /en/tools/team-builder
+├   ├ /zh-Hant/tools/team-builder
+├   └ /zh-Hans/tools/team-builder
+├ ● /[locale]/tools/twine                3.91 kB         120 kB
+├   ├ /en/tools/twine
+├   ├ /zh-Hant/tools/twine
+├   └ /zh-Hans/tools/twine
+├ ● /[locale]/tools/type-chart           21.2 kB         178 kB
+├   ├ /en/tools/type-chart
+├   ├ /zh-Hant/tools/type-chart
+├   └ /zh-Hans/tools/type-chart
+├ ○ /apple-icon.png                      0 B                0 B
+├ ○ /icon.png                            0 B                0 B
+├ ○ /robots.txt                          0 B                0 B
+└ ○ /sitemap.xml                         0 B                0 B
++ First Load JS shared by all            87.5 kB
+  ├ chunks/117-2aabd58e08c04598.js       31.9 kB
+  ├ chunks/fd9d1056-74f123d80c103dde.js  53.6 kB
+  └ other shared chunks (total)          1.95 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses getStaticProps)
+
+
+> game-tools-station@0.1.0 sitemap:images
+> node scripts/enrich-image-sitemap.mjs
+
+Image sitemap: 111 existing URLs enriched; URL membership and dates preserved.
+
+> game-tools-station@0.1.0 images:check
+> node --test scripts/enrich-image-sitemap.test.mjs && node scripts/check-editorial-images.mjs
+
+✔ preserves sitemap records and only adds registered canonical indexable body images (8.857275ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 265.315556
+Editorial image checks passed: 93 records, 3 guides, 306 Dex pages; dimensions, body/schema/social alignment, local resources and preview policy.
+Image sitemap checked: 111 canonical existing URLs with registered body images.
+
+> game-tools-station@0.1.0 content:december
+> node scripts/check-december-update.cjs && node scripts/check-season-lookup.cjs
+
+PASS: local/global clock boundaries, inclusive final minute, next deadline, expiry, and 3-locale content/routes/anchors.
+PASS: 25 rank choices, tier boundaries, invalid/unknown input, distinct egg/box pools and Home material categories.
+PASS: all eight updated answers rendered in three locales with source and substantive modification date.
