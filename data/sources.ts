@@ -13,6 +13,13 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-s2-dec10-update-2026-12-09',
+    url: 'https://steamcommunity.com/games/4126040/announcements/detail/1851095567591655',
+    title: 'Season 2: Echoes of the Singing Sea, Part I – December 10 Update Notice',
+    accessedAt: '2026-12-09',
+    evidence: 'Official Steam update notice published December 8, 2026 and read in full December 9. Confirms server maintenance windows (Apac Dec 10 07:00-15:00 UTC+8; Europe Dec 9 23:00-Dec 10 07:00 UTC+0; Americas Dec 9 19:00-Dec 10 03:00 UTC-4) and 500 Glimmer compensation; Tempestra event (Dec 18 10:00-Mar 4, 2027 07:59 per server, Student I) and Legendary Aniipod: Echoes of the Singing Sea; 69 new Aniimo additions and four Whisperwake Isles areas; Vein Abundance (Dec 11 04:00-Jan 18 03:59, Student II) and weekly Monday 04:00 Prismana rotations; Field Research: Investigate the Anomaly; Companion Handbook Frostwingel (Perfect Potential in Advanced Edition, max Lv. 1000, Season 4 Home return); Egg Heist Crystal Mine Cavern receding tide, new Umbral guards, S2 gear core attributes, three Chip categories and inventory Ruins egg sale; Starfrost Ode Home Season (to Jan 20/21, 2027), RV Lv. 23-25, facility locking and Plot Codes; Aniipod Ultra rework (7+ recommended Innate Potential); native macOS Steam support, Steam Deck compatibility verification, PS5 DualSense motion flight, and PS5/PS5 Pro/Xbox super resolution. Announcement scope only; checked prior to December 10 maintenance completion.',
+  },
+  {
     id: 'aniimo-s2-illustrated-2026-12-05',
     url: 'https://www.aniimo.com/newslist/detail/100372',
     title: 'December 3 illustrated S2 preview — factual panels read December 5',

@@ -65,7 +65,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
     const html = fs.readFileSync(`out/${locale}/guide/${slug}/index.html`, 'utf8');
     const body = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '');
     for (const term of terms) assert(body.includes(term), `${locale}/${slug}: missing ${term}`);
-    assert(html.includes('"dateModified":"2026-12-05"'), `${locale}/${slug}: modification date`);
+    assert(html.includes(slug === 'is-aniimo-free-to-play' ? '"dateModified":"2026-12-05"' : '"dateModified":"2026-12-09"'), `${locale}/${slug}: modification date`);
     assert(body.includes('100372'), `${locale}/${slug}: preview citation`);
   }
 }

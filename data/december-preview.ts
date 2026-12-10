@@ -11,6 +11,7 @@ export const decemberPreviewSlugs = [
   'aniimo-rv-homeland-guide',
   'aniimo-harvest-gathering-farm-guide',
   'aniimo-dev-dispatch-roadmap',
+  'aniimo-platforms',
 ] as const;
 export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
   const t = (en: string, zh: string, hant: string) =>
@@ -27,6 +28,12 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
     'Official December 3 illustrated preview — read December 5',
     '官方12月3日图文预告——12月5日核对',
     '官方12月3日圖文預告——12月5日核對'
+  );
+  const dec8Source = link(
+    'https://steamcommunity.com/games/4126040/announcements/detail/1851095567591655',
+    'Official December 8 update notice (maintenance Dec 10) — read December 9',
+    '官方12月8日维护更新公告（12月10日上线）——12月9日核对',
+    '官方12月8日維護更新公告（12月10日上線）——12月9日核對'
   );
   const dateNote = p(
     'These are announced future windows, not live availability on December 5. The artwork gives dates without exact hours or timezone; January–March follow December into 2027. Check the in-game notice for eligibility and server cutoffs.',
@@ -105,6 +112,45 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         'S2限定Prismana周次与地区对应',
         'S2限定Prismana週次與地區對應'
       ),
+      h(
+        'December 8 update notice: S2 maintenance windows, Handbook details & Tempestra schedule',
+        '12月8日官方更新公告：S2维护时刻、手册细节与Tempestra排期',
+        '12月8日官方更新公告：S2維護時刻、手冊細節與Tempestra排期'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('Item', '项目', '項目'),
+          t('Confirmed in Dec 8 notice', '12月8日公告确认细节', '12月8日公告確認細節'),
+        ],
+        rows: [
+          [
+            t('Maintenance & Compensation', '停服维护与补偿', '停服維護與補償'),
+            t(
+              'Apac Dec 10 07:00–15:00 (UTC+8); Europe Dec 9 23:00–Dec 10 07:00 (UTC+0); Americas Dec 9 19:00–Dec 10 03:00 (UTC-4). Compensation: Glimmer ×500 (register before S3 update).',
+              '亚太 12月10日 07:00–15:00 (UTC+8)；欧服 12月9日 23:00–12月10日 07:00 (UTC+0)；美服 12月9日 19:00–12月10日 03:00 (UTC-4)。补偿 Glimmer ×500（S3前注册可领）。',
+              '亞太 12月10日 07:00–15:00 (UTC+8)；歐服 12月9日 23:00–12月10日 07:00 (UTC+0)；美服 12月9日 19:00–12月10日 03:00 (UTC-4)。補償 Glimmer ×500（S3前註冊可領）。'
+            ),
+          ],
+          [
+            'Tempestra & Overture',
+            t(
+              'Tempestra runs Dec 18 10:00 – Mar 4, 2027 07:59 per server (Student I). Overture of Singing Sea login runs until Jan 20 23:59 (UTC+0) / 19:59 (UTC-4) / Jan 21 07:59 (UTC+8).',
+              'Tempestra 活动为各服 12月18日 10:00 – 2027年3月4日 07:59（需 Student I）。Overture of Singing Sea 累计登录至 1月20日 23:59 (UTC+0) / 19:59 (UTC-4) / 1月21日 07:59 (UTC+8)。',
+              'Tempestra 活動為各服 12月18日 10:00 – 2027年3月4日 07:59（需 Student I）。Overture of Singing Sea 累計登入至 1月20日 23:59 (UTC+0) / 19:59 (UTC-4) / 1月21日 07:59 (UTC+8)。'
+            ),
+          ],
+          [
+            t('Companion Handbook (Frostwingel)', '伙伴手册（Frostwingel）', '夥伴手冊（Frostwingel）'),
+            t(
+              'Advanced Edition grants 1 Prismana Frostwingel (Perfect Potential) and 1 Frostwingel Soul (for evolution). Max Lv. 1000 (repeatable after Lv. 100); returns in Season 4 Home gameplay.',
+              '高级版包含 1 只 Perfect 潜力的 Prismana Frostwingel 及进化用 Frostwingel Soul。上限 1000 级（100 级后循环奖励）；本期蛋将于第 4 赛季作为家园奖励回归。',
+              '高級版包含 1 隻 Perfect 潛力的 Prismana Frostwingel 及進化用 Frostwingel Soul。上限 1000 級（100 級後循環獎勵）；本期蛋將於第 4 賽季作為家園獎勵回歸。'
+            ),
+          ],
+        ],
+      },
+      dec8Source,
     ];
   if (slug === 'is-aniimo-free-to-play')
     blocks = [
@@ -199,6 +245,17 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         'S1获取提醒：收尾公告的通用赛季不可得说明，要和明确公布的年末S1 Exclusive Custom Prismana Egg一起看。该赠礼不能证明S1常规生态生成重开、Hypnyto立即返场，或所有S1限定都在自选池。',
         'S1取得提醒：收尾公告的通用賽季不可得說明，要和明確公布的年末S1 Exclusive Custom Prismana Egg一起看。該贈禮不能證明S1常規生態生成重開、Hypnyto立即返場，或所有S1限定都在自選池。'
       ),
+      h(
+        'December 8 update notice: exact Vein Abundance clocks & protection rules',
+        '12月8日更新公告：Vein Abundance准确时刻与防误放生保护',
+        '12月8日更新公告：Vein Abundance準確時刻與防誤放生保護'
+      ),
+      p(
+        'The December 8 update notice confirms Vein Abundance runs December 11 04:00 – January 18, 2027 03:59 in each server timezone (Student II). Weekly rotations switch every Monday at 04:00 (for example, Scrubbit runs Dec 14 04:00 – Dec 21 03:59). Harvesting Veinfruit in the designated area adds +50% Prismatic Energy, and the first 3 Nurtures each weekend greatly boost Nova Stage appearance. Limited-edition Aniimo are also automatically marked as favorites on acquisition to prevent accidental release, and both Ekrim and Hypnyto Prismana Forms gain Lv. 3 flight.',
+        '12月8日更新公告确认 Vein Abundance 活动整体为各服 12月11日 04:00 – 2027年1月18日 03:59（需 Student II），每周轮换均为周一 04:00 至次周一 03:59 切换（例如 Scrubbit 为 12月14日 04:00 – 12月21日 03:59）。在指定区域采集 Veinfruit 额外增加 50% Prismatic Energy，每周末前 3 次 Nurture 大幅提升 Nova 阶段出现率。此外，限定伊莫获取时将自动标为收藏以防误放生，Ekrim 与 Hypnyto 的 Prismana 形态均获得 Lv.3 飞行能力。',
+        '12月8日更新公告確認 Vein Abundance 活動整體為各服 12月11日 04:00 – 2027年1月18日 03:59（需 Student II），每週輪換均為週一 04:00 至次週一 03:59 切換（例如 Scrubbit 為 12月14日 04:00 – 12月21日 03:59）。在指定區域採集 Veinfruit 額外增加 50% Prismatic Energy，每週末前 3 次 Nurture 大幅提升 Nova 階段出現率。此外，限定伊莫取得時將自動標為收藏以防誤放生，Ekrim 與 Hypnyto 的 Prismana 形態均獲得 Lv.3 飛行能力。'
+      ),
+      dec8Source,
     ];
   if (slug === 'aniimo-catching-guide')
     blocks = [
@@ -236,6 +293,45 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         '预告将回归活动写为A Legendary Reunion，S1收尾公告将Irisalis接续写为Vow of Reunion。这里保留各自原名，不假设入口完全相同。已有Petals、未用点名球或已开Rift，按下方四进度清单处理；新活动日期不证明旧制作与商店入口持续开放。',
         '預告將回歸活動寫為A Legendary Reunion，S1收尾公告將Irisalis接續寫為Vow of Reunion。這裡保留各自原名，不假設入口完全相同。已有Petals、未用點名球或已開Rift，按下方四進度清單處理；新活動日期不證明舊製作與商店入口持續開放。'
       ),
+      h(
+        'December 8 update notice: Aniipod Ultra rework, Echoes Aniipod & Field Research',
+        '12月8日更新公告：Aniipod Ultra 重做、赛季限定球与异常研究',
+        '12月8日更新公告：Aniipod Ultra 重做、賽季限定球與異常研究'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('System / Item', '机制／道具', '機制／道具'),
+          t('Confirmed S2 behavior (Dec 8 notice)', '12月8日公告确认实装规则', '12月8日公告確認實裝規則'),
+        ],
+        rows: [
+          [
+            'Aniipod Ultra',
+            t(
+              'Reworked: guarantees a successful catch with at least 7 Innate Potential points in the captured Aniimo’s recommended attributes (replacing the prior default Elite guarantee), and increases the chance of Perfect Potential via catching or hatching.',
+              '效果重做：必抓成功，且捕获伊莫的推荐属性保底拥有至少 7 点先天潜力（替代原先的保底 Elite 潜力规则），同时提高捕获或孵蛋获得 Perfect 潜力的概率。',
+              '效果重做：必抓成功，且捕獲伊莫的推薦屬性保底擁有至少 7 點先天潛力（替代原先的保底 Elite 潛力規則），同時提高捕獲或孵蛋獲得 Perfect 潛力的機率。'
+            ),
+          ],
+          [
+            'Legendary Aniipod: Echoes of the Singing Sea',
+            t(
+              'Crafted with Echoes of the Sea after crafting Legendary Aniipod: Tempestra. Guarantees catch, Perfect Innate Potential, Sparkling, and the exclusive season effect.',
+              '制作 Legendary Aniipod: Tempestra 后可用 Echoes of the Sea 制作。必抓成功，且必定为 Perfect 先天潜力、Sparkling 状态并带有赛季专属特效。',
+              '製作 Legendary Aniipod: Tempestra 後可用 Echoes of the Sea 製作。必抓成功，且必定為 Perfect 先天潛力、Sparkling 狀態並帶有賽季專屬特效。'
+            ),
+          ],
+          [
+            'Field Research: Investigate the Anomaly',
+            t(
+              'Permanent after update (Student I). Choose one area per week (cannot change until Monday 04:00 reset) to earn Legendary Tokens; caught Abnormal Aniimo have at least Elite Potential with higher Perfect odds.',
+              '更新后常驻（需 Student I）。每周选定 1 个区域（周一 04:00 重置前不可更换）获取 Legendary Tokens；捕获的 Abnormal Aniimo 保底 Elite 潜力且提高 Perfect 概率。',
+              '更新後常駐（需 Student I）。每週選定 1 個區域（週一 04:00 重置前不可更換）獲取 Legendary Tokens；捕獲的 Abnormal Aniimo 保底 Elite 潛力且提高 Perfect 機率。'
+            ),
+          ],
+        ],
+      },
+      dec8Source,
     ];
   if (slug === 'aniimo-egg-heist')
     blocks = [
@@ -250,6 +346,53 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         '12月3日预告列Operation: Egg Heist为12月10日至3月3日，5张新地图（展示Mineral Cavern）、7件新藏品；收尾公告另明确本轮PVP测试结束关闭。维护后按Team Mode实际新赛季难度及物资预览选局，不把地图海报当PVP重开日、7件保底掉落或已验证速刷路线。旧地图依收尾规则保留并掉S2物资。',
         '12月3日預告列Operation: Egg Heist為12月10日至3月3日，5張新地圖（展示Mineral Cavern）、7件新藏品；收尾公告另明確本輪PVP測試結束關閉。維護後按Team Mode實際新賽季難度及物資預覽選局，不把地圖海報當PVP重開日、7件保底掉落或已驗證速刷路線。舊地圖依收尾規則保留並掉S2物資。'
       ),
+      h(
+        'December 8 update notice: Crystal Mine Cavern, Gear & Chip overhaul',
+        '12月8日更新公告：Crystal Mine Cavern 退潮机制与装备／Chip 重做',
+        '12月8日更新公告：Crystal Mine Cavern 退潮機制與裝備／Chip 重做'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('Egg Heist S2 change', 'S2 抢蛋机制改动', 'S2 搶蛋機制改動'),
+          t('Confirmed detail (Dec 8 notice)', '12月8日公告确认细节', '12月8日公告確認細節'),
+        ],
+        rows: [
+          [
+            'Crystal Mine Cavern',
+            t(
+              'Sanctum starts flooded; offer Tidal Pearls at altars or defeat specific guards to speed up the receding tide, opening submerged paths and changing extraction routes.',
+              '新圣所开局处于淹没状态；可在祭坛献祭 Tidal Pearls 或击败指定守卫加速退潮，随水位下降显露水下路径并改变撤离路线。',
+              '新聖所開局處於淹沒狀態；可在祭壇獻祭 Tidal Pearls 或擊敗指定守衛加速退潮，隨水位下降顯露水下路徑並改變撤離路線。'
+            ),
+          ],
+          [
+            t('New Sanctum guards', '新圣所守卫机制', '新聖所守衛機制'),
+            t(
+              'Umbral Turbo summons Nimbi below 50% HP to slow Pathfinders. Umbral Malevsera burns its own HP to deal damage within 5m; player attacks cannot hurt it—keep it on-screen to stop it moving and let traps or other Umbral guards defeat it.',
+              'Umbral Turbo 血量低于 50% 时召唤 Nimbi 减速。Umbral Malevsera 在 5 米内自损 HP 造成伤害且免疫玩家直接攻击，需将其保持在视野内阻止移动并借助陷阱或其他 Umbral 守卫击杀。',
+              'Umbral Turbo 血量低於 50% 時召喚 Nimbi 減速。Umbral Malevsera 在 5 公尺內自損 HP 造成傷害且免疫玩家直接攻擊，需將其保持在視野內阻止移動並借助陷阱或其他 Umbral 守衛擊殺。'
+            ),
+          ],
+          [
+            t('Gear & Chips overhaul', '装备与 Chip 简化重做', '裝備與 Chip 簡化重做'),
+            t(
+              'New S2 gear rolls a random core attribute (DPS, BREAK, or Heal); S1 gear has no core attribute and stays usable. All Chips are simplified into Skill, DPS, and Survival (S1 Chips remain compatible). Egg Heist Shop switches to Low-Level Damage and Basic Capacity Expansion Chips.',
+              'S2 新装备随机带一条核心属性（DPS、BREAK 或 Heal）；S1 旧装备无核心属性但仍可用。全部 Chip 简化为 Skill、DPS、Survival 三类（S1 旧 Chip 通用）。商店改售低阶伤害 Chip 与基础扩容 Chip。',
+              'S2 新裝備隨機帶一條核心屬性（DPS、BREAK 或 Heal）；S1 舊裝備無核心屬性但仍可用。全部 Chip 簡化為 Skill、DPS、Survival 三類（S1 舊 Chip 通用）。商店改售低階傷害 Chip 與基礎擴容 Chip。'
+            ),
+          ],
+          [
+            t('Quality-of-life & quick switch', '便捷优化与快速切换', '便捷優化與快速切換'),
+            t(
+              'Ruins Aniimo Eggs can be sold directly from inventory for equal Prismana Shell Shards; corridor stone doors are greatly reduced; main Aniimo skills can follow support skills directly to switch back quickly.',
+              'Ruins 伊莫蛋可直接在背包出售换取等量 Prismana Shell Shards；走廊石门数量大幅减少；辅助伊莫技能后可直接衔接主力技能快速切回。',
+              'Ruins 伊莫蛋可直接在背包出售換取等量 Prismana Shell Shards；走廊石門數量大幅減少；輔助伊莫技能後可直接銜接主力技能快速切回。'
+            ),
+          ],
+        ],
+      },
+      dec8Source,
     ];
   if (slug === 'aniimo-rv-homeland-guide')
     blocks = [
@@ -269,6 +412,17 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         '旧季关闭前，把已有家具和未兑换选项分开，只提交确实想完成的赛季订单，记录正在生长／加工的产品。更新后先核对家园邮件与转换库存，再看邻里准备目标。不把旧种子当S2种子使用，不在核对实际兑换条件前购买装饰。下方分类查询可核对已点名S1库存规则。',
         '舊季關閉前，把已有家具和未兌換選項分開，只提交確實想完成的賽季訂單，記錄正在生長／加工的產品。更新後先核對家園郵件與轉換庫存，再看鄰里準備目標。不把舊種子當S2種子使用，不在核對實際兌換條件前購買裝飾。下方分類查詢可核對已點名S1庫存規則。'
       ),
+      h(
+        'December 8 update notice: Starfrost Ode clocks, RV Lv. 23–25 & facility locking',
+        '12月8日更新公告：Starfrost Ode 截止时间、房车 23–25 级与锁定设施',
+        '12月8日更新公告：Starfrost Ode 截止時間、房車 23–25 級與鎖定設施'
+      ),
+      p(
+        'The December 8 notice sets Starfrost Ode end times per server: January 20, 2027 23:59 (UTC+0) / 19:59 (UTC-4) / January 21 07:59 (UTC+8), requiring RV Lv. 10 and Act Seven: Festivals of Astra. Everyday Home updates unlock RV Lv. 23–25 with new formulas and orders, Plot Code layout sharing, automatic wall openings for snapped doors/windows, category filters (Building Materials / Furniture / All), and the ability to lock an Aniimo to a specific facility so it keeps working there.',
+        '12月8日公告明确 Starfrost Ode 各服结束时间：欧服 2027年1月20日 23:59 (UTC+0)、美服 1月20日 19:59 (UTC-4)、亚太 1月21日 07:59 (UTC+8)，参与需 RV Lv.10 且完成 Act Seven: Festivals of Astra。常规家园新增房车 23–25 级及对应配方订单、Plot Code 布局代码分享、门窗吸附自动开墙洞、建材／家具分类模式，以及支持锁定伊莫在指定设施持续工作。',
+        '12月8日公告明確 Starfrost Ode 各服結束時間：歐服 2027年1月20日 23:59 (UTC+0)、美服 1月20日 19:59 (UTC-4)、亞太 1月21日 07:59 (UTC+8)，參與需 RV Lv.10 且完成 Act Seven: Festivals of Astra。常規家園新增房車 23–25 級及對應配方訂單、Plot Code 佈局代碼分享、門窗吸附自動開牆洞、建材／家具分類模式，以及支援鎖定伊莫在指定設施持續工作。'
+      ),
+      dec8Source,
     ];
   if (slug === 'aniimo-harvest-gathering-farm-guide')
     blocks = [
@@ -311,6 +465,12 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         '图中将Starfrost Tree和Candied Ginger标为MUTATED，但未给变异概率、产量、配方费用或生产时长。种子、收获作物和加工产品分开记，继承规则不同。首周期有用记录应含种子成本、开始／结束时间、产出和实际交付奖励；缺这些输入，不能做可信的最优作物或每小时收益排名。S1转换比例也仍未公布。',
         '圖中將Starfrost Tree和Candied Ginger標為MUTATED，但未給變異機率、產量、配方費用或生產時長。種子、收穫作物和加工產品分開記，繼承規則不同。首週期有用紀錄應含種子成本、開始／結束時間、產出和實際交付獎勵；缺這些輸入，不能做可信的最佳作物或每小時收益排名。S1轉換比例也仍未公布。'
       ),
+      p(
+        'December 8 update notice additions: RV Lv. 23–25 orders and formulas are opening, you can now lock an Aniimo to a specific facility so it keeps working without wandering, Agave Syrup now uses Natural Mineral Spring instead of Plain Fresh Water, and sale prices / order rewards for Agave Syrup, Agave Drink, Candied Orange Blossoms, Orange Flower Syrup and Sugar Core Sweet Cone are increased.',
+        '12月8日更新公告补充：开放房车 23–25 级配方与订单；支持锁定伊莫到指定设施持续工作；Agave Syrup 制作改用 Natural Mineral Spring（原为 Plain Fresh Water），并上调 Agave Syrup、Agave Drink、Candied Orange Blossoms、Orange Flower Syrup 与 Sugar Core Sweet Cone 的售价及订单奖励。',
+        '12月8日更新公告補充：開放房車 23–25 級配方與訂單；支援鎖定伊莫到指定設施持續工作；Agave Syrup 製作改用 Natural Mineral Spring（原為 Plain Fresh Water），並上調 Agave Syrup、Agave Drink、Candied Orange Blossoms、Orange Flower Syrup 與 Sugar Core Sweet Cone 的售價及訂單獎勵。'
+      ),
+      dec8Source,
     ];
   if (slug === 'aniimo-dev-dispatch-roadmap')
     blocks = [
@@ -376,6 +536,27 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
         '年末赠礼内容与自选蛋检查',
         '年末贈禮內容與自選蛋檢查'
       ),
+      p(
+        'December 8 update notice: alongside the 69 new Aniimo additions and four Whisperwake Isles areas, S2 Part I adds native macOS Steam support, passes Steam Deck compatibility verification, introduces PS5/PS5 Pro/Xbox super resolution and DualSense motion flight, reworks Aniipod Ultra (7+ recommended Innate Potential), and simplifies Egg Heist gear/Chips.',
+        '12月8日更新公告汇总：除 69 个新伊莫条目与 Whisperwake Isles 四个区域外，S2 第一部分还新增 Steam 版原生 macOS 支持、通过 Steam Deck 兼容性认证、加入 PS5/PS5 Pro/Xbox 超分辨率与 DualSense 体感飞行、重做 Aniipod Ultra（推荐属性保底 7+ 点）并简化抢蛋装备与 Chip。',
+        '12月8日更新公告彙總：除 69 個新伊莫條目與 Whisperwake Isles 四個區域外，S2 第一部分還新增 Steam 版原生 macOS 支援、通過 Steam Deck 相容性認證、加入 PS5/PS5 Pro/Xbox 超解析度與 DualSense 體感飛行、重做 Aniipod Ultra（推薦屬性保底 7+ 點）並簡化搶蛋裝備與 Chip。'
+      ),
+      dec8Source,
     ];
+  if (slug === 'aniimo-platforms') {
+    return [
+      h(
+        'December 8 update notice: native macOS Steam support & Steam Deck verification',
+        '12月8日更新公告：Steam 原生支持 macOS 与 Steam Deck 兼容认证',
+        '12月8日更新公告：Steam 原生支援 macOS 與 Steam Deck 相容性認證'
+      ),
+      p(
+        'The December 8 Season 2 update notice states that the Steam version now runs natively on macOS and has passed Steam Deck compatibility verification. It also adds QSSR super resolution on PS5, upgraded PSSR AI on PS5 Pro, FSR 4.1 on Xbox, DualSense motion-control flight, and a console User Center / account-unlinking shortcut. These changes are scheduled for the December 10 maintenance update and have not yet been independently tested after maintenance.',
+        '12月8日 S2 更新公告宣布 Steam 版现已原生支持 macOS，并通过了 Steam Deck 兼容性认证；主机端同步新增 PS5 QSSR 超分、PS5 Pro 升级版 PSSR AI、Xbox FSR 4.1 超分、DualSense 体感飞行，以及 User Center 快捷入口与账号解绑选项。上述改动随 12月10日维护更新实装，尚未在开服后实机复测。',
+        '12月8日 S2 更新公告宣布 Steam 版現已原生支援 macOS，並通過了 Steam Deck 相容性認證；主機端同步新增 PS5 QSSR 超分、PS5 Pro 升級版 PSSR AI、Xbox FSR 4.1 超分、DualSense 體感飛行，以及 User Center 捷徑與帳號解除綁定選項。上述改動隨 12月10日維護更新實裝，尚未在開服後實機複測。'
+      ),
+      dec8Source,
+    ];
+  }
   return blocks.length ? [...blocks, source] : [];
 }

@@ -1239,10 +1239,43 @@ function controllerGuide(locale: string): LaunchGuide {
       {
         t: 'p',
         c: en
-          ? 'The developer FAQ says full Steam Deck compatibility is still being worked on and was planned for November. This is a historical target, not a guaranteed release date or confirmation of completion. AniimoDex has not tested Deck performance or confirmed a Valve compatibility rating.'
+          ? 'The December 8 Season 2 update notice states that Aniimo now runs better on Steam Deck and has passed Steam Deck compatibility verification, and also adds native macOS support for the Steam version. Previously, the September 19 launch FAQ listed full Steam Deck compatibility as a November target. As of December 9, this status comes from the official pre-maintenance update notice and has not yet been independently tested after the December 10 maintenance.'
           : traditional
-            ? '開發者 FAQ 表示完整 Steam Deck 相容性仍在處理，原計畫為 11 月。這是歷史目標，不是保證發行日期或已完成確認；AniimoDex 尚未實測 Deck 效能或確認 Valve 相容等級。'
-            : '开发者 FAQ 表示完整 Steam Deck 兼容性仍在处理，原计划为 11 月。这是历史目标，不是保证发行日期或已完成确认；AniimoDex 尚未实测 Deck 性能或确认 Valve 兼容等级。',
+            ? '12 月 8 日 S2 更新公告宣布遊戲已改善 Steam Deck 執行表現並通過 Steam Deck 相容性認證，同時 Steam 版現已原生支援 macOS。此前 9 月 19 日首發 FAQ 曾將完整相容列為 11 月目標。截至 12 月 9 日，此狀態來自官方維護前公告，尚未在 12 月 10 日維護後實機複測。'
+            : '12 月 8 日 S2 更新公告宣布游戏已优化 Steam Deck 运行表现并通过 Steam Deck 兼容性认证，同时 Steam 版现已原生支持 macOS。此前 9 月 19 日首发 FAQ 曾将完整兼容列为 11 月目标。截至 12 月 9 日，此状态来自官方维护前公告，尚未在 12 月 10 日维护后实机复测。',
+      },
+      {
+        t: 'h',
+        c: en
+          ? 'What controller and console upgrades arrive in Season 2 (Dec 10)?'
+          : traditional
+            ? 'S2 更新（12 月 10 日）帶來哪些手柄與主機優化？'
+            : 'S2 更新（12 月 10 日）带来哪些手柄与主机优化？',
+      },
+      {
+        t: 'table',
+        head: en
+          ? ['Area', 'Announced S2 change (Dec 8 notice)']
+          : traditional
+            ? ['項目', '12 月 8 日公告確認改動']
+            : ['项目', '12 月 8 日公告确认改动'],
+        rows: en
+          ? [
+              ['Controller UX', 'Precise item quantity adjustment, improved Home interaction priority and radial menu shortcuts, and simplified Party management closer to PC.'],
+              ['PS5 DualSense', 'Added motion-control flight ("Steering Wheel Mode" and "Flight Mode" with sensitivity/invert/reset) and two new vibration modes.'],
+              ['Console Upscaling & Account', 'Added QSSR on PS5, upgraded PSSR AI on PS5 Pro, FSR 4.1 on Xbox, plus a User Center shortcut and account-unlinking option.'],
+            ]
+          : traditional
+            ? [
+                ['手柄操作', '支援精確調整道具數量、改善家園互動優先級與輪盤快捷選單，並簡化隊伍管理使操作更貼近 PC。'],
+                ['PS5 DualSense', '新增體感飛行（提供「方向盤模式」與「飛行模式」，可調靈敏度/反轉/重置）以及兩種新震動模式。'],
+                ['主機超解析與帳號', 'PS5 新增 QSSR、PS5 Pro 新增升級版 PSSR AI、Xbox 新增 FSR 4.1 超解析支援，並新增 User Center 捷徑與帳號解除綁定選項。'],
+              ]
+            : [
+                ['手柄操作', '支持精确调整道具数量、优化家园交互优先级与轮盘快捷菜单，并简化队伍管理使操作更贴近 PC。'],
+                ['PS5 DualSense', '新增体感飞行（提供“方向盘模式”与“飞行模式”，可调灵敏度/反转/重置）以及两种新振动模式。'],
+                ['主机超分与账号', 'PS5 新增 QSSR、PS5 Pro 新增升级版 PSSR AI、Xbox 新增 FSR 4.1 超分辨率支持，并新增 User Center 快捷入口与账号解绑选项。'],
+              ],
       },
       {
         t: 'h',
