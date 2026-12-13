@@ -1,4 +1,5 @@
 import {getDecemberPreviewBlocks} from '@/data/december-preview';
+import {getDecember13UpdateBlocks} from '@/data/december-s2-content';
 import SeasonLookup from '@/components/guide/SeasonLookup';
 import { getSeasonWrapupBlocks, getCurrentFixBlocks } from '@/data/season-wrapup';
 import { getDecemberBlocks } from '@/data/december-guides';
@@ -150,9 +151,10 @@ export default async function GuidePostPage({
   const wrapup = getSeasonWrapupBlocks(locale, post.slug);
   const season = wrapup.length ? wrapup : getSeasonTransitionBlocks(locale, post.slug);
   const november = getNovember26Blocks(locale, post.slug);
+  const december13 = getDecember13UpdateBlocks(locale, post.slug);
   const body: Block[] = post.slug === 'aniimo-egg-heist'
     ? curateEggHeist(locale, originalBody as LaunchGuideBlock[], practicalBlocks, december, november, [...previewBlocks, ...season])
-    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...getCurrentFixBlocks(locale, post.slug), ...(post.slug === 'aniimo-forms-explained' ? [...december, ...previewBlocks] : [...previewBlocks, ...december]), ...season, ...november, ...previousBody];
+    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...getCurrentFixBlocks(locale, post.slug), ...december13, ...(post.slug === 'aniimo-forms-explained' ? [...december, ...previewBlocks] : [...previewBlocks, ...december]), ...season, ...november, ...previousBody];
   const historyStart = body.findIndex(block => block.t === 'history');
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))

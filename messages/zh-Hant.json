@@ -612,7 +612,8 @@
     "checkHabitats": "瀏覽共同棲息地",
     "checkEvolution": "開啟進化圖表",
     "checkMobility": "瀏覽移動能力",
-    "openTwine": "開啟 Twine 反查"
+    "openTwine": "開啟 Twine 反查",
+    "estimateCatchRate": "估算捕獲率"
   },
   "tools": {
     "title": "Aniimo 伊莫工具：元素剋制、Twine 反查與捕捉率計算",
@@ -717,7 +718,11 @@
     "sourceScope": "能力名稱與映射來自官方來源資料；本工具不會推斷戰鬥強度或未公開的移動能力。",
     "coverage": "官方索引 {total} 筆中，{covered} 筆至少公布了 1 項移動能力；其餘條目如實留空，不做猜測。",
     "noMobility": "未公布移動能力",
-    "abilityGuideTitle": "按移動能力瀏覽伊莫"
+    "abilityGuideTitle": "按移動能力瀏覽伊莫",
+    "s2UpdatesTitle": "Season 2 移動能力與 Quick Twine 更新（12 月 10 日）",
+    "s2UpdatesQuickTwine": "Quick Twine 臨時隊伍：協助伊莫會加入獨立的臨時隊伍，在場景傳送、切換隊伍或停止 Twine 時自動清空。",
+    "s2UpdatesFlight": "Lv.3 飛行升級：Ekrim 與 Hypnyto 的 Prismana 形態現均已具備 Lv.3 飛行能力。",
+    "s2UpdatesSpotlight": "官方 Wiki 已列出的 S2 焦點伊莫移動能力：Frostwingel（Fly Lv.2）、Conchkid（Swim Lv.2）、Tempestra Prismana（Swim Lv.3）。"
   },
   "typeChartTool": {
     "disputedNote": "現有社群資料中，冰攻擊風的關係尚無一致結論。問號儲存格不提供確定倍率，也不參與數值排名。",
@@ -885,7 +890,9 @@
       "scopeTitle": "演算邊界",
       "scope": "普通目標使用你選擇的區域行。頭目僅用 6% × 立方，普通目標的等級、血量、背襲與狀態因素不進入頭目公式。劇情規則可能覆蓋結果。",
       "statusNote": "來源只說明狀態係數的選取規則，沒有列出各狀態數值。這裡不沿用 9 月狀態表，也不會把未知效果預設為 ×1。"
-    }
+    },
+    "s2ReworkTitle": "S2 更新（12 月 10 日）：Aniipod Ultra 效果重做",
+    "s2ReworkDesc": "使用 Aniipod Ultra 仍必定捕獲成功，且現已改為保證推薦屬性先天潛力至少 7 點，同時提高透過捕獲或孵化獲得完美潛力的機率。"
   },
   "guide": {
     "title": "伊莫攻略",

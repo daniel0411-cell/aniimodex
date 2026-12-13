@@ -1,4 +1,5 @@
 import { getCoDevGuide } from './december-guides';
+import { getS2FeaturedAniimoGuide } from '@/data/december-s2-content';
 import { applySeasonTransition } from './season-transition';
 import { getHandbookBlocks } from './handbook-orb-guidance';
 import { getAccessGuide } from './access-guides';
@@ -3462,5 +3463,6 @@ export const launchGuideSlugs = Object.keys(english);
 
 export function getLaunchGuide(locale: string, slug: string): LaunchGuide | undefined {
   if (slug === 'aniimo-co-dev-contest') return getCoDevGuide(locale);
+  if (slug === 'aniimo-s2-featured-aniimo') return getS2FeaturedAniimoGuide(locale);
   return applySeasonTransition(locale, slug, getBaseLaunchGuide(locale, slug));
 }

@@ -13,6 +13,27 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-known-issues-2026-12-10',
+    url: 'https://www.aniimo.com/newslist/detail/100275',
+    title: 'Known Issues & Fixes — December 10, 2026',
+    accessedAt: '2026-12-13',
+    evidence: 'Official Known Issues & Fixes page dated 2026-12-10 and read in full December 13, 2026. Lists three active issues: Prawn Punch Hat failing to unlock after Curio Corner Shop purchase (Polaris Institute will mail later), left-side quest tracker sticking or disappearing in rare cases, and low frame rate on ground-level wind effects in high-wind areas of Icewind Coast and Frostbound Reaches on Android and PC. Lists PC rare stutter fix (try restarting client). Announcement scope only; no hardware benchmark or compensation delivery date supplied.',
+  },
+  {
+    id: 'aniimo-s2-fixes-2026-12-08',
+    url: 'https://www.aniimo.com/newslist/detail/100398',
+    title: 'Season 2: Echoes of the Singing Sea, Part I – December 10 Update Notice — Known Issues & Fixes',
+    accessedAt: '2026-12-13',
+    evidence: 'Official December 8, 2026 update notes read December 13, 2026. Documents Aniipod Ultra rework (Before: guaranteed catch + at least Elite Potential; After: guaranteed catch + at least 7 Innate Potential in recommended attributes, plus higher Perfect Potential catch/hatch chance); Ekrim and Hypnyto Prismana Forms Lv. 3 flight; Gachapus Bubble Barrage and Jeburst Jet Flight temporary interruption resistance; quick-switch back to main Aniimo after support skill in Holo-Battle Interlink and Egg Heist; auto-favorite for limited-edition Aniimo; unlockable battle roster slots via Credits; BINI #9 rare alert improvements; Quick Twine temporary Party rules; Friendship Sparks permanent feature (1/7/30/60-day styles, 7-day grace period); Curio Corner Shop refresh; native macOS Steam support, Steam Deck compatibility verification, PS5 DualSense motion flight (Steering Wheel / Flight Mode), QSSR/PSSR/FSR 4.1, iPhone Duo & foldable support, Thai keyboard display, and mobile/console/Aniimo bug fixes.',
+  },
+  {
+    id: 'aniimo-official-wiki-s2-spotlight-2026-12-13',
+    url: 'https://wiki.aniimo.com/',
+    title: 'Official Aniimo Wiki — S2 Index & Spotlight Records (Frostwingel, Malevsera, Conchkid, Tempestra)',
+    accessedAt: '2026-12-13',
+    evidence: 'Official English Wiki index and 4 detail pages read December 13, 2026: index shows 149 card links across 137 unique NO. numbers and Whisperwake Isles region filter. Frostwingel (NO.10008, Ice, DPS, 521 total, Fly Lv.2, Glacial Ward, habitats unlisted); Malevsera (NO.113, Ice, BREAK, 546 total, Tidehaze Isle, Vicious Streak, mobility unlisted); Conchkid (NO.10009, Ice, Support, 523 total, Swim Lv.2, Victory Cry / Rallying Call, habitats unlisted); Tempestra (NO.10010 Prismana Form, Water, DPS, 540 total, Swim Lv.3, Tidal Rhythm / Hold the Note Break-pause, habitats & evolution unlisted).',
+  },
+  {
     id: 'aniimo-s2-dec10-update-2026-12-09',
     url: 'https://steamcommunity.com/games/4126040/announcements/detail/1851095567591655',
     title: 'Season 2: Echoes of the Singing Sea, Part I – December 10 Update Notice',

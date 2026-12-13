@@ -42,9 +42,9 @@ const STATIC_ROUTES: {
   priority: number;
   changefreq?: MetadataRoute.Sitemap[number]['changeFrequency'];
 }[] = [
-  { path: '/', lastModified: '2026-12-12', priority: 1.0, changefreq: 'weekly' },
+  { path: '/', lastModified: '2026-12-13', priority: 1.0, changefreq: 'weekly' },
   { path: '/dex/', lastModified: '2026-11-12', priority: 0.9, changefreq: 'weekly' },
-  { path: '/tools/', lastModified: '2026-11-09', priority: 0.8, changefreq: 'monthly' },
+  { path: '/tools/', lastModified: '2026-12-13', priority: 0.8, changefreq: 'monthly' },
   {
     path: '/guide/',
     lastModified: '2026-12-01',
@@ -76,7 +76,8 @@ const STATIC_ROUTES: {
     priority: 0.85,
     changefreq: 'weekly',
   },
-  { path: '/tools/catch/', lastModified: '2026-10-27', priority: 0.85, changefreq: 'weekly' },
+  { path: '/tools/catch/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
+  { path: '/tools/twine/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
   {
     path: '/tools/team-builder/',
     lastModified: '2026-11-09',

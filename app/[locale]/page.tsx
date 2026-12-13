@@ -55,7 +55,7 @@ const guideSlugs = [
   'aniimo-crossplay-cross-save',
 ] as const;
 const launchFeatureSlugs = [
-  'aniimo-version-1-1-update',
+  'aniimo-s2-featured-aniimo',
   'aniimo-egg-heist',
   'aniimo-prismana-potential-breeding-guide',
 ] as const;

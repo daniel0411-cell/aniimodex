@@ -42,7 +42,7 @@ for(const locale of ['en','zh-Hans','zh-Hant']) {
  for(const slug of ['aniimo-forms-explained','aniimo-prismana-event-tracker','aniimo-co-dev-contest']) {
   const html=read(slug);
   const plain=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
-  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : '"dateModified":"2026-12-09"'));
+  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : slug === 'aniimo-prismana-event-tracker' ? '"dateModified":"2026-12-13"' : '"dateModified":"2026-12-09"'));
   for(const m of plain.matchAll(/href="(\/[^"]+)"/g)) {
    const [path,hash]=m[1].split('#');
    if(!path.startsWith(`/${locale}/guide/`)||path.includes('?')) continue;

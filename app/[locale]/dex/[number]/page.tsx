@@ -295,6 +295,7 @@ export default async function DexDetailPage({ params }: PageProps) {
         <h2 className="text-lg font-bold text-text-primary">{t('continueExploring')}</h2>
         <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-primary-light">
           <Link href={`/tools/type-chart?aniimo=${aniimo.number}`}>{t('checkMatchup', { element: aniimo.officialElements?.map((element) => tr(`elements.${element}`)).join(' / ') ?? '' })} →</Link>
+          <Link href="/tools/catch">{t('estimateCatchRate')} →</Link>
           <Link href="/locations">{t('checkHabitats')} →</Link>
           <Link href="/evolutions">{t('checkEvolution')} →</Link>
           <Link href="/abilities">{t('checkMobility')} →</Link>

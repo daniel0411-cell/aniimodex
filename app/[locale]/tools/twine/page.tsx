@@ -92,6 +92,15 @@ export default async function TwinePage({ params }: { params: Promise<{ locale: 
           ))}
         </div>
       </section>
+
+      <section className="space-y-3 rounded-xl border border-ink-border bg-white p-5">
+        <h2 className="text-lg font-bold text-text-primary">{t('s2UpdatesTitle')}</h2>
+        <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-text-secondary">
+          <li>{t('s2UpdatesQuickTwine')}</li>
+          <li>{t('s2UpdatesFlight')}</li>
+          <li>{t('s2UpdatesSpotlight')}</li>
+        </ul>
+      </section>
     </div>
   );
 }

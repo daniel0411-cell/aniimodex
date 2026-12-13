@@ -189,6 +189,10 @@ export default async function CatchPage({ params }: { params: Promise<{ locale: 
             <p className="mt-2 text-xs leading-5 text-text-secondary">{t('strategyCubeDesc')}</p>
           </div>
         </div>
+        <div className="rounded-xl border-l-4 border-primary bg-sky-50 p-4">
+          <h3 className="text-sm font-semibold text-text-primary">{t('s2ReworkTitle')}</h3>
+          <p className="mt-1 text-xs leading-5 text-text-secondary">{t('s2ReworkDesc')}</p>
+        </div>
       </section>
 
       {/* 常见捕获机制 FAQ */}

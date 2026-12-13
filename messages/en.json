@@ -614,7 +614,8 @@
     "checkHabitats": "Browse shared habitats",
     "checkEvolution": "Open the evolution chart",
     "checkMobility": "Browse mobility abilities",
-    "openTwine": "Open Twine lookup"
+    "openTwine": "Open Twine lookup",
+    "estimateCatchRate": "Estimate catch rate"
   },
   "tools": {
     "title": "Aniimo Tools: Type Chart, Twine & Catch Calculator",
@@ -719,7 +720,11 @@
     "sourceScope": "Ability names and mappings come from the official-source dataset; this tool does not infer combat rankings or unpublished movement skills.",
     "coverage": "{covered} of {total} indexed Aniimo publish at least one movement ability in the official records; the rest are left unlisted rather than guessed.",
     "noMobility": "No movement ability published",
-    "abilityGuideTitle": "Browse Aniimo by mobility ability"
+    "abilityGuideTitle": "Browse Aniimo by mobility ability",
+    "s2UpdatesTitle": "Season 2 Mobility & Quick Twine Updates (Dec 10)",
+    "s2UpdatesQuickTwine": "Quick Twine temporary Party: Assisting Aniimo now join a separate temporary Party that clears automatically on scene teleport, Party switch, or stopping Twining.",
+    "s2UpdatesFlight": "Lv. 3 Flight upgrades: Ekrim and Hypnyto Prismana Forms now both have Lv. 3 flight.",
+    "s2UpdatesSpotlight": "S2 spotlight mobility on official Wiki: Frostwingel (Fly Lv.2), Conchkid (Swim Lv.2), and Tempestra Prismana Form (Swim Lv.3)."
   },
   "typeChartTool": {
     "disputedNote": "Ice attacking Wind is unresolved in the stored community reference. The ? cell has no confirmed multiplier and is excluded from numerical rankings.",
@@ -887,7 +892,9 @@
       "scopeTitle": "Calculation boundaries",
       "scope": "Ordinary targets use your selected region row. Bosses use 6% × cube only; ordinary level, HP, backstrike and status factors do not enter that formula. Story rules can override either result.",
       "statusNote": "The source gives status selection rules, not individual numeric effects. This calculator does not reuse the September status numbers or substitute ×1 for an unknown effect."
-    }
+    },
+    "s2ReworkTitle": "S2 Update (Dec 10): Aniipod Ultra Rework",
+    "s2ReworkDesc": "Using an Aniipod Ultra still guarantees a catch, and now guarantees at least 7 points of Innate Potential in recommended attributes while increasing the chance of Perfect Potential via catching or hatching."
   },
   "guide": {
     "title": "Aniimo Guides: Download, Crossplay, Beginner Help & Systems",
