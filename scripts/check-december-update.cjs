@@ -32,7 +32,10 @@ assert.equal(deadlineStatus(get('carnival'),8,during),'ended');
 assert.equal(deadlineStatus(get('carnival'),0,during),'before-end');
 assert.equal(orderedDeadlines(8,during)[0].id,'home');
 assert(orderedDeadlines(8,during).at(-1).id==='carnival');
-assert(items.every(e=>deadlineStatus(e,8,Date.parse('2027-02-01T00:00Z'))==='ended'));
+assert(items.every(e=>deadlineStatus(e,8,Date.parse('2027-04-01T00:00Z'))==='ended'));
+assert.equal(deadlineStatus(get('vein-abundance'),8,Date.parse('2026-12-12T00:00Z')),'before-end');
+assert.equal(deadlineStatus(get('tempestra'),8,Date.parse('2026-12-12T00:00Z')),'upcoming');
+assert.equal(deadlineStatus(get('tempestra'),8,Date.parse('2026-12-18T03:00Z')),'before-end');
 // Accept useful content only when all three localized exported routes exist.
 for(const locale of ['en','zh-Hans','zh-Hant']) {
  const read=slug=>fs.readFileSync(`out/${locale}/${slug?`guide/${slug}/`:''}index.html`,'utf8');

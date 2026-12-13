@@ -227,7 +227,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <section>
         <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
           <div>
-            <p className="text-xs font-semibold uppercase text-emerald-700">S1 Part 2</p>
+            <p className="text-xs font-semibold uppercase text-emerald-700">Season 2 · Part I</p>
             <h2 className="mt-1 text-2xl font-bold text-text-primary">
               {locale === 'en' ? 'Choose your next progression or item decision' : locale === 'zh-Hant' ? '找到下一步成長與道具選擇' : '找到下一步成长与道具选择'}
             </h2>

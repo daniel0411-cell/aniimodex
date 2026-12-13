@@ -1,6 +1,16 @@
 import { readFileSync } from 'node:fs';
+import ts from 'typescript';
 
-const sources = readFileSync(new URL('../data/sources.ts', import.meta.url), 'utf8');
+const sourcesRaw = readFileSync(new URL('../data/sources.ts', import.meta.url), 'utf8');
+const sourcesMod = { exports: {} };
+new Function(
+  'module',
+  'exports',
+  ts.transpileModule(sourcesRaw, {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2019 },
+  }).outputText
+)(sourcesMod, sourcesMod.exports);
+const registeredSourceIds = new Set((sourcesMod.exports.sources ?? []).map((s) => s.id));
 const verification = readFileSync(new URL('../data/verification.ts', import.meta.url), 'utf8');
 const aniimos = readFileSync(new URL('../data/aniimos.ts', import.meta.url), 'utf8');
 const guides = readFileSync(new URL('../data/guides.ts', import.meta.url), 'utf8');
@@ -67,7 +77,7 @@ for (const claim of verification.matchAll(
 for (const id of [...verification.matchAll(/sourceIds:\s*\[([^\]]*)\]/g)].flatMap((match) =>
   [...match[1].matchAll(/'([^']+)'/g)].map((item) => item[1])
 )) {
-  if (!sources.includes(`id: '${id}'`)) errors.push(`Unknown source ID: ${id}`);
+  if (!registeredSourceIds.has(id)) errors.push(`Unknown source ID: ${id}`);
 }
 
 for (const guide of guides.matchAll(/\{\s*slug:\s*'[^']+'[\s\S]*?\n\s*\},/g)) {
@@ -76,7 +86,7 @@ for (const guide of guides.matchAll(/\{\s*slug:\s*'[^']+'[\s\S]*?\n\s*\},/g)) {
   }
   const sourceIds = guide[0].match(/sourceIds:\s*\[([^\]]*)\]/)?.[1] ?? '';
   for (const id of [...sourceIds.matchAll(/'([^']+)'/g)].map((match) => match[1])) {
-    if (!sources.includes(`id: '${id}'`)) errors.push(`Unknown guide source ID: ${id}`);
+    if (!registeredSourceIds.has(id)) errors.push(`Unknown guide source ID: ${id}`);
   }
 }
 

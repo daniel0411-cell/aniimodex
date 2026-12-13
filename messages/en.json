@@ -89,9 +89,9 @@
       "issues": "Known issues and troubleshooting"
     },
     "readGuide": "Read the guide",
-    "latestUpdateLabel": "Planning · December 4, 2026",
-    "latestUpdateTitle": "S1 final claims & S2 carryover: use the new closure times",
-    "latestUpdateDescription": "Check Glamour’s actual theme and the four-form return, then prioritize Sim rewards, the last Egg Heist run and season mail. The December 3 wrap-up closes Egg Heist at December 10 06:30 UTC+8 and S1 at 07:00; S2 registration at 14:00 is separate.",
+    "latestUpdateLabel": "Season 2 Part I · December 12, 2026",
+    "latestUpdateTitle": "S2 Live: Year-End Gifts, Vein Abundance & Dec 18 Openings",
+    "latestUpdateDescription": "Season 2: Echoes of the Singing Sea launched December 10. Claim the Dec 10–12 Year-End Gift mails, track Vein Abundance (Dec 11–Jan 18), finish Jaguaraun before Dec 17, and prepare for Tempestra and Conchkid opening Dec 18.",
     "viewUpdate": "View update",
     "launchStatus": "Launch status",
     "pcLaunch": "PC and Xbox released",
@@ -210,10 +210,22 @@
             "You can also restrict cookies through your browser settings"
           ],
           "links": [
-            { "label": "Google: how advertising technologies use information", "href": "https://policies.google.com/technologies/ads" },
-            { "label": "Google My Ad Center: personalized advertising choices", "href": "https://myadcenter.google.com/" },
-            { "label": "Cloudflare privacy policy", "href": "https://www.cloudflare.com/privacypolicy/" },
-            { "label": "Cloudflare Web Analytics: data collection", "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/" }
+            {
+              "label": "Google: how advertising technologies use information",
+              "href": "https://policies.google.com/technologies/ads"
+            },
+            {
+              "label": "Google My Ad Center: personalized advertising choices",
+              "href": "https://myadcenter.google.com/"
+            },
+            {
+              "label": "Cloudflare privacy policy",
+              "href": "https://www.cloudflare.com/privacypolicy/"
+            },
+            {
+              "label": "Cloudflare Web Analytics: data collection",
+              "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/"
+            }
           ]
         },
         {
@@ -255,8 +267,14 @@
             "Changing Google account ad settings does not replace consent choices on individual websites"
           ],
           "links": [
-            { "label": "Contact AniimoDex about privacy", "href": "mailto:privacy@aniimodex.com" },
-            { "label": "Google My Ad Center", "href": "https://myadcenter.google.com/" }
+            {
+              "label": "Contact AniimoDex about privacy",
+              "href": "mailto:privacy@aniimodex.com"
+            },
+            {
+              "label": "Google My Ad Center",
+              "href": "https://myadcenter.google.com/"
+            }
           ]
         },
         {
@@ -609,16 +627,29 @@
     "browseAbilities": "Browse mobility abilities",
     "twineTitle": "Twine Ability Lookup",
     "twineDesc": "Pick a movement ability to find matching Aniimo.",
-    "twineTags": ["Lookup", "Movement"],
+    "twineTags": [
+      "Lookup",
+      "Movement"
+    ],
     "typeChartTitle": "Type Matchup Matrix",
     "typeChartDesc": "9×9 elemental multiplier table: check offensive and defensive matchups at a glance.",
-    "typeChartTags": ["Matrix", "Matchup"],
+    "typeChartTags": [
+      "Matrix",
+      "Matchup"
+    ],
     "catchTitle": "Catch Rate Calculator",
     "catchDesc": "Compare conditional catch models and see which required inputs remain unknown.",
-    "catchTags": ["Official formula", "Calculator"],
+    "catchTags": [
+      "Official formula",
+      "Calculator"
+    ],
     "teamBuilderTitle": "Team & Twine Synergy Builder",
     "teamBuilderDesc": "Build your 4-member party, check field mobility coverage, element attack/defense counters, and BREAK balance.",
-    "teamBuilderTags": ["Synergy", "Team Builder", "Calculator"]
+    "teamBuilderTags": [
+      "Synergy",
+      "Team Builder",
+      "Calculator"
+    ]
   },
   "teamBuilder": {
     "disputedMatchupNote": "Ice attacking Wind is disputed. Ice weakness calculations involving a Wind defender are omitted, so no shared weakness found does not mean all matchups are known.",
@@ -1064,16 +1095,43 @@
           },
           {
             "t": "table",
-            "head": ["Platform", "Official status"],
+            "head": [
+              "Platform",
+              "Official status"
+            ],
             "rows": [
-              ["Windows PC / Steam", "Released; official PC launcher and Steam route listed"],
-              ["PlayStation 5", "Official store route listed; regional availability can differ"],
-              ["Xbox Series X|S", "Official store route listed; regional availability can differ"],
-              ["Epic Games Store", "Official store route listed"],
-              ["iOS", "China App Store listing verified; check your local storefront"],
-              ["Android", "US Google Play Install action verified; check your account and device"],
-              ["Nintendo Switch", "Not announced by the official sources checked"],
-              ["Nintendo Switch 2", "Not announced by the official sources checked"]
+              [
+                "Windows PC / Steam",
+                "Released; official PC launcher and Steam route listed"
+              ],
+              [
+                "PlayStation 5",
+                "Official store route listed; regional availability can differ"
+              ],
+              [
+                "Xbox Series X|S",
+                "Official store route listed; regional availability can differ"
+              ],
+              [
+                "Epic Games Store",
+                "Official store route listed"
+              ],
+              [
+                "iOS",
+                "China App Store listing verified; check your local storefront"
+              ],
+              [
+                "Android",
+                "US Google Play Install action verified; check your account and device"
+              ],
+              [
+                "Nintendo Switch",
+                "Not announced by the official sources checked"
+              ],
+              [
+                "Nintendo Switch 2",
+                "Not announced by the official sources checked"
+              ]
             ]
           },
           {
@@ -1236,13 +1294,31 @@
           },
           {
             "t": "table",
-            "head": ["Platform", "Official route"],
+            "head": [
+              "Platform",
+              "Official route"
+            ],
             "rows": [
-              ["Windows PC", "Official website PC download, Steam or Epic Games Store"],
-              ["PlayStation 5", "PlayStation Store"],
-              ["Xbox Series X|S", "Xbox Store"],
-              ["iPhone and iPad", "Apple App Store link on the official website"],
-              ["Android", "Google Play link on the official website"]
+              [
+                "Windows PC",
+                "Official website PC download, Steam or Epic Games Store"
+              ],
+              [
+                "PlayStation 5",
+                "PlayStation Store"
+              ],
+              [
+                "Xbox Series X|S",
+                "Xbox Store"
+              ],
+              [
+                "iPhone and iPad",
+                "Apple App Store link on the official website"
+              ],
+              [
+                "Android",
+                "Google Play link on the official website"
+              ]
             ]
           },
           {
@@ -1259,16 +1335,31 @@
           },
           {
             "t": "table",
-            "head": ["Platform", "Status checked September 16"],
+            "head": [
+              "Platform",
+              "Status checked September 16"
+            ],
             "rows": [
-              ["Official PC launcher", "Download Now available on Aniimo's website"],
-              ["Steam", "Released and free to play"],
-              ["Xbox", "Free base game and purchase action available"],
+              [
+                "Official PC launcher",
+                "Download Now available on Aniimo's website"
+              ],
+              [
+                "Steam",
+                "Released and free to play"
+              ],
+              [
+                "Xbox",
+                "Free base game and purchase action available"
+              ],
               [
                 "PS5",
                 "Published release time has passed; verify the current regional store button"
               ],
-              ["iOS", "Available in the China App Store; other storefronts may differ"],
+              [
+                "iOS",
+                "Available in the China App Store; other storefronts may differ"
+              ],
               [
                 "Android",
                 "Install shown on the US Google Play listing on September 22; availability may vary"
@@ -1301,16 +1392,31 @@
           },
           {
             "t": "table",
-            "head": ["Platform", "Current status"],
+            "head": [
+              "Platform",
+              "Current status"
+            ],
             "rows": [
-              ["iPhone and iPad", "Available in the China App Store; other storefronts may differ"],
+              [
+                "iPhone and iPad",
+                "Available in the China App Store; other storefronts may differ"
+              ],
               [
                 "Android",
                 "US Google Play listing shows Install; regional, account and device availability may vary"
               ],
-              ["Progress sharing", "Reported by community coverage; no official statement found"],
-              ["China iOS requirements", "iOS 15.0 or later; 3.7 GB listing size; iPhone and iPad"],
-              ["Other device requirements", "Check the local official store for compatibility"]
+              [
+                "Progress sharing",
+                "Reported by community coverage; no official statement found"
+              ],
+              [
+                "China iOS requirements",
+                "iOS 15.0 or later; 3.7 GB listing size; iPhone and iPad"
+              ],
+              [
+                "Other device requirements",
+                "Check the local official store for compatibility"
+              ]
             ]
           },
           {
@@ -1459,15 +1565,27 @@
           },
           {
             "t": "table",
-            "head": ["Question", "Current evidence status"],
+            "head": [
+              "Question",
+              "Current evidence status"
+            ],
             "rows": [
-              ["Can money directly buy stronger stats?", "Not established by registered sources"],
-              ["Can paid items skip meaningful progression?", "Not quantified"],
+              [
+                "Can money directly buy stronger stats?",
+                "Not established by registered sources"
+              ],
+              [
+                "Can paid items skip meaningful progression?",
+                "Not quantified"
+              ],
               [
                 "Are Aniimo obtained through paid random draws?",
                 "Not confirmed by official listings used here"
               ],
-              ["Are paid advantages relevant to PvP?", "Not quantified"],
+              [
+                "Are paid advantages relevant to PvP?",
+                "Not quantified"
+              ],
               [
                 "Are prices and duplicate rules published?",
                 "Not fully documented in registered sources"
@@ -1722,13 +1840,31 @@
           },
           {
             "t": "table",
-            "head": ["Role", "Indexed Aniimo"],
+            "head": [
+              "Role",
+              "Indexed Aniimo"
+            ],
             "rows": [
-              ["DPS", "31"],
-              ["Break", "26"],
-              ["Support", "18"],
-              ["Regen", "10"],
-              ["Heal", "7"]
+              [
+                "DPS",
+                "31"
+              ],
+              [
+                "Break",
+                "26"
+              ],
+              [
+                "Support",
+                "18"
+              ],
+              [
+                "Regen",
+                "10"
+              ],
+              [
+                "Heal",
+                "7"
+              ]
             ]
           },
           {
@@ -1769,16 +1905,43 @@
           },
           {
             "t": "table",
-            "head": ["Element", "Indexed Aniimo"],
+            "head": [
+              "Element",
+              "Indexed Aniimo"
+            ],
             "rows": [
-              ["Water", "19"],
-              ["Grass", "16"],
-              ["Earth", "16"],
-              ["Wind", "14"],
-              ["Dark", "12"],
-              ["Lightning", "10"],
-              ["Fire", "9"],
-              ["Ice", "9"]
+              [
+                "Water",
+                "19"
+              ],
+              [
+                "Grass",
+                "16"
+              ],
+              [
+                "Earth",
+                "16"
+              ],
+              [
+                "Wind",
+                "14"
+              ],
+              [
+                "Dark",
+                "12"
+              ],
+              [
+                "Lightning",
+                "10"
+              ],
+              [
+                "Fire",
+                "9"
+              ],
+              [
+                "Ice",
+                "9"
+              ]
             ]
           },
           {
@@ -1835,7 +1998,11 @@
           },
           {
             "t": "table",
-            "head": ["Term", "Confirmed source status", "What AniimoDex can safely say"],
+            "head": [
+              "Term",
+              "Confirmed source status",
+              "What AniimoDex can safely say"
+            ],
             "rows": [
               [
                 "Prismana",
@@ -1864,7 +2031,10 @@
           },
           {
             "t": "table",
-            "head": ["Form", "Indexed Aniimo"],
+            "head": [
+              "Form",
+              "Indexed Aniimo"
+            ],
             "rows": [
               [
                 "Basic Form",
@@ -1982,13 +2152,43 @@
           },
           {
             "t": "table",
-            "head": ["How it is obtained", "Normal", "Dazzling", "Shadow"],
+            "head": [
+              "How it is obtained",
+              "Normal",
+              "Dazzling",
+              "Shadow"
+            ],
             "rows": [
-              ["Sparkling Cube on a wild Aniimo", "99%", "1%", "0%"],
-              ["Sparkling Cube on an egg that is not from Egg Heist", "99%", "1%", "0%"],
-              ["Sparkling Cube on an Egg Heist egg", "99%", "0%", "1%"],
-              ["Sparkling Sigil on an existing Aniimo", "99%", "0.5%", "0.5%"],
-              ["Sparkling Color to change the style", "99%", "0.5%", "0.5%"]
+              [
+                "Sparkling Cube on a wild Aniimo",
+                "99%",
+                "1%",
+                "0%"
+              ],
+              [
+                "Sparkling Cube on an egg that is not from Egg Heist",
+                "99%",
+                "1%",
+                "0%"
+              ],
+              [
+                "Sparkling Cube on an Egg Heist egg",
+                "99%",
+                "0%",
+                "1%"
+              ],
+              [
+                "Sparkling Sigil on an existing Aniimo",
+                "99%",
+                "0.5%",
+                "0.5%"
+              ],
+              [
+                "Sparkling Color to change the style",
+                "99%",
+                "0.5%",
+                "0.5%"
+              ]
             ]
           },
           {
@@ -2084,49 +2284,85 @@
         "tag": "Egg Heist",
         "lead": "Egg Heist is an official real-time PVEVP activity for three-player teams. Xbox confirms the mode format, while Aniimo's probability disclosure separately confirms how an Egg Heist egg differs in the Sparkling style table. Exact unlock requirements, rewards and efficient routes remain unverified here.",
         "body": [
-          { "t": "h", "c": "What is Egg Heist in Aniimo?" },
+          {
+            "t": "h",
+            "c": "What is Egg Heist in Aniimo?"
+          },
           {
             "t": "p",
             "c": "Xbox describes Egg Heist as a real-time PVEVP activity. Teams of three compete while also dealing with environmental threats, so the published description combines player-versus-environment and player-versus-player pressure."
           },
-          { "t": "h", "c": "How many players are on an Egg Heist team?" },
+          {
+            "t": "h",
+            "c": "How many players are on an Egg Heist team?"
+          },
           {
             "t": "p",
             "c": "The official Xbox description specifies three-player teams. It does not establish whether matchmaking fills every missing position, whether a smaller party can queue, or which platforms can invite one another in this activity."
           },
-          { "t": "h", "c": "Does Egg Heist support cross-platform play?" },
+          {
+            "t": "h",
+            "c": "Does Egg Heist support cross-platform play?"
+          },
           {
             "t": "p",
             "c": "Steam lists cross-platform multiplayer for Aniimo as a product feature, but the registered official sources do not document every supported platform pairing or confirm Egg Heist-specific crossplay behavior. Cross-save is a separate question and also remains incompletely documented."
           },
-          { "t": "h", "c": "What is Egg Heist Chaos Mode?" },
+          {
+            "t": "h",
+            "c": "What is Egg Heist Chaos Mode?"
+          },
           {
             "t": "p",
             "c": "The official September 23 update says Chaos Mode unlocked on September 24 at 04:00. It requires the Elite Egg Seeker Tier IV rank and a Chaos Ticket. The announcement describes higher chances for Prismana Aniimo eggs and glazed-quality collectibles, plus rare hidden collectibles, but does not publish exact rates or a best route."
           },
-          { "t": "h", "c": "What is special about an Egg Heist egg?" },
+          {
+            "t": "h",
+            "c": "What is special about an Egg Heist egg?"
+          },
           {
             "t": "p",
             "c": "The official probability disclosure distinguishes an Egg Heist egg from other eggs in its Sparkling style table. When a Sparkling Cube is used on an Egg Heist egg, the published outcomes are 99% Normal Sparkling, 0% Dazzling Sparkling and 1% Shadow Sparkling."
           },
           {
             "t": "table",
-            "head": ["Sparkling Cube target", "Normal", "Dazzling", "Shadow"],
+            "head": [
+              "Sparkling Cube target",
+              "Normal",
+              "Dazzling",
+              "Shadow"
+            ],
             "rows": [
-              ["Egg Heist egg", "99%", "0%", "1%"],
-              ["Egg not from Egg Heist", "99%", "1%", "0%"]
+              [
+                "Egg Heist egg",
+                "99%",
+                "0%",
+                "1%"
+              ],
+              [
+                "Egg not from Egg Heist",
+                "99%",
+                "1%",
+                "0%"
+              ]
             ]
           },
           {
             "t": "p",
             "c": "This table describes the style outcome after the listed Sparkling Cube use. It does not prove that an Egg Heist egg is guaranteed to contain a particular Aniimo, that a Shadow style changes stats, or that any claimed farming route is optimal."
           },
-          { "t": "h", "c": "What should players verify before entering?" },
+          {
+            "t": "h",
+            "c": "What should players verify before entering?"
+          },
           {
             "t": "li",
             "c": "The mode is currently available on the platform and server being used"
           },
-          { "t": "li", "c": "All team members are on a compatible game version" },
+          {
+            "t": "li",
+            "c": "All team members are on a compatible game version"
+          },
           {
             "t": "li",
             "c": "The in-game activity screen shows the current access requirement and reward rules"
@@ -2135,7 +2371,10 @@
             "t": "li",
             "c": "Any Sparkling item description matches the official probability disclosure before use"
           },
-          { "t": "h", "c": "What is still unverified?" },
+          {
+            "t": "h",
+            "c": "What is still unverified?"
+          },
           {
             "t": "p",
             "c": "AniimoDex does not currently publish an unlock level, quest path, match duration, reward table, best team, fastest egg route or guaranteed hatch result. Those claims require a current official rule or a documented test with platform, server and game version."
@@ -2166,12 +2405,27 @@
           },
           {
             "t": "table",
-            "head": ["Milestone", "Reward"],
+            "head": [
+              "Milestone",
+              "Reward"
+            ],
             "rows": [
-              ["10,000,000", "輝石 x200 (premium currency)"],
-              ["15,000,000", "Ultimate Cube x2"],
-              ["20,000,000", "「同遊之約」limited avatar frame"],
-              ["30,000,000", "「逐光晴野」limited outfit"]
+              [
+                "10,000,000",
+                "輝石 x200 (premium currency)"
+              ],
+              [
+                "15,000,000",
+                "Ultimate Cube x2"
+              ],
+              [
+                "20,000,000",
+                "「同遊之約」limited avatar frame"
+              ],
+              [
+                "30,000,000",
+                "「逐光晴野」limited outfit"
+              ]
             ]
           },
           {
@@ -2232,14 +2486,35 @@
           },
           {
             "t": "table",
-            "head": ["Part", "Minimum"],
+            "head": [
+              "Part",
+              "Minimum"
+            ],
             "rows": [
-              ["OS", "Windows 10"],
-              ["CPU", "Intel Core i5 9th Gen or AMD Ryzen 7 2700"],
-              ["Memory", "8 GB RAM"],
-              ["GPU", "GTX 1060, RX 580 or Intel Arc A580"],
-              ["DirectX", "DirectX 11"],
-              ["Storage", "30 GB"]
+              [
+                "OS",
+                "Windows 10"
+              ],
+              [
+                "CPU",
+                "Intel Core i5 9th Gen or AMD Ryzen 7 2700"
+              ],
+              [
+                "Memory",
+                "8 GB RAM"
+              ],
+              [
+                "GPU",
+                "GTX 1060, RX 580 or Intel Arc A580"
+              ],
+              [
+                "DirectX",
+                "DirectX 11"
+              ],
+              [
+                "Storage",
+                "30 GB"
+              ]
             ]
           },
           {
@@ -2248,14 +2523,35 @@
           },
           {
             "t": "table",
-            "head": ["Part", "Recommended"],
+            "head": [
+              "Part",
+              "Recommended"
+            ],
             "rows": [
-              ["OS", "Windows 11"],
-              ["CPU", "Intel Core i7 9th Gen or AMD Ryzen 7 3700"],
-              ["Memory", "16 GB RAM"],
-              ["GPU", "RTX 3060 or RX 6600 and above"],
-              ["DirectX", "DirectX 12"],
-              ["Storage", "30 GB SSD"]
+              [
+                "OS",
+                "Windows 11"
+              ],
+              [
+                "CPU",
+                "Intel Core i7 9th Gen or AMD Ryzen 7 3700"
+              ],
+              [
+                "Memory",
+                "16 GB RAM"
+              ],
+              [
+                "GPU",
+                "RTX 3060 or RX 6600 and above"
+              ],
+              [
+                "DirectX",
+                "DirectX 12"
+              ],
+              [
+                "Storage",
+                "30 GB SSD"
+              ]
             ]
           },
           {
@@ -2280,13 +2576,31 @@
           },
           {
             "t": "table",
-            "head": ["Field", "Status"],
+            "head": [
+              "Field",
+              "Status"
+            ],
             "rows": [
-              ["Dex number, name and artwork", "Verified from official Wiki index"],
-              ["Description, element, role and stage", "Verified from official Wiki data"],
-              ["Evolution, habitats and forms", "Verified from official Wiki detail pages"],
-              ["Mobility, traits and skills", "Verified from official Wiki detail pages"],
-              ["HP, BREAK, ATK, M.DEF, P.DEF and REGEN", "October 23 snapshot: Published on all 86 Basic Form pages; no growth or damage formula inferred"]
+              [
+                "Dex number, name and artwork",
+                "Verified from official Wiki index"
+              ],
+              [
+                "Description, element, role and stage",
+                "Verified from official Wiki data"
+              ],
+              [
+                "Evolution, habitats and forms",
+                "Verified from official Wiki detail pages"
+              ],
+              [
+                "Mobility, traits and skills",
+                "Verified from official Wiki detail pages"
+              ],
+              [
+                "HP, BREAK, ATK, M.DEF, P.DEF and REGEN",
+                "October 23 snapshot: Published on all 86 Basic Form pages; no growth or damage formula inferred"
+              ]
             ]
           },
           {
@@ -2323,18 +2637,39 @@
           },
           {
             "t": "table",
-            "head": ["Platform", "Current status"],
+            "head": [
+              "Platform",
+              "Current status"
+            ],
             "rows": [
-              ["PC launcher", "Official download route listed"],
-              ["Steam", "Released and free to play in the storefront checked"],
-              ["PlayStation 5", "Official store route listed; check your regional store"],
-              ["Xbox Series X|S", "Official store route listed; check your regional store"],
-              ["Epic Games Store", "Official store route listed; check your regional store"],
+              [
+                "PC launcher",
+                "Official download route listed"
+              ],
+              [
+                "Steam",
+                "Released and free to play in the storefront checked"
+              ],
+              [
+                "PlayStation 5",
+                "Official store route listed; check your regional store"
+              ],
+              [
+                "Xbox Series X|S",
+                "Official store route listed; check your regional store"
+              ],
+              [
+                "Epic Games Store",
+                "Official store route listed; check your regional store"
+              ],
               [
                 "iOS and Android",
                 "Official mobile route listed; check your local storefront and device"
               ],
-              ["Nintendo Switch", "Not announced by the official sources checked"]
+              [
+                "Nintendo Switch",
+                "Not announced by the official sources checked"
+              ]
             ]
           },
           {
@@ -2371,15 +2706,27 @@
           },
           {
             "t": "table",
-            "head": ["Combination", "Current official status"],
+            "head": [
+              "Combination",
+              "Current official status"
+            ],
             "rows": [
               [
                 "PC with other platforms",
                 "Cross-platform multiplayer listed; exact pairings not documented"
               ],
-              ["PS5 with Xbox", "Not specifically confirmed"],
-              ["PC / console with mobile", "Not specifically confirmed"],
-              ["Shared saves and progression", "Not confirmed"]
+              [
+                "PS5 with Xbox",
+                "Not specifically confirmed"
+              ],
+              [
+                "PC / console with mobile",
+                "Not specifically confirmed"
+              ],
+              [
+                "Shared saves and progression",
+                "Not confirmed"
+              ]
             ]
           },
           {
@@ -2388,13 +2735,31 @@
           },
           {
             "t": "table",
-            "head": ["Feature", "Current official status"],
+            "head": [
+              "Feature",
+              "Current official status"
+            ],
             "rows": [
-              ["Cross-platform multiplayer", "Listed on Steam"],
-              ["Specific platform pairings", "Not fully documented"],
-              ["Cross-save", "Not confirmed"],
-              ["Cross-progression", "Not confirmed"],
-              ["Purchases and paid currency transfer", "Not confirmed"]
+              [
+                "Cross-platform multiplayer",
+                "Listed on Steam"
+              ],
+              [
+                "Specific platform pairings",
+                "Not fully documented"
+              ],
+              [
+                "Cross-save",
+                "Not confirmed"
+              ],
+              [
+                "Cross-progression",
+                "Not confirmed"
+              ],
+              [
+                "Purchases and paid currency transfer",
+                "Not confirmed"
+              ]
             ]
           },
           {
@@ -2537,15 +2902,27 @@
           },
           {
             "t": "table",
-            "head": ["Area", "Status"],
+            "head": [
+              "Area",
+              "Status"
+            ],
             "rows": [
-              ["Release, platforms and download", "Official-source guides live"],
+              [
+                "Release, platforms and download",
+                "Official-source guides live"
+              ],
               [
                 "October 23 snapshot: 86-entry Aniimo index",
                 "Number, name, artwork, description, element, role and stage live"
               ],
-              ["Twine, catching and multiplayer overviews", "Official mechanics only"],
-              ["Launch time and compatibility", "Confirmed facts plus clearly marked unknowns"]
+              [
+                "Twine, catching and multiplayer overviews",
+                "Official mechanics only"
+              ],
+              [
+                "Launch time and compatibility",
+                "Confirmed facts plus clearly marked unknowns"
+              ]
             ]
           },
           {

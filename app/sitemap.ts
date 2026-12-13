@@ -42,9 +42,9 @@ const STATIC_ROUTES: {
   priority: number;
   changefreq?: MetadataRoute.Sitemap[number]['changeFrequency'];
 }[] = [
-  { path: '/', lastModified: '2026-12-04', priority: 1.0, changefreq: 'weekly' },
-  { path: '/dex/', lastModified: LAST_PUBLISHED, priority: 0.9, changefreq: 'weekly' },
-  { path: '/tools/', lastModified: LAST_PUBLISHED, priority: 0.8, changefreq: 'monthly' },
+  { path: '/', lastModified: '2026-12-12', priority: 1.0, changefreq: 'weekly' },
+  { path: '/dex/', lastModified: '2026-11-12', priority: 0.9, changefreq: 'weekly' },
+  { path: '/tools/', lastModified: '2026-11-09', priority: 0.8, changefreq: 'monthly' },
   {
     path: '/guide/',
     lastModified: '2026-12-01',
@@ -59,27 +59,27 @@ const STATIC_ROUTES: {
   },
   {
     path: '/evolutions/',
-    lastModified: '2026-11-02',
+    lastModified: '2026-11-09',
     priority: 0.85,
     changefreq: 'weekly',
   },
-  { path: '/locations/', lastModified: '2026-11-02', priority: 0.85, changefreq: 'weekly' },
+  { path: '/locations/', lastModified: '2026-11-12', priority: 0.85, changefreq: 'weekly' },
   {
     path: '/abilities/',
-    lastModified: '2026-11-02',
+    lastModified: '2026-11-09',
     priority: 0.8,
     changefreq: 'weekly',
   },
   {
     path: '/tools/type-chart/',
-    lastModified: LAST_PUBLISHED,
+    lastModified: '2026-11-09',
     priority: 0.85,
     changefreq: 'weekly',
   },
   { path: '/tools/catch/', lastModified: '2026-10-27', priority: 0.85, changefreq: 'weekly' },
   {
     path: '/tools/team-builder/',
-    lastModified: '2026-11-02',
+    lastModified: '2026-11-09',
     priority: 0.85,
     changefreq: 'weekly',
   },
@@ -121,7 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticUrls = STATIC_ROUTES.flatMap((route) =>
     buildLocalizedUrls(
       route.path,
-      ['/', '/dex/', '/locations/'].includes(route.path) ? '2026-11-12' : ['/tools/', '/tools/type-chart/', '/tools/team-builder/', '/abilities/', '/evolutions/'].includes(route.path) ? '2026-11-09' : route.lastModified,
+      route.lastModified,
       route.priority,
       route.changefreq ?? 'monthly'
     )
@@ -129,17 +129,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const guideUrls = getPublishedGuidePosts()
     .filter((post) => post.sourceIds?.length)
     .flatMap((post) => buildLocalizedUrls(`/guide/${post.slug}/`, post.updatedAt ?? post.date, 0.8, 'weekly'));
-  // Keep all Dex pages crawlable, but submit only the strongest English entries
-  // while Google evaluates this new site's large multilingual detail set.
+  // Submit priority Dex entries across all three locales to support multilingual search discovery.
   const dexUrls = getAllAniimos()
     .filter((aniimo) => priorityDexNumbers.has(aniimo.number))
-    .map((aniimo) => ({
-      url: `${SITE_URL}/en/dex/${aniimo.number}/`,
-      lastModified: [details.find(detail => detail.number === aniimo.number)?.checkedAt, details.find(detail => detail.number === aniimo.number)?.habitatsCheckedAt, '2026-11-02'].filter((date): date is string => Boolean(date)).sort().at(-1),
-      changeFrequency: 'weekly' as const,
-      priority: 0.75,
-      alternates: { languages: localizedLanguagesForPath(`/dex/${aniimo.number}/`) },
-    }));
+    .flatMap((aniimo) => {
+      const detail = details.find((d) => d.number === aniimo.number);
+      const lastModified = [detail?.checkedAt, detail?.habitatsCheckedAt, '2026-11-02']
+        .filter((date): date is string => Boolean(date))
+        .sort()
+        .at(-1)!;
+      return buildLocalizedUrls(`/dex/${aniimo.number}/`, lastModified, 0.75, 'weekly');
+    });
   const elementUrls = ELEMENTS.flatMap((element) =>
     buildLocalizedUrls(`/elements/${element.toLowerCase()}/`, element === 'Lightning' ? '2026-11-09' : ['Wind', 'Dark', 'Water', 'Grass'].includes(element) ? '2026-11-08' : '2026-10-23', 0.8, 'weekly')
   );
