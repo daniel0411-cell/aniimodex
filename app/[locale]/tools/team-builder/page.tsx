@@ -53,6 +53,19 @@ export default async function TeamBuilderPage({ params }: { params: Promise<{ lo
         <EditorialFigure image={representative} locale={locale} />
       </details>
 
+      <section className="space-y-3 rounded-xl border border-ink-border bg-white p-5">
+        <h2 className="text-lg font-bold text-text-primary">{t('s2UpdatesTitle')}</h2>
+        <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-text-secondary">
+          <li>{t('s2UpdatesSlots')}</li>
+          <li>{t('s2UpdatesQuickSwitch')}</li>
+          <li>{t('s2UpdatesChips')}</li>
+        </ul>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 pt-2 text-sm font-semibold text-primary-light">
+          <Link href="/guide/aniimo-s2-featured-aniimo">{t('s2GuideLink')} →</Link>
+          <Link href="/guide/aniimo-s2-ability-tree-chips-guide">{t('s2ChipsGuideLink')} →</Link>
+        </div>
+      </section>
+
       <section className="border-t border-ink-border pt-6">
         <h2 className="text-sm font-bold uppercase tracking-wider text-text-muted">
           {tr('tools.databaseTitle')}

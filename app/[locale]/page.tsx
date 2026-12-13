@@ -56,8 +56,8 @@ const guideSlugs = [
 ] as const;
 const launchFeatureSlugs = [
   'aniimo-s2-featured-aniimo',
-  'aniimo-egg-heist',
-  'aniimo-prismana-potential-breeding-guide',
+  'aniimo-s2-whisperwake-isles-guide',
+  'aniimo-s2-ability-tree-chips-guide',
 ] as const;
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {

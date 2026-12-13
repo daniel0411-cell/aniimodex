@@ -704,7 +704,13 @@
     "noCounter": "No selected element counters this element",
     "affected": "Affected: {names}",
     "noResults": "No Aniimo matches your search and filters.",
-    "mobilityLabel": "Mobility"
+    "mobilityLabel": "Mobility",
+    "s2UpdatesTitle": "Season 2 Team Planning & Combat Updates (Dec 10)",
+    "s2UpdatesSlots": "Unlockable battle roster slots: Spend Credits to unlock additional battle roster slots.",
+    "s2UpdatesQuickSwitch": "Quick-switch back in Holo-Battle Interlink & Egg Heist: After using a support Aniimo skill, press your main Aniimo skill immediately to switch back.",
+    "s2UpdatesChips": "Streamlined Chips & Ability Tree: Chips are simplified into Skill, DPS, and Survival categories alongside a new S2 Ability Tree.",
+    "s2GuideLink": "Compare S2 spotlight Ice & Water candidates",
+    "s2ChipsGuideLink": "Read S2 Ability Tree & Chip Simplification Guide"
   },
   "twineTool": {
     "title": "Twine Ability Lookup",
@@ -3120,7 +3126,11 @@
       },
       "browseDex": "Browse the full Aniimo Dex",
       "browseEvolutions": "Compare evolution families",
-      "browseAbilities": "Compare mobility abilities"
+      "browseAbilities": "Compare mobility abilities",
+      "s2NoticeTitle": "Season 2 Update: Whisperwake Isles & Tidehaze Isle",
+      "s2NoticeDesc": "Season 2 Part I adds four Whisperwake Isles areas and Vein Abundance weekly Monday 04:00 Prismana rotations (Dec 11 – Jan 18). Tidehaze Isle is confirmed on the official Wiki for Malevsera (NO.113); full S2 Wiki habitat sync is tracked separately.",
+      "s2WhisperwakeLink": "Read Whisperwake Isles & S2 Exploration Guide",
+      "s2SpotlightLink": "View S2 Spotlight Aniimo (NO.113, 10008–10010)"
     },
     "elements": {
       "title": "{element} Aniimo",
@@ -3178,7 +3188,11 @@
         }
       },
       "browseDex": "Browse the full Aniimo Dex",
-      "browseLocations": "Compare official habitats"
+      "browseLocations": "Compare official habitats",
+      "s2NoticeTitle": "Season 2 Mobility & Quick Twine Updates",
+      "s2NoticeDesc": "Ekrim and Hypnyto Prismana Forms now have Lv. 3 flight, and Quick Twine assisting Aniimo join a separate temporary Party that clears on teleport or Party switch. S2 Wiki spotlight mobility includes Frostwingel (Fly Lv.2), Conchkid (Swim Lv.2), and Tempestra (Swim Lv.3).",
+      "s2TwineLink": "Open Twine Mobility Lookup",
+      "s2ExploreLink": "Read Whisperwake Isles Exploration Guide"
     }
   },
   "elements": {

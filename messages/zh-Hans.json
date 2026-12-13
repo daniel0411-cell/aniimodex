@@ -702,7 +702,13 @@
     "noCounter": "已选元素不克制此元素",
     "affected": "涉及成员：{names}",
     "noResults": "没有符合搜索和筛选条件的伊莫。",
-    "mobilityLabel": "移动能力"
+    "mobilityLabel": "移动能力",
+    "s2UpdatesTitle": "Season 2 编队与战斗更新（12 月 10 日）",
+    "s2UpdatesSlots": "解锁更多战斗编队槽位：现可消耗 Credits 解锁额外的战斗编队槽位。",
+    "s2UpdatesQuickSwitch": "Holo-Battle 与夺蛋快速切回：使用辅助伊莫技能后，可直接释放主伊莫技能立即切回。",
+    "s2UpdatesChips": "芯片精简与 S2 能力树：芯片已统一简化为 Skill、DPS、Survival 三大类，并上线全新 S2 能力树。",
+    "s2GuideLink": "对比 S2 四只焦点冰 / 水系伊莫",
+    "s2ChipsGuideLink": "查看 S2 能力树与芯片简化指南"
   },
   "twineTool": {
     "title": "Twine 能力反查",
@@ -3044,7 +3050,11 @@
       },
       "browseDex": "浏览完整伊莫图鉴",
       "browseEvolutions": "比较进化家族",
-      "browseAbilities": "比较移动能力"
+      "browseAbilities": "比较移动能力",
+      "s2NoticeTitle": "Season 2 新区域：Whisperwake Isles 与 Tidehaze Isle",
+      "s2NoticeDesc": "《Season 2》第一阶段新增 Whisperwake Isles 四大区域及 Vein Abundance 每周一 04:00 Prismana 轮换（12/11–1/18）。官方 Wiki 已确认 Tidehaze Isle 为 Malevsera（NO.113）栖息地；全量 S2 词条入库将单独核验同步。",
+      "s2WhisperwakeLink": "查看 Whisperwake Isles 与 S2 探索攻略",
+      "s2SpotlightLink": "查看 S2 焦点伊莫数值对照"
     },
     "abilities": {
       "title": "Aniimo 伊莫能力、特性与技能目录",
@@ -3078,7 +3088,11 @@
         }
       },
       "browseDex": "浏览完整伊莫图鉴",
-      "browseLocations": "比较官方栖息地"
+      "browseLocations": "比较官方栖息地",
+      "s2NoticeTitle": "Season 2 移动能力与 Quick Twine 更新",
+      "s2NoticeDesc": "Ekrim 与 Hypnyto 的 Prismana 形态已升级为 Lv.3 飞行，Quick Twine 协助伊莫现进入独立临时队伍（传送或切队即清空）。S2 焦点伊莫已公布能力包括 Frostwingel（Fly Lv.2）、Conchkid（Swim Lv.2）、Tempestra（Swim Lv.3）。",
+      "s2TwineLink": "打开 Twine 移动能力反查器",
+      "s2ExploreLink": "查看 Whisperwake Isles 探索攻略"
     }
   },
   "elements": {

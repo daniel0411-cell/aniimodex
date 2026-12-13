@@ -63,10 +63,10 @@ const STATIC_ROUTES: {
     priority: 0.85,
     changefreq: 'weekly',
   },
-  { path: '/locations/', lastModified: '2026-11-12', priority: 0.85, changefreq: 'weekly' },
+  { path: '/locations/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
   {
     path: '/abilities/',
-    lastModified: '2026-11-09',
+    lastModified: '2026-12-13',
     priority: 0.8,
     changefreq: 'weekly',
   },
@@ -80,7 +80,7 @@ const STATIC_ROUTES: {
   { path: '/tools/twine/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
   {
     path: '/tools/team-builder/',
-    lastModified: '2026-11-09',
+    lastModified: '2026-12-13',
     priority: 0.85,
     changefreq: 'weekly',
   },

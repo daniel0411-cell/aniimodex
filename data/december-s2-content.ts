@@ -176,6 +176,244 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
   };
 }
 
+export function getS2WhisperwakeGuide(locale: string): LaunchGuide {
+  const t = (en: string, hans: string, hant: string) =>
+    locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
+  const h = (en: string, hans: string, hant: string): B => ({ t: 'h', c: t(en, hans, hant) });
+  const p = (en: string, hans: string, hant: string): B => ({ t: 'p', c: t(en, hans, hant) });
+  const li = (en: string, hans: string, hant: string): B => ({ t: 'li', c: t(en, hans, hant) });
+  const link = (href: string, en: string, hans: string, hant: string): B => ({
+    t: 'link',
+    href,
+    c: t(en, hans, hant),
+  });
+
+  return {
+    title: t(
+      'Whisperwake Isles & Season 2 Exploration Guide: Areas, Vein Abundance & Quick Twine',
+      'Whisperwake Isles 与 S2 探索攻略：新区域、Vein Abundance 轮换与 Quick Twine',
+      'Whisperwake Isles 與 S2 探索攻略：新區域、Vein Abundance 輪換與 Quick Twine'
+    ),
+    subtitle: t(
+      'How to navigate the four Whisperwake Isles areas, Field Research, Monday 04:00 Prismana rotations and S2 mobility upgrades.',
+      '整理 Whisperwake Isles 四大新区域、田野调查、每周一 04:00 Prismana 轮换与 S2 移动能力升级规则。',
+      '整理 Whisperwake Isles 四大新區域、田野調查、每週一 04:00 Prismana 輪換與 S2 移動能力升級規則。'
+    ),
+    tag: t('S2 Exploration', 'S2 探索攻略', 'S2 探索攻略'),
+    lead: t(
+      'Season 2 Part I adds four Whisperwake Isles areas, 69 new Aniimo additions, Field Research: Investigate the Anomaly, and the Vein Abundance rotation window (December 11 04:00 – January 18 03:59 per server, Student II).',
+      '《Season 2》第一阶段新增 Whisperwake Isles 四大区域、69 项伊莫内容、「Field Research: Investigate the Anomaly」田野调查以及 Vein Abundance 活动窗口（各服 12 月 11 日 04:00 – 1 月 18 日 03:59，需 Student II）。',
+      '《Season 2》第一階段新增 Whisperwake Isles 四大區域、69 項伊莫內容、「Field Research: Investigate the Anomaly」田野調查以及 Vein Abundance 活動視窗（各服 12 月 11 日 04:00 – 1 月 18 日 03:59，需 Student II）。'
+    ),
+    body: [
+      h(
+        '1. Confirmed S2 regions & exploration tasks',
+        '1. 已确认的 S2 新区域与探索任务',
+        '1. 已確認的 S2 新區域與探索任務'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('System / Area', '系统 / 区域', '系統 / 區域'),
+          t('Published S2 Scope', '已公布 S2 范围', '已公布 S2 範圍'),
+          t('What Remains Unverified', '尚未公开边界', '尚未公開邊界'),
+        ],
+        rows: [
+          [
+            'Whisperwake Isles (4 areas)',
+            t(
+              'Listed as an official Wiki Region filter alongside Breezy Plains; Tidehaze Isle is confirmed as Malevsera (NO.113) habitat.',
+              '官方 Wiki 地区筛选已独立列出 Whisperwake Isles；其中 Tidehaze Isle 已确认为 Malevsera（NO.113）栖息地。',
+              '官方 Wiki 地區篩選已獨立列出 Whisperwake Isles；其中 Tidehaze Isle 已確認為 Malevsera（NO.113）棲息地。'
+            ),
+            t(
+              'Full 4-area spawn tables and exact coordinates are not yet published on all Wiki cards.',
+              '4 个子区域的完整刷新表与精确坐标尚未在全部 Wiki 词条补齐。',
+              '4 個子區域的完整刷新表與精確座標尚未在全部 Wiki 詞條補齊。'
+            ),
+          ],
+          [
+            'Vein Abundance (Student II)',
+            t(
+              'Runs Dec 11 04:00 – Jan 18 03:59 per server with weekly Monday 04:00 Prismana rotations across paired regions.',
+              '各服 12/11 04:00 – 1/18 03:59 进行，每周一 04:00 切换指定双区域 Prismana 轮换。',
+              '各服 12/11 04:00 – 1/18 03:59 進行，每週一 04:00 切換指定雙區域 Prismana 輪換。'
+            ),
+            t(
+              'Check the in-game event panel each Monday 04:00 for the active pair before farming.',
+              '每周一 04:00 后以游戏内活动面板显示的当期双区域为准。',
+              '每週一 04:00 後以遊戲內活動面板顯示的當期雙區域為準。'
+            ),
+          ],
+          [
+            'Field Research: Investigate the Anomaly',
+            t(
+              'S2 exploration quest line tied to the new anomaly progression and Whisperwake Isles discovery.',
+              'S2 主打的异常调查任务线，关联 Whisperwake Isles 新区域探索。',
+              'S2 主打的異常調查任務線，關聯 Whisperwake Isles 新區域探索。'
+            ),
+            t(
+              'Exact step-by-step quest dialogue and reward quantities are not listed in the notice.',
+              '公告未列出逐阶段任务对话与具体奖励数量。',
+              '公告未列出逐階段任務對話與具體獎勵數量。'
+            ),
+          ],
+        ],
+      },
+      h(
+        '2. Quick Twine & S2 mobility upgrades for exploration',
+        '2. 探索必备：Quick Twine 机制与 S2 移动能力升级',
+        '2. 探索必備：Quick Twine 機制與 S2 移動能力升級'
+      ),
+      li(
+        'Quick Twine temporary Party: In S2, assisting Aniimo summoned via Quick Twine join a separate temporary Party that clears automatically when you teleport scenes, switch Parties, or stop Twining—so you no longer need to disturb your main combat lineup just to cross water or cliffs.',
+        'Quick Twine 独立临时队伍：S2 更新后，通过 Quick Twine 呼出的协助伊莫会进入独立的临时队伍，在场景传送、切换队伍或停止 Twine 时自动清空，不再打乱主力战斗编队。',
+        'Quick Twine 獨立臨時隊伍：S2 更新後，透過 Quick Twine 呼出的協助伊莫會進入獨立的臨時隊伍，在場景傳送、切換隊伍或停止 Twine 時自動清空，不再打亂主力戰鬥編隊。'
+      ),
+      li(
+        'Lv. 3 Flight & S2 Swim/Fly mobility: Ekrim and Hypnyto Prismana Forms were upgraded to Lv. 3 flight in the Dec 10 update. Among S2 spotlight Aniimo, Frostwingel carries Fly Lv.2, Conchkid carries Swim Lv.2, and Tempestra Prismana carries Swim Lv.3.',
+        'Lv.3 飞行与 S2 水空机动：Ekrim 与 Hypnyto 的 Prismana 形态在 12 月 10 日升级为 Lv.3 飞行；S2 四只焦点伊莫中，Frostwingel 自带 Fly Lv.2、Conchkid 自带 Swim Lv.2、Tempestra Prismana 自带 Swim Lv.3。',
+        'Lv.3 飛行與 S2 水空機動：Ekrim 與 Hypnyto 的 Prismana 形態在 12 月 10 日升級為 Lv.3 飛行；S2 四隻焦點伊莫中，Frostwingel 自帶 Fly Lv.2、Conchkid 自帶 Swim Lv.2、Tempestra Prismana 自帶 Swim Lv.3。'
+      ),
+      li(
+        'Icewind Coast & Frostbound Reaches performance note: Official Dec 10 Known Issues warns that ground-level wind effects in high-wind areas can run at lower FPS on Android and PC; lower environmental effects temporarily if needed.',
+        '强风区域帧率提示：12 月 10 日官方已知问题提示 Icewind Coast 与 Frostbound Reaches 强风区域地面风效在 Android 和 PC 上可能掉帧，建议必要时临时调低特效。',
+        '強風區域幀率提示：12 月 10 日官方已知問題提示 Icewind Coast 與 Frostbound Reaches 強風區域地面風效在 Android 和 PC 上可能掉幀，建議必要時臨時調低特效。'
+      ),
+      link('/tools/twine', 'Open Twine Mobility Lookup', '打开 Twine 移动能力反查器', '打開 Twine 移動能力反查器'),
+      link('/locations', 'Browse all published habitats & Prismana schedule', '查看全部已收录栖息地与轮换排期', '查看全部已收錄棲息地與輪換排期'),
+      link('/guide/aniimo-s2-featured-aniimo', 'Compare Frostwingel, Malevsera, Conchkid & Tempestra', '对比 S2 四只焦点伊莫', '對比 S2 四隻焦點伊莫'),
+      {
+        t: 'quote',
+        c: t(
+          'Sources: Dec 8 S2 update notices (100386/100398), Dec 10 Known Issues (100275), and Official Wiki checked Dec 13, 2026.',
+          '来源：12 月 8 日 S2 更新公告、12 月 10 日已知问题与 12 月 13 日核验的官方 Wiki。',
+          '來源：12 月 8 日 S2 更新公告、12 月 10 日已知問題與 12 月 13 日核驗的官方 Wiki。'
+        ),
+      },
+    ],
+  };
+}
+
+export function getS2AbilityTreeChipsGuide(locale: string): LaunchGuide {
+  const t = (en: string, hans: string, hant: string) =>
+    locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
+  const h = (en: string, hans: string, hant: string): B => ({ t: 'h', c: t(en, hans, hant) });
+  const p = (en: string, hans: string, hant: string): B => ({ t: 'p', c: t(en, hans, hant) });
+  const li = (en: string, hans: string, hant: string): B => ({ t: 'li', c: t(en, hans, hant) });
+  const link = (href: string, en: string, hans: string, hant: string): B => ({
+    t: 'link',
+    href,
+    c: t(en, hans, hant),
+  });
+
+  return {
+    title: t(
+      'Season 2 Ability Tree, Chip Simplification & Crystal Mine Cavern Guide',
+      'Season 2 能力树、芯片三分类简化与 Crystal Mine Cavern 指南',
+      'Season 2 能力樹、晶片三分類簡化與 Crystal Mine Cavern 指南'
+    ),
+    subtitle: t(
+      'Understand the S2 three-category Chip rework, new Ability Tree materials, Crystal Mine Cavern receding tide and S2 relics.',
+      '梳理 S2 芯片三大核心分类调整、能力树升级材料、Crystal Mine Cavern 退潮机制与 S2 新增古物。',
+      '梳理 S2 晶片三大核心分類調整、能力樹升級材料、Crystal Mine Cavern 退潮機制與 S2 新增古物。'
+    ),
+    tag: t('S2 Systems', 'S2 机制与夺蛋', 'S2 機制與奪蛋'),
+    lead: t(
+      'Season 2 Part I overhauls Egg Heist and combat progression with a new Ability Tree, streamlined three-category Chips (Skill, DPS, Survival), S2 gear core attributes, and the Crystal Mine Cavern map.',
+      '《Season 2》第一阶段对战斗养成与夺蛋玩法进行了核心重构：上线全新能力树（Ability Tree）、将芯片简化为 Skill / DPS / Survival 三大类，并推出带退潮机制的 Crystal Mine Cavern 圣所。',
+      '《Season 2》第一階段對戰鬥養成與奪蛋玩法進行了核心重構：上線全新能力樹（Ability Tree）、將晶片簡化為 Skill / DPS / Survival 三大類，並推出帶退潮機制的 Crystal Mine Cavern 聖所。'
+    ),
+    body: [
+      h(
+        '1. Chip system simplification & S2 Ability Tree',
+        '1. 芯片系统三分类简化与 S2 能力树',
+        '1. 晶片系統三分類簡化與 S2 能力樹'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('System', '系统', '系統'),
+          t('What Changed in S2 (Dec 10)', 'S2 变更内容（12/10）', 'S2 變更內容（12/10）'),
+          t('Planning Takeaway', '配装与规划建议', '配裝與規劃建議'),
+        ],
+        rows: [
+          [
+            t('Chip Categories', '芯片分类', '晶片分類'),
+            t(
+              'All Chips are streamlined into three core categories: Skill, DPS, and Survival.',
+              '所有芯片精简为三大核心分类：Skill（技能）、DPS（输出）、Survival（生存）。',
+              '所有晶片精簡為三大核心分類：Skill（技能）、DPS（輸出）、Survival（生存）。'
+            ),
+            t(
+              'Align Chip category with role: e.g. Skill/Survival for Support & BREAK units, DPS/Skill for main attackers; check S2 gear core attributes.',
+              '按定位匹配分类：辅助与破防位优先核对 Skill/Survival，主攻位核对 DPS/Skill，并同步对照 S2 装备核心属性。',
+              '按定位匹配分類：輔助與破防位優先核對 Skill/Survival，主攻位核對 DPS/Skill，並同步對照 S2 裝備核心屬性。'
+            ),
+          ],
+          [
+            t('Ability Tree & Talents', '能力树与天赋', '能力樹與天賦'),
+            t(
+              'New S2 Ability Tree requiring specific new upgrade materials to customize team, DPS, or Breaker performance.',
+              '新增 S2 能力树与天赋分支，需使用新升级材料定制队伍、输出或破防表现。',
+              '新增 S2 能力樹與天賦分支，需使用新升級材料定制隊伍、輸出或破防表現。'
+            ),
+            t(
+              'S1 talents/ranks reset per the Dec 3 wrap-up; inspect your new S2 tree paths before spending scarce S2 upgrade materials.',
+              'S1 天赋与段位已随 12 月 3 日收尾规则重置；投入稀有 S2 材料前先确认新能力树分支需求。',
+              'S1 天賦與段位已隨 12 月 3 日收尾規則重置；投入稀有 S2 材料前先確認新能力樹分支需求。'
+            ),
+          ],
+          [
+            t('Holo-Battle & Egg Heist Switching', '战斗快速切回', '戰鬥快速切回'),
+            t(
+              'Using a support Aniimo’s skill now lets you press your main Aniimo’s skill immediately to switch back.',
+              '使用辅助伊莫技能后，可直接释放主伊莫技能立即切回。',
+              '使用輔助伊莫技能後，可直接釋放主伊莫技能立即切回。'
+            ),
+            t(
+              'Speeds up DPS → Support → DPS buff windows without clunky manual swap delays.',
+              '显著缩短「主攻 → 辅助挂盾/增益 → 切回主攻」的连招空档。',
+              '顯著縮短「主攻 → 輔助掛盾/增益 → 切回主攻」的連招空檔。'
+            ),
+          ],
+        ],
+      },
+      h(
+        '2. Crystal Mine Cavern, receding tide & S2 relics',
+        '2. Crystal Mine Cavern 退潮机制与 S2 新增古物',
+        '2. Crystal Mine Cavern 退潮機制與 S2 新增古物'
+      ),
+      p(
+        'Crystal Mine Cavern opens with a receding tide mechanic—the cavern is initially flooded upon exploration and gradually recedes—alongside new Umbral guards, reduced stone door counts in Sanctum corridors, and inventory Ruins egg sales.',
+        '新圣所「Crystal Mine Cavern」采用退潮机制（探索初期处于涨水淹没状态，随后潮水退去露出路径），并加入新 Umbral 守卫、减少圣所走廊石门数量，以及支持背包内直接出售 Ruins 蛋。',
+        '新聖所「Crystal Mine Cavern」採用退潮機制（探索初期處於漲水淹沒狀態，隨後潮水退去露出路徑），並加入新 Umbral 守衛、減少聖所走廊石門數量，以及支援背包內直接出售 Ruins 蛋。'
+      ),
+      li(
+        'New Prismatic Ancient Relics & Collectibles: Official S2 notes name five new Prismatic Ancient Relics—Howling Sculpture, Iridescent Crystal, Ancient Freeze Stone, Noble Scepter, and Tidal Stone—alongside 7 Collectibles across 5 Egg Heist maps and new Display Cases.',
+        '新增棱彩古物与收集品：官方 S2 公告列出 5 件全新棱彩古物——Howling Sculpture、Iridescent Crystal、Ancient Freeze Stone、Noble Scepter 与 Tidal Stone，以及覆盖 5 张夺蛋地图的 7 件收集品与新展柜。',
+        '新增稜彩古物與收集品：官方 S2 公告列出 5 件全新稜彩古物——Howling Sculpture、Iridescent Crystal、Ancient Freeze Stone、Noble Scepter 與 Tidal Stone，以及覆蓋 5 張奪蛋地圖的 7 件收集品與新展櫃。'
+      ),
+      li(
+        'Season Challenges reset: Elemental Challenges and Elite Showdowns have reset for Season 2. Exact node-by-node Ability Tree material costs and drop percentages are not published in the notice.',
+        '赛季挑战重置：S2 元素挑战与精英对决已重置刷新。公告未公布能力树各节点具体材料消耗与古物精确掉率，本站不作猜测。',
+        '賽季挑戰重置：S2 元素挑戰與精英對決已重置刷新。公告未公布能力樹各節點具體材料消耗與古物精確掉率，本站不作猜測。'
+      ),
+      link('/guide/aniimo-egg-heist', 'Open Egg Heist Guide (S1→S2 carryover & rank lookup)', '打开夺蛋完整指南（含 S1→S2 继承与段位反查）', '打開奪蛋完整指南（含 S1→S2 繼承與段位反查）'),
+      link('/tools/team-builder', 'Plan 4-slot party roles & elements', '打开 4 槽队伍规划工具', '打開 4 槽隊伍規劃工具'),
+      link('/tools/type-chart', 'Check Elemental Challenge type matchups', '打开属性克制表应对元素挑战', '打開屬性剋制表應對元素挑戰'),
+      {
+        t: 'quote',
+        c: t(
+          'Sources: Dec 8 S2 update notices (100386/100398) and Dec 3 illustrated S2 preview (100372). Exact Chip stat rolls and node costs remain unverified.',
+          '来源：12 月 8 日 S2 更新公告与 12 月 3 日图文预告。具体芯片词条数值与能力树节点消耗尚未公开。',
+          '來源：12 月 8 日 S2 更新公告與 12 月 3 日圖文預告。具體晶片詞條數值與能力樹節點消耗尚未公開。'
+        ),
+      },
+    ],
+  };
+}
+
 export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
   const t = (en: string, hans: string, hant: string) =>
     locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
