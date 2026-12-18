@@ -131,6 +131,11 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
         'Fiend’s Verdict（先天大招，威力 155，物理）：最后一击可直接处决生命值低于 10% 的目标（Alpha 与 Omega 敌人免疫）。Wiki 在 NO.113 下同时列出了基础形态与 Seacliff/Prismana 形态，暂无移动能力条目。',
         'Fiend’s Verdict（先天大招，威力 155，物理）：最後一擊可直接處決生命值低於 10% 的目標（Alpha 與 Omega 敵人免疫）。Wiki 在 NO.113 下同時列出了基礎形態與 Seacliff/Prismana 形態，暫無移動能力條目。'
       ),
+      li(
+        'Dec 17 update & Dev Feedback: Patch v1.2.4192295 reduced collision volumes for Malevsera (and Frostwingel) on uneven terrain. In Dev Feedback | Dec 17, the team acknowledged Malevsera’s current 100% Break Efficiency falls short of intended power and confirmed an upcoming adjustment plus ongoing shield tuning.',
+        '12 月 17 日最新动态：v1.2.4192295 补丁已缩小 Malevsera（及 Frostwingel）在地形上的碰撞体积；《Dev Feedback | Dec 17》官方明确表示 Malevsera 当前 100% Break Efficiency 低于预期强度，近期将调高并持续观察其护盾实战表现。',
+        '12 月 17 日最新動態：v1.2.4192295 補丁已縮小 Malevsera（及 Frostwingel）在地形上的碰撞體積；《Dev Feedback | Dec 17》官方明確表示 Malevsera 目前 100% Break Efficiency 低於預期強度，近期將調高並持續觀察其護盾實戰表現。'
+      ),
       h(
         '4. Conchkid (NO.10009): Shield-synergy Ice Support & healer',
         '4. Conchkid（NO.10009）：护盾联动治疗与全队冰伤增幅辅助',
@@ -152,9 +157,9 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
         '5. Tempestra（NO.10010 · Prismana）：時停與延長 BREAK 視窗的水系核心'
       ),
       p(
-        'Opening December 18 at 10:00 per server via Legendary Aniipod: Echoes of the Singing Sea (Student I), Tempestra features 130 ATK, 103 REGEN, Swim Lv.3 mobility, and trait Tidal Rhythm (fixed 20% Crit Rate, +40% Crit Damage).',
-        'Tempestra 将于各服 12 月 18 日 10:00 随传说活动开启（需 Student I 前置）。Wiki 面板拥有 130 ATK、103 REGEN 与 Swim Lv.3 游泳能力，特性 Tidal Rhythm 锁定 20% 暴击率并附带 +40% 暴击伤害。',
-        'Tempestra 將於各服 12 月 18 日 10:00 隨傳說活動開啟（需 Student I 前置）。Wiki 面板擁有 130 ATK、103 REGEN 與 Swim Lv.3 游泳能力，特性 Tidal Rhythm 鎖定 20% 暴擊率並附帶 +40% 暴擊傷害。'
+        'Available from December 18 at 10:00 per server via Legendary Aniipod: Echoes of the Singing Sea (Student I), Tempestra features 130 ATK, 103 REGEN, Swim Lv.3 mobility, and trait Tidal Rhythm (fixed 20% Crit Rate, +40% Crit Damage).',
+        'Tempestra 于各服 12 月 18 日 10:00 随传说活动正式开启（需 Student I 前置）。Wiki 面板拥有 130 ATK、103 REGEN 与 Swim Lv.3 游泳能力，特性 Tidal Rhythm 锁定 20% 暴击率并附带 +40% 暴击伤害。',
+        'Tempestra 於各服 12 月 18 日 10:00 隨傳說活動正式開啟（需 Student I 前置）。Wiki 面板擁有 130 ATK、103 REGEN 與 Swim Lv.3 游泳能力，特性 Tidal Rhythm 鎖定 20% 暴擊率並附帶 +40% 暴擊傷害。'
       ),
       li(
         'A Solo to Remember (Power 60) pulls enemies together and records damage for 6s, dealing 35% of accumulated damage as True DMG when it ends. Hold the Note (Innate, Power 180) stops time for 2s, pauses the target’s Break state timer (once per Break), guarantees a critical hit, and extends On the Record by 2s.',
@@ -473,6 +478,26 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         'S2 专项修复（100398）：已修复孵蛋黑屏、移动端捕获触控失灵、iQOO Neo9 卡死、MatePad 鸿蒙雾效异常、PS5 传送白屏，以及 Quick Twine 临时队伍在传送或切队时的清理逻辑。',
         'S2 專項修正（100398）：已修正孵蛋黑屏、行動端捕獲觸控失靈、iQOO Neo9 卡死、MatePad 鴻蒙霧效異常、PS5 傳送白屏，以及 Quick Twine 臨時隊伍在傳送或切隊時的清理邏輯。'
       ),
+      h(
+        'Patches v1.2.4168523 (Dec 12) & v1.2.4192295 / Dev Feedback (Dec 17–18)',
+        'v1.2.4168523（12/12）与 v1.2.4192295 / 开发者答疑（12/17–18）更新',
+        'v1.2.4168523（12/12）與 v1.2.4192295 / 開發者答疑（12/17–18）更新'
+      ),
+      li(
+        'v1.2.4192295 active known issues (Dec 17): In addition to Prawn Punch Hat and the left-side quest tracker, the notice adds two tracked bugs—Egg Heist Season Recap showing a mismatched rank (fix scheduled for a future update), and Companion Mode slot 1 seeing other Pathfinders’ feet slide.',
+        'v1.2.4192295 新增追踪问题（12/17）：除 Prawn Punch Hat 与左侧任务追踪栏外，新增两项已知问题——Egg Heist 赛季回顾段位显示与实际不符（将在后续修复），以及同行模式 1 号位视角看到队友脚部滑步。',
+        'v1.2.4192295 新增追蹤問題（12/17）：除 Prawn Punch Hat 與左側任務追蹤欄外，新增兩項已知問題——Egg Heist 賽季回顧段位顯示與實際不符（將在後續修正），以及同行模式 1 號位視角看到隊友腳部滑步。'
+      ),
+      li(
+        'Dec 12–17 completed fixes: Resolved HarmonyOS OS-update black screens/freezes, abnormal GPU performance drops, Slumbering Treasure Jarley loop and extra NPCs, Face screen missing buttons, Title Promotion map markers, Iris Highland/Forest mobile models, Starfrost Tree offset, and Moondew Radish icon.',
+        '12/12–17 已修复项：解决部分鸿蒙设备系统更新后黑屏/卡死、部分设备 GPU 性能异常下降、Slumbering Treasure 对话死循环与额外 NPC、捏脸按钮缺失、称号任务地图标记错误、Iris 移动端模型、Starfrost Tree 错位及 Moondew Radish 图标。',
+        '12/12–17 已修正項：解決部分鴻蒙裝置系統更新後黑屏/卡死、部分裝置 GPU 效能異常下降、Slumbering Treasure 對話死循環與額外 NPC、捏臉按鈕缺失、稱號任務地圖標記錯誤、Iris 行動端模型、Starfrost Tree 錯位及 Moondew Radish 圖示。'
+      ),
+      li(
+        'Dev Feedback | Dec 17 storage & launch checklist: If the game fails to launch, ensure at least 25 GB of free storage (30 GB recommended for major updates or reinstalls), close background apps, or clear cache and restart. Lita’s Pathfinder Challenge difficulty was lowered Dec 10 and does not block main story, title promotions, or new maps.',
+        '《Dev Feedback | Dec 17》启动排查：若无法启动，官方建议保留至少 25 GB 可用空间（大更或重装建议 30 GB）、清理缓存并重启客户端；同时明确 Lita 考核已于 12/10 降低难度，且不卡主线、称号晋升或新地图解锁。',
+        '《Dev Feedback | Dec 17》啟動排查：若無法啟動，官方建議保留至少 25 GB 可用空間（大更或重裝建議 30 GB）、清理快取並重啟客戶端；同時明確 Lita 考核已於 12/10 降低難度，且不卡主線、稱號晉升或新地圖解鎖。'
+      ),
       link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 10)', '官方 Known Issues & Fixes（12 月 10 日）', '官方 Known Issues & Fixes（12 月 10 日）'),
       link('https://www.aniimo.com/newslist/detail/100398', 'S2 Dec 10 Update — Full Fixes & Improvements', 'S2 12 月 10 日更新完整修复说明', 'S2 12 月 10 日更新完整修正說明'),
     ];
@@ -555,6 +580,11 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '霸体/抗打断修复：Gachapus 使用 Bubble Barrage 与 Jeburst 使用 Jet Flight 期间现可正确获得临时抗打断效果。',
         '霸體/抗打斷修正：Gachapus 使用 Bubble Barrage 與 Jeburst 使用 Jet Flight 期間現可正確獲得臨時抗打斷效果。'
       ),
+      li(
+        'Dec 17 Dev Feedback (Lita & Malevsera): Lita’s Pathfinder Challenge was toned down Dec 10 and does not block main story, title promotions, or map unlocks. Separately, the team confirmed Malevsera’s current 100% Break Efficiency is below intended power and will be adjusted soon.',
+        '12/17 开发者答疑（Lita 与 Malevsera）：Lita 的 Pathfinder Challenge 已于 12/10 下调难度，且不卡主线、称号晋升或新地图；官方同时确认 Malevsera 当前 100% 破防效率低于预期，近期将调优。',
+        '12/17 開發者答疑（Lita 與 Malevsera）：Lita 的 Pathfinder Challenge 已於 12/10 下調難度，且不卡主線、稱號晉升或新地圖；官方同時確認 Malevsera 目前 100% 破防效率低於預期，近期將調優。'
+      ),
       link('/guide/aniimo-s2-featured-aniimo', 'Inspect Frostwingel + Malevsera + Conchkid Ice synergy details', '查看 Frostwingel + Malevsera + Conchkid 冰系机制对照', '查看 Frostwingel + Malevsera + Conchkid 冰系機制對照'),
     ];
   }
@@ -572,6 +602,94 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         'Meet Your Fire Companion 活動結束後，Friendship Sparks 將轉為常駐功能並保留既有連勝天數（1 / 7 / 30 / 60 天分別解鎖對應樣式，含 7 天寬限期，可在聊天設定中隱藏圖示）。'
       ),
       link('/guide/aniimo-s2-featured-aniimo', 'Open S2 Spotlight Guide: Frostwingel, Malevsera, Conchkid & Tempestra', '打开 S2 四只焦点伊莫对比指南', '打開 S2 四隻焦點伊莫對比指南'),
+      p(
+        'December 18 opening reminder: Tempestra (Legendary Journey: Echoes of the Singing Sea, Student I) and Starfrost Wishes (Shining Conchkid Egg) enter their announced opening window at 10:00 per server today.',
+        '12 月 18 日开服提示：Tempestra 传说旅程（Echoes of the Singing Sea，需 Student I）与 Starfrost Wishes（Conchkid 活动）已于今日各服 10:00 进入官方公布的开放窗口。',
+        '12 月 18 日開服提示：Tempestra 傳說旅程（Echoes of the Singing Sea，需 Student I）與 Starfrost Wishes（Conchkid 活動）已於今日各服 10:00 進入官方公布的開放視窗。'
+      ),
+    ];
+  }
+
+  if (slug === 'aniimo-prismana-potential-breeding-guide') {
+    return [
+      h(
+        'Dev Feedback | Dec 17: Star-Crossed Tea Party Potential Rules & Gold Crown Cost Reduction',
+        '12 月 17 日官方答疑：Star-Crossed Tea Party 潜力规则与 Gold Crown 降本计划',
+        '12 月 17 日官方答疑：Star-Crossed Tea Party 潛力規則與 Gold Crown 降本計畫'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('Rule / Planned Change', '规则 / 计划调整', '規則 / 計畫調整'),
+          t('Official Confirmed Details (Dec 17)', '12 月 17 日官方公布细则', '12 月 17 日官方公布細則'),
+        ],
+        rows: [
+          [
+            'Star-Crossed Tea Party Potential',
+            t(
+              '2% chance per interaction to raise the Aniimo’s lowest Innate Potential by +1 (fixed tie-break order; single stat cap: 10). Up to 5 attempts/day; each Aniimo can gain +1/day and +4 cumulative (shared with Tracing the Trail). Reaching daily/total caps or max stats still consumes attempts without boosting. Each 15s interaction also grants 10 Voxel Coins (up to 50/day).',
+              '每次互动有 2% 概率使伊莫最低项先天潜力 +1（平局按固定顺序），单项上限 10 点。每日最多 5 次尝试；单只伊莫每日最多 +1、累计最多 +4（与 Tracing the Trail 等活动共享上限）。已达上限或满潜力后继续互动仍消耗每日次数。单次互动满 15 秒可获 10 Voxel Coins，每日上限 50 枚。',
+              '每次互動有 2% 機率使伊莫最低項先天潛力 +1（平局按固定順序），單項上限 10 點。每日最多 5 次嘗試；單隻伊莫每日最多 +1、累計最多 +4（與 Tracing the Trail 等活動共享上限）。已達上限或滿潛力後繼續互動仍消耗每日次數。單次互動滿 15 秒可獲 10 Voxel Coins，每日上限 50 枚。'
+            ),
+          ],
+          [
+            'Gold Crown Phenomena Crystal Cost (Planned)',
+            t(
+              'A future update will reduce Stellar Tier 6 to Gold Crown cost to 1 Phenomena Crystal (down from 3), add a rollback to Tier 6, 6 Stars for Aniimo already upgraded, and introduce more crystal sources.',
+              '后续更新将把 Stellar Tier 6 升至 Gold Crown 的消耗从 3 颗降为 1 颗 Phenomena Crystal，并为已升满的伊莫提供回退至 Tier 6、6 星的功能，同时增加水晶获取途径。',
+              '後續更新將把 Stellar Tier 6 升至 Gold Crown 的消耗從 3 顆降為 1 顆 Phenomena Crystal，並為已升滿的伊莫提供回退至 Tier 6、6 星的功能，同時增加水晶取得途徑。'
+            ),
+          ],
+          [
+            'S1 Prismana Research Topics & Rerun (Planned)',
+            t(
+              'A future update will ensure every Prismana-capable Aniimo (excluding Legendaries) has matching Prismana research topics, and plans a rerun for S1-exclusive Prismana Aniimo.',
+              '后续更新将为所有拥有 Prismana 形态的伊莫（传说伊莫除外）补齐对应 Prismana 研究主题，并计划为 S1 限定 Prismana 安排返场。',
+              '後續更新將為所有擁有 Prismana 形態的伊莫（傳說伊莫除外）補齊對應 Prismana 研究主題，並計畫為 S1 限定 Prismana 安排返場。'
+            ),
+          ],
+        ],
+      },
+    ];
+  }
+
+  if (slug === 'aniimo-egg-heist') {
+    return [
+      h(
+        'Patches v1.2.4168523 (Dec 12) & v1.2.4192295 (Dec 17): Egg Heist Fixes & Recap Bug',
+        '12 月 12–17 日抢蛋热修复与赛季回顾段位异常说明',
+        '12 月 12–17 日搶蛋熱修正與賽季回顧段位異常說明'
+      ),
+      li(
+        'Fixed in v1.2.4168523 & v1.2.4192295: Resolved cursor lock after closing treasure chests, Tempestra floating skill projectiles, wrong hatching egg models, chest/water displays on the new map, controller load-limit input issues, and significantly increased Ocean Resonance collectible value.',
+        '已完成修复：解决关闭宝箱后光标锁死、Tempestra 技能弹道悬空、新 Prismana 蛋孵化模型错误、新地图宝箱与水体显示异常、新圣所手柄负载上限按键问题，并大幅提高了「Ocean Resonance」系列藏品价值。',
+        '已完成修正：解決關閉寶箱後游標鎖死、Tempestra 技能彈道懸空、新 Prismana 蛋孵化模型錯誤、新地圖寶箱與水體顯示異常、新聖所手柄負載上限按鍵問題，並大幅提高了「Ocean Resonance」系列藏品價值。'
+      ),
+      li(
+        'Known issue (Dec 17): The rank shown in the Egg Heist Season Recap may not match your actual rank; a fix is scheduled for a future update.',
+        '已知问题（12/17）：Operation: Egg Heist 赛季回顾中显示的段位可能与实际段位不符，官方将在后续版本修复。',
+        '已知問題（12/17）：Operation: Egg Heist 賽季回顧中顯示的段位可能與實際段位不符，官方將在後續版本修正。'
+      ),
+    ];
+  }
+
+  if (slug === 'aniimo-mobile') {
+    return [
+      h(
+        'Dev Feedback | Dec 17: 60 FPS Option, Android/HarmonyOS Fixes & Storage Guide',
+        '12 月 17 日移动端优化进展：全机型开放 60 FPS、兼容修复与存储要求',
+        '12 月 17 日行動端優化進展：全機型開放 60 FPS、相容修正與儲存空間要求'
+      ),
+      li(
+        '60 FPS & Stutter Fixes: A 60 FPS option is now unlocked across all device tiers (adjust graphics/render scale to manage heat), first-use animation/skill stutters are reduced, and Xiaomi Mi 9 holds 45 FPS in open-world exploration. Egg Heist mobile load times and frame rates also received initial improvements.',
+        '帧率与卡顿优化：现已向全机型开放 60 FPS 选项（高帧率发热明显，建议按硬件调节画质与渲染倍率）；首用动画/技能卡顿已缓解；官方举例 Xiaomi Mi 9 大世界可稳定 45 FPS，并初步缩短了移动端 Egg Heist 加载时间。',
+        '幀率與卡頓優化：現已向全機型開放 60 FPS 選項（高幀率發熱明顯，建議按硬體調節畫質與渲染倍率）；首用動畫/技能卡頓已緩解；官方舉例 Xiaomi Mi 9 大世界可穩定 45 FPS，並初步縮短了行動端 Egg Heist 載入時間。'
+      ),
+      li(
+        'Compatibility & Storage Checklist: v1.2.4192295 / Dec 17 feedback resolved Android 9 crashes, select Huawei shader freezes, HarmonyOS OS-update black screens, and iOS first-time shader optimization. Ensure at least 25 GB free storage (30 GB recommended for major updates/reinstalls) if launch fails.',
+        '兼容性与存储自查：近期已修复 Android 9 闪退、部分华为机型着色器卡死、部分鸿蒙设备系统更新后黑屏以及 iOS 首次着色器编译耗时；若无法启动，官方建议预留至少 25 GB（大更/重装建议 30 GB）可用存储空间。',
+        '相容性與儲存自查：近期已修正 Android 9 閃退、部分華為機型著色器卡死、部分鴻蒙裝置系統更新後黑屏以及 iOS 首次著色器編譯耗時；若無法啟動，官方建議預留至少 25 GB（大更/重裝建議 30 GB）可用儲存空間。'
+      ),
     ];
   }
 

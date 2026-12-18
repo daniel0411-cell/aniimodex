@@ -13,6 +13,27 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-dev-feedback-2026-12-17',
+    url: 'https://steamcommunity.com/games/4126040/announcements/detail/1852363463735034',
+    title: 'Aniimo Dev Feedback | Dec 17',
+    accessedAt: '2026-12-18',
+    evidence: 'Official Steam Dev Feedback published December 18, 2026 and read in full December 18. Confirms Star-Crossed Tea Party Potential rules (2% chance per interaction to raise lowest Innate Potential by 1 up to 10; 5 attempts/day; max +1/day and +4 cumulative shared with Tracing the Trail; 10 Voxel Coins per 15s interaction up to 50/day; attempts still consumed at cap); plans to raise Malevsera Break Efficiency (currently 100%); Lita Pathfinder Challenge lowered Dec 10 and non-blocking for story/title/map unlocks; Royalby Home ability restored; Quick Twine temporary party fix live Dec 10; future Prismana research topic coverage for S1 exclusives and rerun plans; future Stellar Tier 6 Gold Crown cost reduction to 1 Phenomena Crystal with rollback; mobile 60 FPS unlock across all tiers, Xiaomi Mi 9 45 FPS, Android 9/Huawei/HarmonyOS fixes, and 25 GB (30 GB recommended) storage troubleshooting.',
+  },
+  {
+    id: 'aniimo-patch-1-2-4192295-2026-12-17',
+    url: 'https://steamcommunity.com/games/4126040/announcements/detail/1852363463728553',
+    title: 'Aniimo Patch Notes-v1.2.4192295 (Dec 14–16 fixes)',
+    accessedAt: '2026-12-18',
+    evidence: 'Official Steam patch notes published December 17, 2026 and read in full December 18. Lists four active known issues (Prawn Punch Hat Curio Corner unlock, rare left-side quest tracker glitch, Egg Heist Season Recap mismatched rank, Companion Mode Slot 1 sliding feet) and fixes from Dec 14–16: Egg Heist chest/water displays, Tempestra floating projectile, hatching egg model, Frostwingel/Malevsera collision reduction, HarmonyOS OS-update black screen/freezes, abnormal GPU performance drops, Iris Highland/Forest mobile display, Slumbering Treasure extra NPCs, Face screen missing buttons, Title Promotion map markers, and To the Future quest flow.',
+  },
+  {
+    id: 'aniimo-patch-1-2-4168523-2026-12-12',
+    url: 'https://steamcommunity.com/games/4126040/announcements/detail/1851729137122040',
+    title: 'Aniimo Patch Notes-v1.2.4168523 (Dec 12 fixes)',
+    accessedAt: '2026-12-18',
+    evidence: 'Official Steam patch notes published December 12, 2026 and read in full December 18. Fixes Starfrost Tree visual offset, Moondew Radish icon, Slumbering Treasure Jarley dialogue loop, Egg Heist chest-close cursor lock, Holo-Battle Sim difficulty unlock, Malevsera damage immunity, iOS first-time shader optimization, Frostbound Reaches path smoothness, and significantly increased Ocean Resonance collectible value.',
+  },
+  {
     id: 'aniimo-known-issues-2026-12-10',
     url: 'https://www.aniimo.com/newslist/detail/100275',
     title: 'Known Issues & Fixes — December 10, 2026',
