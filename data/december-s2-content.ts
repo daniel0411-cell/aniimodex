@@ -107,9 +107,9 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
         '戰鬥技能：Iceburst（威力 67，可引爆 10 層 Frostscar 造成 50% 額外範圍傷）、Whiteout（威力 110，4 秒暴風雪附帶 25% 減速與首次命中 2.5 秒【冰凍】）、Icicle Barrage（威力 60，12 秒 +25% 冰屬性傷害並每 2 秒發射冰錐）、Chilling Light（威力 30，12 秒 Lockdown）。'
       ),
       li(
-        'Innate Ultimate: Biting Squall (Power 170, Magic, 2s AoE with 50% slow and up to 10 Frostmark stacks). Note: Official Wiki shows 3 evolution slots (Lumin / Nova / Nova) without publishing pre-evolution names or wild habitats.',
-        '先天技能：Biting Squall（威力 170，魔法伤害，2 秒范围攻击并减速 50%、最多叠加 10 层 Frostmark）。注意：Wiki 进化栏显示 Lumin / Nova / Nova 三阶槽位，但暂未公开前置形态名称与野外栖息地。',
-        '先天技能：Biting Squall（威力 170，魔法傷害，2 秒範圍攻擊並減速 50%、最多疊加 10 層 Frostmark）。注意：Wiki 進化欄顯示 Lumin / Nova / Nova 三階槽位，但暫未公開前置形態名稱與野外棲息地。'
+        'Innate Ultimate: Biting Squall (Power 170, Magic, 2s AoE with 50% slow and up to 10 Frostmark stacks). Note: Official Wiki shows 3 evolution slots (Lumin / Nova / Nova) without publishing pre-evolution names or wild habitats. In the Dec 18 Egg Heist AMA, the team also confirmed a fix is in progress for Frostwingel’s core skill going underground and larger Aniimo navigating spike traps.',
+        '先天技能：Biting Squall（威力 170，魔法伤害，2 秒范围攻击并减速 50%、最多叠加 10 层 Frostmark）。注意：Wiki 进化栏显示 Lumin / Nova / Nova 三阶槽位，但暂未公开前置形态名称与野外栖息地；12 月 18 日《Egg Heist AMA》已确认正在修复其核心技能钻地及大型伊莫过尖刺陷阱的问题。',
+        '先天技能：Biting Squall（威力 170，魔法傷害，2 秒範圍攻擊並減速 50%、最多疊加 10 層 Frostmark）。注意：Wiki 進化欄顯示 Lumin / Nova / Nova 三階槽位，但暫未公開前置形態名稱與野外棲息地；12 月 18 日《Egg Heist AMA》已確認正在修正其核心技能鑽地及大型伊莫過尖刺陷阱的問題。'
       ),
       h(
         '3. Malevsera (NO.113): High-BREAK Ice specialist & low-HP execution',
@@ -404,6 +404,11 @@ export function getS2AbilityTreeChipsGuide(locale: string): LaunchGuide {
         '赛季挑战重置：S2 元素挑战与精英对决已重置刷新。公告未公布能力树各节点具体材料消耗与古物精确掉率，本站不作猜测。',
         '賽季挑戰重置：S2 元素挑戰與精英對決已重置刷新。公告未公布能力樹各節點具體材料消耗與古物精確掉率，本站不作猜測。'
       ),
+      li(
+        'Dec 18 Egg Heist AMA roadmap (100407): Crystal walls in the new Sanctums are being removed and extra chests added to speed up exploration; second-half Sanctums will be smaller. The Talents screen will add a Luck drop-rate breakdown, and boss/high-value chest loot is planned to become team-shared.',
+        '12 月 18 日《Egg Heist AMA》调整计划（100407）：官方将移除新圣所中挡路的水晶墙并增加宝箱以提速，下半赛季圣所地图也将缩小；天赋面板将补全 Luck 掉率加成明细，Boss 掉落与高价值宝箱计划改为全队共享。',
+        '12 月 18 日《Egg Heist AMA》調整計畫（100407）：官方將移除新聖所中擋路的水晶牆並增加寶箱以提速，下半賽季聖所地圖也將縮小；天賦面板將補全 Luck 掉率加成明細，Boss 掉落與高價值寶箱計畫改為全隊共享。'
+      ),
       link('/guide/aniimo-egg-heist', 'Open Egg Heist Guide (S1→S2 carryover & rank lookup)', '打开夺蛋完整指南（含 S1→S2 继承与段位反查）', '打開奪蛋完整指南（含 S1→S2 繼承與段位反查）'),
       link('/tools/team-builder', 'Plan 4-slot party roles & elements', '打开 4 槽队伍规划工具', '打開 4 槽隊伍規劃工具'),
       link('/tools/type-chart', 'Check Elemental Challenge type matchups', '打开属性克制表应对元素挑战', '打開屬性剋制表應對元素挑戰'),
@@ -498,7 +503,12 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '《Dev Feedback | Dec 17》启动排查：若无法启动，官方建议保留至少 25 GB 可用空间（大更或重装建议 30 GB）、清理缓存并重启客户端；同时明确 Lita 考核已于 12/10 降低难度，且不卡主线、称号晋升或新地图解锁。',
         '《Dev Feedback | Dec 17》啟動排查：若無法啟動，官方建議保留至少 25 GB 可用空間（大更或重裝建議 30 GB）、清理快取並重啟客戶端；同時明確 Lita 考核已於 12/10 降低難度，且不卡主線、稱號晉升或新地圖解鎖。'
       ),
-      link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 10)', '官方 Known Issues & Fixes（12 月 10 日）', '官方 Known Issues & Fixes（12 月 10 日）'),
+      li(
+        'Known Issues & Fixes (Dec 18 update, 100275): Identified a Dimensity 7025-Ultra chipset loading-screen hang on select Android devices (urgent compatibility fix in progress). Fixed mobile Egg Heist Jump/Dash buttons missing after turning into an Egg; Jarley Treasure Hunt dig sites on mobile are temporarily disabled while fixes are prepared.',
+        '12 月 18 日已知问题与修复（100275）：已定位部分安卓设备卡加载为天玑 Dimensity 7025-Ultra 芯片兼容问题（紧急修复中）；修复移动端夺蛋变蛋后缺失跳跃与冲刺按钮；Jarley Treasure Hunt 移动端部分挖掘点当前临时关闭交互。',
+        '12 月 18 日已知問題與修正（100275）：已定位部分安卓裝置卡載入為天璣 Dimensity 7025-Ultra 晶片相容問題（緊急修正中）；修正行動端奪蛋變蛋後缺失跳躍與衝刺按鈕；Jarley Treasure Hunt 行動端部分挖掘點目前臨時關閉互動。'
+      ),
+      link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 18)', '官方 Known Issues & Fixes（12 月 18 日）', '官方 Known Issues & Fixes（12 月 18 日）'),
       link('https://www.aniimo.com/newslist/detail/100398', 'S2 Dec 10 Update — Full Fixes & Improvements', 'S2 12 月 10 日更新完整修复说明', 'S2 12 月 10 日更新完整修正說明'),
     ];
   }
@@ -670,15 +680,36 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '已知问题（12/17）：Operation: Egg Heist 赛季回顾中显示的段位可能与实际段位不符，官方将在后续版本修复。',
         '已知問題（12/17）：Operation: Egg Heist 賽季回顧中顯示的段位可能與實際段位不符，官方將在後續版本修正。'
       ),
+      h(
+        'Dec 18 Egg Heist AMA Review (100407): Anti-Loss Rescue, Map Speedups & Loot Plan',
+        '12 月 18 日《Egg Heist AMA》总结（100407）：防掉装救援、地图提速与收藏保底',
+        '12 月 18 日《Egg Heist AMA》總結（100407）：防掉裝救援、地圖提速與收藏保底'
+      ),
+      li(
+        'Anti-loss protection (3 planned features): Weekly Rescue (recover all lost loot from one run per week), Teammate Rescue (teammates pick up and return your lost gear/backpack without keeping any), and Quick Appeals (one-button recovery appeal for bug-caused run failures).',
+        '防掉装三大救援机制（开发中）：Weekly Rescue（每周一次无条件找回全部掉落）、Teammate Rescue（队友拾取你的掉落并全额归还，队友无法私吞）与 Quick Appeals（因 Bug 导致失败可一键申诉找回）。',
+        '防掉裝三大救援機制（開發中）：Weekly Rescue（每週一次無條件找回全部掉落）、Teammate Rescue（隊友拾取你的掉落並全額歸還，隊友無法私吞）與 Quick Appeals（因 Bug 導致失敗可一鍵申訴找回）。'
+      ),
+      li(
+        'Map navigation & Frostwingel fixes: Crystal walls in new Sanctums are being removed with more chests added; overlay map, Sanctum exit hotkey, and extending Beginner auto-guide back to Egg Boat to higher difficulties are planned. Fixes for Frostwingel’s core skill going underground and spike traps are also in progress. Dec 18 mobile fix: Jump and Dash buttons after turning into an Egg are restored.',
+        '地图导航与提速：新圣所将拆除挡路水晶墙并增加宝箱，后续计划加入半透明小地图、圣所出口指引快捷键与高难度自动回船导航，并修复 Frostwingel 技能钻地问题。12 月 18 日热修已恢复移动端变蛋后缺失的跳跃与冲刺按钮。',
+        '地圖導航與提速：新聖所將拆除擋路水晶牆並增加寶箱，後續計畫加入半透明小地圖、聖所出口指引快捷鍵與高難度自動回船導航，並修正 Frostwingel 技能鑽地問題。12 月 18 日熱修已恢復行動端變蛋後缺失的跳躍與衝刺按鈕。'
+      ),
+      li(
+        'Co-op drops, collectibles & permanent Cards: Boss drops and rare chests are planned to be team-shared; Luck drop-rate effects will be shown in Talents; bad luck protection and targeted Collectible events (starting with Starfrost Festival) plus future permanent Collectible Aniimo Cards with Display Cases are confirmed.',
+        '共享掉落与永久收集卡：计划实装全队共享 Boss 掉落与高价值宝箱、天赋栏展示 Luck 掉率明细、强化防非酋保底、从 Starfrost Festival 起推出定向藏品活动，并在未来上线永久伊莫收集卡与专属展柜。',
+        '共享掉落與永久收集卡：計畫實裝全隊共享 Boss 掉落與高價值寶箱、天賦欄展示 Luck 掉率明細、強化防非酋保底、從 Starfrost Festival 起推出定向藏品活動，並在未來上線永久伊莫收集卡與專屬展櫃。'
+      ),
+      link('https://www.aniimo.com/newslist/detail/100407', 'Official Aniimo AMA: Egg Heist Review (Dec 18)', '官方 Aniimo AMA: Egg Heist Review（12 月 18 日）', '官方 Aniimo AMA: Egg Heist Review（12 月 18 日）'),
     ];
   }
 
   if (slug === 'aniimo-mobile') {
     return [
       h(
-        'Dev Feedback | Dec 17: 60 FPS Option, Android/HarmonyOS Fixes & Storage Guide',
-        '12 月 17 日移动端优化进展：全机型开放 60 FPS、兼容修复与存储要求',
-        '12 月 17 日行動端優化進展：全機型開放 60 FPS、相容修正與儲存空間要求'
+        'Dev Feedback | Dec 17 & Known Issues (Dec 18): 60 FPS, Dimensity 7025-Ultra & Storage',
+        '12 月 17–18 日移动端最新进展：60 FPS、天玑 7025-Ultra 排查与存储要求',
+        '12 月 17–18 日行動端最新進展：60 FPS、天璣 7025-Ultra 排查與儲存要求'
       ),
       li(
         '60 FPS & Stutter Fixes: A 60 FPS option is now unlocked across all device tiers (adjust graphics/render scale to manage heat), first-use animation/skill stutters are reduced, and Xiaomi Mi 9 holds 45 FPS in open-world exploration. Egg Heist mobile load times and frame rates also received initial improvements.',
@@ -686,9 +717,9 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '幀率與卡頓優化：現已向全機型開放 60 FPS 選項（高幀率發熱明顯，建議按硬體調節畫質與渲染倍率）；首用動畫/技能卡頓已緩解；官方舉例 Xiaomi Mi 9 大世界可穩定 45 FPS，並初步縮短了行動端 Egg Heist 載入時間。'
       ),
       li(
-        'Compatibility & Storage Checklist: v1.2.4192295 / Dec 17 feedback resolved Android 9 crashes, select Huawei shader freezes, HarmonyOS OS-update black screens, and iOS first-time shader optimization. Ensure at least 25 GB free storage (30 GB recommended for major updates/reinstalls) if launch fails.',
-        '兼容性与存储自查：近期已修复 Android 9 闪退、部分华为机型着色器卡死、部分鸿蒙设备系统更新后黑屏以及 iOS 首次着色器编译耗时；若无法启动，官方建议预留至少 25 GB（大更/重装建议 30 GB）可用存储空间。',
-        '相容性與儲存自查：近期已修正 Android 9 閃退、部分華為機型著色器卡死、部分鴻蒙裝置系統更新後黑屏以及 iOS 首次著色器編譯耗時；若無法啟動，官方建議預留至少 25 GB（大更/重裝建議 30 GB）可用儲存空間。'
+        'Compatibility & Storage Checklist (Dec 18): v1.2.4192295 / Dec 18 updates resolved Android 9 crashes, Huawei shader freezes, HarmonyOS black screens, and mobile Egg Heist Jump/Dash buttons after turning into Eggs. An urgent fix is in progress for loading-screen hangs on Dimensity 7025-Ultra Android devices, and some mobile Jarley Treasure Hunt dig sites are temporarily disabled. Keep 25 GB free storage (30 GB recommended).',
+        '兼容性与 12 月 18 日排查：近期已修复 Android 9 闪退、华为着色器卡死、鸿蒙黑屏与移动端夺蛋变蛋后缺失跳跃/冲刺按钮；官方正在加急修复天玑 Dimensity 7025-Ultra 机型卡加载问题，移动端 Jarley Treasure Hunt 部分挖掘点目前临时关闭。请至少预留 25 GB（大更/重装建议 30 GB）存储空间。',
+        '相容性與 12 月 18 日排查：近期已修正 Android 9 閃退、華為著色器卡死、鴻蒙黑屏與行動端奪蛋變蛋後缺失跳躍/衝刺按鈕；官方正在加急修正天璣 Dimensity 7025-Ultra 機型卡載入問題，行動端 Jarley Treasure Hunt 部分挖掘點目前臨時關閉。請至少預留 25 GB（大更/重裝建議 30 GB）儲存空間。'
       ),
     ];
   }

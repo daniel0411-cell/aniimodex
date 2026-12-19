@@ -9,11 +9,11 @@ export const guidePosts: GuidePost[] = [
   {
     slug: 'aniimo-s2-featured-aniimo',
     date: '2026-12-13',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     readMinutes: 7,
     relatedToolHrefs: ['/dex', '/tools/type-chart', '/tools/twine', '/tools/catch'],
     relatedSlugs: ['aniimo-prismana-event-tracker', 'aniimo-catching-guide', 'aniimo-team-composition'],
-    sourceIds: ['aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-official-wiki-s2-spotlight-2026-12-13', 'aniimo-s2-dec10-update-2026-12-09', 'aniimo-s2-illustrated-2026-12-05'],
+    sourceIds: ['aniimo-egg-heist-ama-2026-12-18', 'aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-official-wiki-s2-spotlight-2026-12-13', 'aniimo-s2-dec10-update-2026-12-09', 'aniimo-s2-illustrated-2026-12-05'],
   },
   {
     slug: 'aniimo-s2-whisperwake-isles-guide',
@@ -27,11 +27,11 @@ export const guidePosts: GuidePost[] = [
   {
     slug: 'aniimo-s2-ability-tree-chips-guide',
     date: '2026-12-13',
-    updatedAt: '2026-12-13',
-    readMinutes: 6,
+    updatedAt: '2026-12-19',
+    readMinutes: 7,
     relatedToolHrefs: ['/tools/type-chart', '/dex'],
     relatedSlugs: ['aniimo-egg-heist', 'aniimo-team-composition', 'aniimo-s2-featured-aniimo'],
-    sourceIds: ['aniimo-s2-dec10-update-2026-12-09', 'aniimo-s2-fixes-2026-12-08', 'aniimo-s2-illustrated-2026-12-05', 'aniimo-season-wrapup-2026-12-04'],
+    sourceIds: ['aniimo-egg-heist-ama-2026-12-18', 'aniimo-s2-dec10-update-2026-12-09', 'aniimo-s2-fixes-2026-12-08', 'aniimo-s2-illustrated-2026-12-05', 'aniimo-season-wrapup-2026-12-04'],
   },
   {
     slug: 'aniimo-co-dev-contest',
@@ -171,7 +171,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-mobile',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     date: '2026-09-29',
     readMinutes: 5,
     relatedSlugs: [
@@ -179,7 +179,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-crossplay-cross-save',
       'aniimo-launch-checklist-known-issues',
     ],
-    sourceIds: ['aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-known-issues-2026-12-18', 'aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-steam-dev-dispatch-1-2026-10-01',
       'aniimo-official-home-2026-08-28',
       'aniimo-app-store-6759098797',
@@ -261,9 +261,9 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-egg-heist',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     date: '2026-10-16',
-    readMinutes: 6,
+    readMinutes: 7,
     relatedToolHrefs: ['/dex', '/tools/catch'],
     relatedSlugs: [
       'aniimo-multiplayer',
@@ -271,7 +271,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-forms-explained',
       'getting-started',
     ],
-    sourceIds: ['aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-s2-dec10-update-2026-12-09', 'aniimo-s2-illustrated-2026-12-05', 'aniimo-season-wrapup-2026-12-04', 'aniimo-collectible-scope-2026-12-01', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-26-announcement-2026-11-25', 'aniimo-dev-feedback-2026-11-25',
+    sourceIds: ['aniimo-egg-heist-ama-2026-12-18', 'aniimo-known-issues-2026-12-18', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-s2-dec10-update-2026-12-09', 'aniimo-s2-illustrated-2026-12-05', 'aniimo-season-wrapup-2026-12-04', 'aniimo-collectible-scope-2026-12-01', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-26-announcement-2026-11-25', 'aniimo-dev-feedback-2026-11-25',
       'aniimo-weekly-planning-2026-11-23',
       'aniimo-late-november-fixes-2026-11-23',
       'aniimo-november-12-update-2026-11-12',
@@ -474,7 +474,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-launch-checklist-known-issues',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     date: '2026-10-16',
     readMinutes: 12,
     relatedToolHrefs: ['/dex', '/tools/catch'],
@@ -486,7 +486,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-system-requirements',
       'aniimo-language-controller-support',
     ],
-    sourceIds: ['aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-known-issues-2026-12-10', 'aniimo-s2-fixes-2026-12-08', 'aniimo-december-fixes-2026-12-04', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-known-issues-2026-12-18', 'aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-known-issues-2026-12-10', 'aniimo-s2-fixes-2026-12-08', 'aniimo-december-fixes-2026-12-04', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-late-november-fixes-2026-11-23',
       'aniimo-november-12-update-2026-11-12',
       'aniimo-november-2-fixes-2026-11-09',

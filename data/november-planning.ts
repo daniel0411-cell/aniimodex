@@ -1,35 +1,35 @@
-/** December 12 S2 Part I editorial plan from primary announcements, not live client availability. */
+/** December 19 S2 Part I editorial plan from primary announcements, not live client availability. */
 export function getNovemberPlanningCards(locale: string) {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
   return [
     {
-      date: '12/10 – 12/17 · Student I',
-      title: t('Jaguaraun final week · check before Dec 17', 'Jaguaraun 最后一周 · 12/17 前核对', 'Jaguaraun 最後一週 · 12/17 前核對'),
-      action: t('Ends December 17 at 03:59 per server. Finish investigation quests, offering recipe and vendor checks before the window closes.', '各服12月17日03:59截止。关闭前核对调查进度、供奉配方与商人库存。', '各服12月17日03:59截止。關閉前核對調查進度、供奉配方與商人庫存。'),
-      href: '/guide/aniimo-prismana-event-tracker',
+      date: '12/18 – 03/04 · Live Now',
+      title: t('Tempestra & Conchkid · now open', 'Tempestra 与 Conchkid · 12/18 已开启', 'Tempestra 與 Conchkid · 12/18 已開啟'),
+      action: t('Tempestra (Dec 18 – Mar 4, Student I) and Conchkid Starfrost Wishes (Dec 18 – Jan 20) are live. Check Wiki stats, skills and Swim mobility.', 'Tempestra（12/18–3/4，需 Student I）与 Conchkid 活动（12/18–1/20）已进入开放窗口，查看官方 Wiki 数值与技能。', 'Tempestra（12/18–3/4，需 Student I）與 Conchkid 活動（12/18–1/20）已進入開放視窗，查看官方 Wiki 數值與技能。'),
+      href: '/guide/aniimo-s2-featured-aniimo',
+    },
+    {
+      date: '12/18 AMA · Egg Heist',
+      title: t('Egg Heist review · rescue & map changes', 'Egg Heist AMA：防掉装救援与地图提速', 'Egg Heist AMA：防掉裝救援與地圖提速'),
+      action: t('Crystal walls removal, extra chests, Weekly/Teammate Rescue, Quick Appeals, Luck drop breakdown and shared boss/rare chests announced Dec 18.', '12/18 官方确认拆除新圣所水晶墙、增加宝箱、开发三大防掉装救援与 Luck 掉率明细，并修复变蛋按键。', '12/18 官方確認拆除新聖所水晶牆、增加寶箱、開發三大防掉裝救援與 Luck 掉率明細，並修正變蛋按鍵。'),
+      href: '/guide/aniimo-egg-heist',
+    },
+    {
+      date: 'Daily 5 · Potential',
+      title: t('Star-Crossed Tea Party & Gold Crown', 'Star-Crossed Tea Party 与 Gold Crown 降本', 'Star-Crossed Tea Party 與 Gold Crown 降本'),
+      action: t('2% chance per interaction (+1 lowest Innate Potential up to 10; max +1/day, +4 total; 50 Voxel Coins/day). Tier 6 Gold Crown cost reduction planned.', '每次互动 2% 概率使最低先天潜力 +1（上限 10，日 +1 / 累计 +4，日 50 币）；后续计划降低 Gold Crown 水晶消耗。', '每次互動 2% 機率使最低先天潛力 +1（上限 10，日 +1 / 累計 +4，日 50 幣）；後續計畫降低 Gold Crown 水晶消耗。'),
+      href: '/guide/aniimo-prismana-potential-breeding-guide',
     },
     {
       date: '12/11 – 01/18 · Student II',
       title: t('Vein Abundance & Monday 04:00 rotations', 'Vein Abundance 与每周一 04:00 轮换', 'Vein Abundance 與每週一 04:00 輪換'),
-      action: t('Live after S2 launch. Track weekly Monday 04:00 Prismana rotations, Whisperwake Isles areas and Field Research tasks.', 'S2开季后已开启。跟踪每周一04:00 Prismana轮换、Whisperwake Isles新区域与田野调查。', 'S2開季後已開啟。追蹤每週一04:00 Prismana輪換、Whisperwake Isles新區域與田野調查。'),
-      href: '/guide/aniimo-forms-explained',
-    },
-    {
-      date: '12/18 · 10:00',
-      title: t('Tempestra & Conchkid · next opening', 'Tempestra 与 Conchkid · 12/18 开启', 'Tempestra 與 Conchkid · 12/18 開啟'),
-      action: t('Tempestra (Dec 18 – Mar 4) and Conchkid Starfrost Wishes (Dec 18 – Jan 20) open next week. Prepare Student I prerequisites ahead of launch.', 'Tempestra（12/18–3/4）与Conchkid Starfrost Wishes（12/18–1/20）下周开启，提前确认Student I前置。', 'Tempestra（12/18–3/4）與Conchkid Starfrost Wishes（12/18–1/20）下週開啟，提前確認Student I前置。'),
-      href: '/guide/aniimo-catching-guide',
-    },
-    {
-      date: '12/10 – 01/20 · S2 Live',
-      title: t('Year-End Gifts, Frostwingel & Malevsera', '年末三封邮件、Frostwingel 与 Malevsera', '年末三封郵件、Frostwingel 與 Malevsera'),
-      action: t('Claim the Dec 10/11/12 Year-End Gift mails and check Companion Handbook (Frostwingel), Season Achievement (Malevsera) and Aniipod Ultra 7+ Potential.', '领取12/10–12/12三封年末赠礼邮件，核对手册Frostwingel、赛季成就Malevsera及Aniipod Ultra 7+潜力重做。', '領取12/10–12/12三封年末贈禮郵件，核對手冊Frostwingel、賽季成就Malevsera及Aniipod Ultra 7+潛力重做。'),
-      href: '/guide/is-aniimo-free-to-play',
+      action: t('Track weekly Monday 04:00 Prismana rotations, Whisperwake Isles areas, Quick Twine temp Party and Field Research tasks.', '跟踪每周一 04:00 Prismana 轮换、Whisperwake Isles 新区域、Quick Twine 临时队伍与田野调查。', '追蹤每週一 04:00 Prismana 輪換、Whisperwake Isles 新區域、Quick Twine 臨時隊伍與田野調查。'),
+      href: '/guide/aniimo-s2-whisperwake-isles-guide',
     },
     {
       date: '12/10 – 01/20 · S2 Home',
-      title: t('Starfrost Ode, RV Lv.23–25 & Plot Codes', 'Starfrost Ode、房车25级与家园蓝图码', 'Starfrost Ode、房車25級與家園藍圖碼'),
-      action: t('Check S1 Home inventory carryovers, Starfrost crops, facility locking and Plot Codes in the updated Homeland guide.', '查看S1家园库存继承反查、Starfrost作物、设施锁定与Plot Codes蓝图码说明。', '查看S1家園庫存繼承反查、Starfrost作物、設施鎖定與Plot Codes藍圖碼說明。'),
+      title: t('Starfrost Ode, RV Lv.23–25 & Plot Codes', 'Starfrost Ode、房车 25 级与家园蓝图码', 'Starfrost Ode、房車 25 級與家園藍圖碼'),
+      action: t('Check S1 Home inventory carryovers, Starfrost crops, facility locking and Plot Codes in the updated Homeland guide.', '查看 S1 家园库存继承反查、Starfrost 作物、设施锁定与 Plot Codes 蓝图码说明。', '查看 S1 家園庫存繼承反查、Starfrost 作物、設施鎖定與 Plot Codes 藍圖碼說明。'),
       href: '/guide/aniimo-rv-homeland-guide',
     },
     {

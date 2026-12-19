@@ -13,6 +13,20 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-egg-heist-ama-2026-12-18',
+    url: 'https://www.aniimo.com/newslist/detail/100407',
+    title: 'Aniimo AMA: Egg Heist Review (December 18, 2026)',
+    accessedAt: '2026-12-19',
+    evidence: 'Official AMA review published December 18, 2026 and read in full December 19. Confirms planned Egg Heist adjustments: removing crystal walls and adding chests in new Sanctums while keeping second-half Sanctums smaller; three anti-loss features in development (Weekly Rescue, Teammate Rescue returning lost gear without keeping it, Quick Appeals for bug failures); team-shared boss drops and high-value chests; Luck stat drop-rate breakdown in Talents; stronger bad luck protection and targeted Collectible events starting with Starfrost Festival; future Collectible Aniimo Cards with Display Case; overlay map and Sanctum exit hotkey under consideration plus extending auto-guide to Egg Boat; newcomer icon on team screen; and upcoming fixes for Frostwingel core skill going underground and large Aniimo spike navigation. Announcement scope only; no exact release dates or drop-rate numbers supplied.',
+  },
+  {
+    id: 'aniimo-known-issues-2026-12-18',
+    url: 'https://www.aniimo.com/newslist/detail/100275',
+    title: 'Known Issues & Fixes — December 18, 2026',
+    accessedAt: '2026-12-19',
+    evidence: 'Official Known Issues & Fixes page dated 2026-12-18 and read in full December 19. Adds Android Dimensity 7025-Ultra loading-screen hang (cause identified, urgent compatibility support in progress), retains Prawn Punch Hat, left-side quest tracker, Egg Heist Season Recap rank mismatch, and Companion Mode slot 1 sliding feet. Lists Dec 18 fixes: mobile Egg Heist Jump/Dash buttons missing after turning into Eggs, and Jarley Treasure Hunt mobile dig sites temporarily unavailable for interaction.',
+  },
+  {
     id: 'aniimo-dev-feedback-2026-12-17',
     url: 'https://steamcommunity.com/games/4126040/announcements/detail/1852363463735034',
     title: 'Aniimo Dev Feedback | Dec 17',
