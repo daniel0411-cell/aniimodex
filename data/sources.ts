@@ -13,6 +13,13 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-s2-dec24-update-2026-12-21',
+    url: 'https://www.aniimo.com/newslist/detail/100411',
+    title: 'Season 2: Echoes of the Singing Sea, Part I — December 24 Update Notes',
+    accessedAt: '2026-12-21',
+    evidence: 'Official December 21, 2026 update notice read in full December 21. Confirms Dec 24 server maintenance (Europe 06:00–11:00 UTC+0, Americas 02:00–07:00 UTC-4, Apac 14:00–19:00 UTC+8; Glimmer × 500 compensation for users registered before S3 update). Announces Guess That Aniimo (after update–Jan 2, 2027 23:59 per server, Student I, daily 18:00–23:59 at Astra Central Plaza - Big Screen) and Starfrost Invitation (after update–Jan 21 07:59 UTC+8 / Jan 20 23:59 UTC+0 / Jan 20 19:59 UTC-4, Student I, 9 stages Common & Advanced for Starfrost Festival Profile). Egg Heist Starfrost event: Snowfield Bouldus Alpha (Gold-Plated Conches, Mystery Egg Boxes, Collector’s Edition: Bubbles of Reverie - Joy), Lucky Pouchwisp (offer Legendary Ancient Relics for chest blessing), Nightmare+ Co-op extraction challenge, Crystal Cavern increased Legendary chests and reduced crystal wall movement impedance. Combat/system/Homeland updates: Malevsera skill/Ultimate BREAK multiplier fix, Erlath Bubbles REGEN fix, Streap Thermal Pressure swap fix, Prismana Stromp Paralysis/model fixes, MiMo missed-call app (no NPC calls during Sim/Interlink/Egg Heist/Pathfinder Challenge), Photo Studio Home Aniimo, Appearance Rename/Retake Cover, Catch 30 Aniimo quest no longer requires reporting, lowered Home Hauling priority, standard Frostpine placement and Home Season quest/reward fixes. Announcement scope only; checked prior to Dec 24 maintenance.',
+  },
+  {
     id: 'aniimo-egg-heist-ama-2026-12-18',
     url: 'https://www.aniimo.com/newslist/detail/100407',
     title: 'Aniimo AMA: Egg Heist Review (December 18, 2026)',

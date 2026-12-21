@@ -1,35 +1,35 @@
-/** December 19 S2 Part I editorial plan from primary announcements, not live client availability. */
+/** December 21 S2 Part I editorial plan from primary announcements, not live client availability. */
 export function getNovemberPlanningCards(locale: string) {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
   return [
     {
-      date: '12/18 – 03/04 · Live Now',
-      title: t('Tempestra & Conchkid · now open', 'Tempestra 与 Conchkid · 12/18 已开启', 'Tempestra 與 Conchkid · 12/18 已開啟'),
-      action: t('Tempestra (Dec 18 – Mar 4, Student I) and Conchkid Starfrost Wishes (Dec 18 – Jan 20) are live. Check Wiki stats, skills and Swim mobility.', 'Tempestra（12/18–3/4，需 Student I）与 Conchkid 活动（12/18–1/20）已进入开放窗口，查看官方 Wiki 数值与技能。', 'Tempestra（12/18–3/4，需 Student I）與 Conchkid 活動（12/18–1/20）已進入開放視窗，查看官方 Wiki 數值與技能。'),
-      href: '/guide/aniimo-s2-featured-aniimo',
+      date: '12/24 · Maintenance & Events',
+      title: t('Dec 24 update · Guess That Aniimo & Starfrost', '12/24 更新维护与两大新活动', '12/24 更新維護與兩大新活動'),
+      action: t('Apac Dec 24 14:00–19:00 UTC+8 (Glimmer × 500). Opens Guess That Aniimo (to 1/2), Starfrost Invitation (to 1/21), and MiMo missed-call app.', '亚太 12/24 14:00–19:00 维护（补偿 500 Glimmer），上线答题活动（至 1/2）、9 关节日切磋（至 1/21）与 MiMo 回拨。', '亞太 12/24 14:00–19:00 維護（補償 500 Glimmer），上線答題活動（至 1/2）、9 關節日切磋（至 1/21）與 MiMo 回撥。'),
+      href: '/guide/aniimo-prismana-event-tracker',
     },
     {
-      date: '12/18 AMA · Egg Heist',
-      title: t('Egg Heist review · rescue & map changes', 'Egg Heist AMA：防掉装救援与地图提速', 'Egg Heist AMA：防掉裝救援與地圖提速'),
-      action: t('Crystal walls removal, extra chests, Weekly/Teammate Rescue, Quick Appeals, Luck drop breakdown and shared boss/rare chests announced Dec 18.', '12/18 官方确认拆除新圣所水晶墙、增加宝箱、开发三大防掉装救援与 Luck 掉率明细，并修复变蛋按键。', '12/18 官方確認拆除新聖所水晶牆、增加寶箱、開發三大防掉裝救援與 Luck 掉率明細，並修正變蛋按鍵。'),
+      date: '12/21 – 12/27 · Student II',
+      title: t('Jarfillary rotation · Tidehaze & Zephyrus', '本周轮换：Jarfillary（12/21–12/27）', '本週輪換：Jarfillary（12/21–12/27）'),
+      action: t('Vein Abundance switched Monday 04:00 to Jarfillary in Tidehaze Isle & Zephyrus Landbridge. Next week switches Dec 28 to Stashix.', '周一 04:00 已切换为 Jarfillary（Tidehaze Isle 与 Zephyrus Landbridge），12/28 将轮换至 Stashix。', '週一 04:00 已切換為 Jarfillary（Tidehaze Isle 與 Zephyrus Landbridge），12/28 將輪換至 Stashix。'),
+      href: '/guide/aniimo-forms-explained',
+    },
+    {
+      date: '12/24 · Egg Heist',
+      title: t('Crystal Cavern, Bouldus Alpha & Pouchwisp', '夺蛋：Crystal Cavern 宝箱与新 Boss', '奪蛋：Crystal Cavern 寶箱與新 Boss'),
+      action: t('Dec 24 adds Snowfield Bouldus Alpha, Lucky Pouchwisp relic blessing, Nightmare+ Co-op, more Legendary chests and easier crystal walls.', '12/24 新增 Snowfield Bouldus Alpha、Lucky Pouchwisp 献祭祝福、Nightmare+ 多人撤离与水晶墙减阻。', '12/24 新增 Snowfield Bouldus Alpha、Lucky Pouchwisp 獻祭祝福、Nightmare+ 多人撤離與水晶牆減阻。'),
       href: '/guide/aniimo-egg-heist',
     },
     {
-      date: 'Daily 5 · Potential',
-      title: t('Star-Crossed Tea Party & Gold Crown', 'Star-Crossed Tea Party 与 Gold Crown 降本', 'Star-Crossed Tea Party 與 Gold Crown 降本'),
-      action: t('2% chance per interaction (+1 lowest Innate Potential up to 10; max +1/day, +4 total; 50 Voxel Coins/day). Tier 6 Gold Crown cost reduction planned.', '每次互动 2% 概率使最低先天潜力 +1（上限 10，日 +1 / 累计 +4，日 50 币）；后续计划降低 Gold Crown 水晶消耗。', '每次互動 2% 機率使最低先天潛力 +1（上限 10，日 +1 / 累計 +4，日 50 幣）；後續計畫降低 Gold Crown 水晶消耗。'),
-      href: '/guide/aniimo-prismana-potential-breeding-guide',
-    },
-    {
-      date: '12/11 – 01/18 · Student II',
-      title: t('Vein Abundance & Monday 04:00 rotations', 'Vein Abundance 与每周一 04:00 轮换', 'Vein Abundance 與每週一 04:00 輪換'),
-      action: t('Track weekly Monday 04:00 Prismana rotations, Whisperwake Isles areas, Quick Twine temp Party and Field Research tasks.', '跟踪每周一 04:00 Prismana 轮换、Whisperwake Isles 新区域、Quick Twine 临时队伍与田野调查。', '追蹤每週一 04:00 Prismana 輪換、Whisperwake Isles 新區域、Quick Twine 臨時隊伍與田野調查。'),
-      href: '/guide/aniimo-s2-whisperwake-isles-guide',
+      date: '12/18 – 03/04 · Live Now',
+      title: t('Tempestra, Conchkid & Malevsera BREAK fix', 'Tempestra、Conchkid 与 Malevsera 修复', 'Tempestra、Conchkid 與 Malevsera 修正'),
+      action: t('Tempestra (to 3/4) & Conchkid (to 1/20) are live; Dec 24 fixes Malevsera’s incorrect skill/Ultimate BREAK multipliers.', 'Tempestra（至 3/4）与 Conchkid（至 1/20）进行中；12/24 正式修复 Malevsera 技能与大招 BREAK 倍率。', 'Tempestra（至 3/4）與 Conchkid（至 1/20）進行中；12/24 正式修正 Malevsera 技能與大招 BREAK 倍率。'),
+      href: '/guide/aniimo-s2-featured-aniimo',
     },
     {
       date: '12/10 – 01/20 · S2 Home',
-      title: t('Starfrost Ode, RV Lv.23–25 & Plot Codes', 'Starfrost Ode、房车 25 级与家园蓝图码', 'Starfrost Ode、房車 25 級與家園藍圖碼'),
-      action: t('Check S1 Home inventory carryovers, Starfrost crops, facility locking and Plot Codes in the updated Homeland guide.', '查看 S1 家园库存继承反查、Starfrost 作物、设施锁定与 Plot Codes 蓝图码说明。', '查看 S1 家園庫存繼承反查、Starfrost 作物、設施鎖定與 Plot Codes 藍圖碼說明。'),
+      title: t('Starfrost Ode, Hauling priority & Frostpine', '家园 Starfrost Ode 与 12/24 修复', '家園 Starfrost Ode 與 12/24 修正'),
+      action: t('Dec 24 lowers Home Hauling priority, fixes Frostpine placement and season quests, and lets Photo Studio bring in Home Aniimo.', '12/24 下调家园搬运优先级、修复 Frostpine 放置与赛季任务，并支持 Photo Studio 带入家园伊莫。', '12/24 下調家園搬運優先級、修正 Frostpine 放置與賽季任務，並支援 Photo Studiowc 帶入家園伊莫。').replace('Photo Studiowc', 'Photo Studio'),
       href: '/guide/aniimo-rv-homeland-guide',
     },
     {

@@ -36,13 +36,16 @@ assert(items.every(e=>deadlineStatus(e,8,Date.parse('2027-04-01T00:00Z'))==='end
 assert.equal(deadlineStatus(get('vein-abundance'),8,Date.parse('2026-12-12T00:00Z')),'before-end');
 assert.equal(deadlineStatus(get('tempestra'),8,Date.parse('2026-12-12T00:00Z')),'upcoming');
 assert.equal(deadlineStatus(get('tempestra'),8,Date.parse('2026-12-18T03:00Z')),'before-end');
+assert.equal(deadlineStatus(get('guess-that-aniimo'),8,Date.parse('2026-12-24T12:00Z')),'before-end');
+assert.equal(deadlineClock(get('starfrost-invitation'),0),'2027-01-20 23:59');
+assert.equal(deadlineClock(get('starfrost-invitation'),-4),'2027-01-20 19:59');
 // Accept useful content only when all three localized exported routes exist.
 for(const locale of ['en','zh-Hans','zh-Hant']) {
  const read=slug=>fs.readFileSync(`out/${locale}/${slug?`guide/${slug}/`:''}index.html`,'utf8');
  for(const slug of ['aniimo-forms-explained','aniimo-prismana-event-tracker','aniimo-co-dev-contest']) {
   const html=read(slug);
   const plain=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
-  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : slug === 'aniimo-prismana-event-tracker' ? '"dateModified":"2026-12-18"' : '"dateModified":"2026-12-09"'));
+  assert(html.includes(slug === 'aniimo-co-dev-contest' ? '"dateModified":"2026-12-01"' : slug === 'aniimo-prismana-event-tracker' ? '"dateModified":"2026-12-21"' : '"dateModified":"2026-12-09"'));
   for(const m of plain.matchAll(/href="(\/[^"]+)"/g)) {
    const [path,hash]=m[1].split('#');
    if(!path.startsWith(`/${locale}/guide/`)||path.includes('?')) continue;

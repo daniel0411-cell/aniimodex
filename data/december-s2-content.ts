@@ -132,9 +132,9 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
         'Fiend’s Verdict（先天大招，威力 155，物理）：最後一擊可直接處決生命值低於 10% 的目標（Alpha 與 Omega 敵人免疫）。Wiki 在 NO.113 下同時列出了基礎形態與 Seacliff/Prismana 形態，暫無移動能力條目。'
       ),
       li(
-        'Dec 17 update & Dev Feedback: Patch v1.2.4192295 reduced collision volumes for Malevsera (and Frostwingel) on uneven terrain. In Dev Feedback | Dec 17, the team acknowledged Malevsera’s current 100% Break Efficiency falls short of intended power and confirmed an upcoming adjustment plus ongoing shield tuning.',
-        '12 月 17 日最新动态：v1.2.4192295 补丁已缩小 Malevsera（及 Frostwingel）在地形上的碰撞体积；《Dev Feedback | Dec 17》官方明确表示 Malevsera 当前 100% Break Efficiency 低于预期强度，近期将调高并持续观察其护盾实战表现。',
-        '12 月 17 日最新動態：v1.2.4192295 補丁已縮小 Malevsera（及 Frostwingel）在地形上的碰撞體積；《Dev Feedback | Dec 17》官方明確表示 Malevsera 目前 100% Break Efficiency 低於預期強度，近期將調高並持續觀察其護盾實戰表現。'
+        'Dec 17 update & Dev Feedback: Patch v1.2.4192295 reduced collision volumes for Malevsera (and Frostwingel) on uneven terrain. In Dev Feedback | Dec 17, the team acknowledged Malevsera’s current 100% Break Efficiency falls short of intended power and confirmed an upcoming adjustment plus ongoing shield tuning. Update: Dec 24 Update Notes (100411) formally fix incorrect BREAK multipliers for Malevsera’s skills and Ultimate.',
+        '12 月 17 日最新动态：v1.2.4192295 补丁已缩小 Malevsera（及 Frostwingel）在地形上的碰撞体积；《Dev Feedback | Dec 17》官方明确表示 Malevsera 当前 100% Break Efficiency 低于预期强度，近期将调高并持续观察其护盾实战表现。最新进展：12 月 24 日更新公告（100411）已正式修复 Malevsera 技能与大招 BREAK 倍率错误。',
+        '12 月 17 日最新動態：v1.2.4192295 補丁已縮小 Malevsera（及 Frostwingel）在地形上的碰撞體積；《Dev Feedback | Dec 17》官方明確表示 Malevsera 目前 100% Break Efficiency 低於預期強度，近期將調高並持續觀察其護盾實戰表現。最新進展：12 月 24 日更新公告（100411）已正式修正 Malevsera 技能與大招 BREAK 倍率錯誤。'
       ),
       h(
         '4. Conchkid (NO.10009): Shield-synergy Ice Support & healer',
@@ -409,6 +409,11 @@ export function getS2AbilityTreeChipsGuide(locale: string): LaunchGuide {
         '12 月 18 日《Egg Heist AMA》调整计划（100407）：官方将移除新圣所中挡路的水晶墙并增加宝箱以提速，下半赛季圣所地图也将缩小；天赋面板将补全 Luck 掉率加成明细，Boss 掉落与高价值宝箱计划改为全队共享。',
         '12 月 18 日《Egg Heist AMA》調整計畫（100407）：官方將移除新聖所中擋路的水晶牆並增加寶箱以提速，下半賽季聖所地圖也將縮小；天賦面板將補全 Luck 掉率加成明細，Boss 掉落與高價值寶箱計畫改為全隊共享。'
       ),
+      li(
+        'Dec 24 Update live changes (100411): Crystal Cavern-themed Sanctums receive a limited-time significant increase in Legendary chests and reduced crystal wall movement impedance, alongside Snowfield Bouldus Alpha and Lucky Pouchwisp relic blessings.',
+        '12 月 24 日更新实装（100411）：Crystal Cavern 主题圣所限时大幅增加传说宝箱数量并降低水晶墙对移动的阻挡，同时新增 Snowfield Bouldus Alpha 与 Lucky Pouchwisp 献祭祝福。',
+        '12 月 24 日更新實裝（100411）：Crystal Cavern 主題聖所限時大幅增加傳說寶箱數量並降低水晶牆對移動的阻擋，同時新增 Snowfield Bouldus Alpha 與 Lucky Pouchwisp 獻祭祝福。'
+      ),
       link('/guide/aniimo-egg-heist', 'Open Egg Heist Guide (S1→S2 carryover & rank lookup)', '打开夺蛋完整指南（含 S1→S2 继承与段位反查）', '打開奪蛋完整指南（含 S1→S2 繼承與段位反查）'),
       link('/tools/team-builder', 'Plan 4-slot party roles & elements', '打开 4 槽队伍规划工具', '打開 4 槽隊伍規劃工具'),
       link('/tools/type-chart', 'Check Elemental Challenge type matchups', '打开属性克制表应对元素挑战', '打開屬性剋制表應對元素挑戰'),
@@ -508,6 +513,12 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '12 月 18 日已知问题与修复（100275）：已定位部分安卓设备卡加载为天玑 Dimensity 7025-Ultra 芯片兼容问题（紧急修复中）；修复移动端夺蛋变蛋后缺失跳跃与冲刺按钮；Jarley Treasure Hunt 移动端部分挖掘点当前临时关闭交互。',
         '12 月 18 日已知問題與修正（100275）：已定位部分安卓裝置卡載入為天璣 Dimensity 7025-Ultra 晶片相容問題（緊急修正中）；修正行動端奪蛋變蛋後缺失跳躍與衝刺按鈕；Jarley Treasure Hunt 行動端部分挖掘點目前臨時關閉互動。'
       ),
+      li(
+        'Dec 24 Maintenance & System Fixes (100411): Server maintenance runs Dec 24 (Europe 06:00–11:00 UTC+0, Americas 02:00–07:00 UTC-4, Apac 14:00–19:00 UTC+8; Glimmer × 500 compensation). Adds the MiMo app (no NPC calls during Sim/Interlink/Egg Heist/Pathfinder Challenge), lowers "Catch and report 30 Aniimo" to catching 30 without reporting, fixes Whisperwake Ch.3 premature unlock, and attempts to fix the disappearing quest tracker.',
+        '12 月 24 日维护与系统修复（100411）：维护时间（欧服 06:00–11:00 UTC+0、美服 02:00–07:00 UTC-4、亚太 14:00–19:00 UTC+8；补偿 Glimmer × 500）。新增 MiMo 通讯应用（战斗玩法不再弹 NPC 来电）、取消「捕获并汇报 30 只伊莫」的汇报步骤、修复 Whisperwake 第三章提前解锁并尝试修复主界面任务栏偶发消失。',
+        '12 月 24 日維護與系統修正（100411）：維護時間（歐服 06:00–11:00 UTC+0、美服 02:00–07:00 UTC-4、亞太 14:00–19:00 UTC+8；補償 Glimmer × 500）。新增 MiMo 通訊應用（戰鬥玩法不再彈 NPC 來電）、取消「捕獲並回報 30 隻伊莫」的回報步驟、修正 Whisperwake 第三章提前解鎖並嘗試修正主畫面任務欄偶發消失。'
+      ),
+      link('https://www.aniimo.com/newslist/detail/100411', 'Official December 24 Update Notes (Dec 21)', '官方 12 月 24 日更新公告（12 月 21 日发布）', '官方 12 月 24 日更新公告（12 月 21 日發布）'),
       link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 18)', '官方 Known Issues & Fixes（12 月 18 日）', '官方 Known Issues & Fixes（12 月 18 日）'),
       link('https://www.aniimo.com/newslist/detail/100398', 'S2 Dec 10 Update — Full Fixes & Improvements', 'S2 12 月 10 日更新完整修复说明', 'S2 12 月 10 日更新完整修正說明'),
     ];
@@ -595,6 +606,11 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '12/17 开发者答疑（Lita 与 Malevsera）：Lita 的 Pathfinder Challenge 已于 12/10 下调难度，且不卡主线、称号晋升或新地图；官方同时确认 Malevsera 当前 100% 破防效率低于预期，近期将调优。',
         '12/17 開發者答疑（Lita 與 Malevsera）：Lita 的 Pathfinder Challenge 已於 12/10 下調難度，且不卡主線、稱號晉升或新地圖；官方同時確認 Malevsera 目前 100% 破防效率低於預期，近期將調優。'
       ),
+      li(
+        'Dec 24 Combat Fixes (100411): Fixed incorrect BREAK multipliers on Malevsera’s skills and Ultimate, Erlath’s "Bubbles" REGEN calculation, Streap’s "Thermal Pressure" buff disappearing on swap, and Prismana Form Stromp’s Paralysis duration/model.',
+        '12 月 24 日战斗修复（100411）：正式修复 Malevsera 技能与大招 BREAK 倍率错误、Erlath「Bubbles」REGEN 计算异常、Streap 切换伊莫丢失「Thermal Pressure」增益，以及 Prismana Stromp 麻痹时长与模型问题。',
+        '12 月 24 日戰鬥修正（100411）：正式修正 Malevsera 技能與大招 BREAK 倍率錯誤、Erlath「Bubbles」REGEN 計算異常、Streap 切換伊莫遺失「Thermal Pressure」增益，以及 Prismana Stromp 麻痺時長與模型問題。'
+      ),
       link('/guide/aniimo-s2-featured-aniimo', 'Inspect Frostwingel + Malevsera + Conchkid Ice synergy details', '查看 Frostwingel + Malevsera + Conchkid 冰系机制对照', '查看 Frostwingel + Malevsera + Conchkid 冰系機制對照'),
     ];
   }
@@ -617,6 +633,48 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '12 月 18 日开服提示：Tempestra 传说旅程（Echoes of the Singing Sea，需 Student I）与 Starfrost Wishes（Conchkid 活动）已于今日各服 10:00 进入官方公布的开放窗口。',
         '12 月 18 日開服提示：Tempestra 傳說旅程（Echoes of the Singing Sea，需 Student I）與 Starfrost Wishes（Conchkid 活動）已於今日各服 10:00 進入官方公布的開放視窗。'
       ),
+      h(
+        'Dec 24 New Events: Guess That Aniimo & Starfrost Invitation (100411)',
+        '12 月 24 日新活动：Guess That Aniimo 与 Starfrost Invitation（100411）',
+        '12 月 24 日新活動：Guess That Aniimo 與 Starfrost Invitation（100411）'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('Event (Gate)', '活动（门槛）', '活動（門檻）'),
+          t('Window (Server / Global)', '开放时间（各服 / 全球）', '開放時間（各服 / 全球）'),
+          t('Key Rules & Rewards', '核心玩法与奖励', '核心玩法與獎勵'),
+        ],
+        rows: [
+          [
+            'Guess That Aniimo (Student I)',
+            t(
+              'After Dec 24 update – 2027-01-02 23:59 (per server: UTC+0 / UTC-4 / UTC+8)',
+              '12/24 更新后 – 2027-01-02 23:59（各服本地时间）',
+              '12/24 更新後 – 2027-01-02 23:59（各服本地時間）'
+            ),
+            t(
+              'Runs daily 18:00–23:59 on loop at Astra "Central Plaza - Big Screen". Identify the Aniimo in each image and step into the glowing circle; faster answers earn better rewards.',
+              '每日 18:00–23:59 在 Astra 中央广场大屏循环开启。识别图片伊莫并站入对应光圈答题，越快确认奖励越丰厚。',
+              '每日 18:00–23:59 在 Astra 中央廣場大螢幕循環開啟。識別圖片伊莫並站入對應光圈答題，越快確認獎勵越豐厚。'
+            ),
+          ],
+          [
+            'Starfrost Invitation (Student I)',
+            t(
+              'After Dec 24 update – 2027-01-21 07:59 UTC+8 (2027-01-20 23:59 UTC+0 / 19:59 UTC-4)',
+              '12/24 更新后 – 2027-01-21 07:59 UTC+8（欧服 1/20 23:59 / 美服 1/20 19:59）',
+              '12/24 更新後 – 2027-01-21 07:59 UTC+8（歐服 1/20 23:59 / 美服 1/20 19:59）'
+            ),
+            t(
+              '9 festive Pathfinder sparring stages unlock gradually. Clear Common for First-Clear Rewards, then clear all 9 on Advanced for the exclusive Starfrost Festival Profile.',
+              '9 关节日切磋关卡逐步开放，首通普通难度拿首通奖励，全通 9 关进阶（Advanced）难度可获专属 Starfrost Festival Profile。',
+              '9 關節日切磋關卡逐步開放，首通普通難度拿首通獎勵，全通 9 關進階（Advanced）難度可獲專屬 Starfrost Festival Profile。'
+            ),
+          ],
+        ],
+      },
+      link('https://www.aniimo.com/newslist/detail/100411', 'Official December 24 Update Notes (Dec 21)', '官方 12 月 24 日更新公告（12 月 21 日发布）', '官方 12 月 24 日更新公告（12 月 21 日發布）'),
     ];
   }
 
@@ -701,6 +759,42 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '共享掉落與永久收集卡：計畫實裝全隊共享 Boss 掉落與高價值寶箱、天賦欄展示 Luck 掉率明細、強化防非酋保底、從 Starfrost Festival 起推出定向藏品活動，並在未來上線永久伊莫收集卡與專屬展櫃。'
       ),
       link('https://www.aniimo.com/newslist/detail/100407', 'Official Aniimo AMA: Egg Heist Review (Dec 18)', '官方 Aniimo AMA: Egg Heist Review（12 月 18 日）', '官方 Aniimo AMA: Egg Heist Review（12 月 18 日）'),
+      h(
+        'Dec 24 Egg Heist Starfrost Event & Crystal Cavern Update (100411)',
+        '12 月 24 日夺蛋 Starfrost 活动与 Crystal Cavern 减负（100411）',
+        '12 月 24 日奪蛋 Starfrost 活動與 Crystal Cavern 減負（100411）'
+      ),
+      li(
+        'Snowfield Bouldus Alpha & Lucky Pouchwisp: Defeat Snowfield Bouldus Alpha in the Sanctum for Gold-Plated Conches, Mystery Egg Boxes, and limited collectible "Collector’s Edition: Bubbles of Reverie - Joy". Offer Legendary Ancient Relics to Lucky Pouchwisp for a chest-bonus blessing.',
+        'Snowfield Bouldus Alpha 与 Lucky Pouchwisp：击败圣所新增的 Snowfield Bouldus Alpha 限时挑战可获镀金海螺、神秘蛋盒及限定藏品「Collector’s Edition: Bubbles of Reverie - Joy」；向 Lucky Pouchwisp 献祭传说古物可获得开箱额外奖励祝福。',
+        'Snowfield Bouldus Alpha 與 Lucky Pouchwisp：擊敗聖所新增的 Snowfield Bouldus Alpha 限時挑戰可獲鍍金海螺、神秘蛋盒及限定藏品「Collector’s Edition: Bubbles of Reverie - Joy」；向 Lucky Pouchwisp 獻祭傳說古物可獲得開箱額外獎勵祝福。'
+      ),
+      li(
+        'Crystal Cavern event & Nightmare+ Co-op: Legendary chest counts in Crystal Cavern-themed Sanctums increase significantly during the event, and crystal walls impede movement less. Nightmare+ Co-op extraction goals reward Chaos Tickets, Mystery Egg Boxes, Urgent Equipment Resupply, Collectible Blind Boxes, and Glimmer.',
+        'Crystal Cavern 与 Nightmare+ 合作挑战：活动期间 Crystal Cavern 传说宝箱大幅增加且水晶墙阻挡降低；组队完成 Nightmare 及以上难度累计撤离次数，可获 Chaos Tickets、神秘蛋盒、紧急装备补给、藏品盲盒与 Glimmer。',
+        'Crystal Cavern 與 Nightmare+ 合作挑戰：活動期間 Crystal Cavern 傳說寶箱大幅增加且水晶牆阻擋降低；組隊完成 Nightmare 及以上難度累計撤離次數，可獲 Chaos Tickets、神秘蛋盒、緊急裝備補給、藏品盲盒與 Glimmer。'
+      ),
+    ];
+  }
+
+  if (slug === 'aniimo-rv-homeland-guide') {
+    return [
+      h(
+        'Dec 24 Homeland & Photo Studio Updates (100411)',
+        '12 月 24 日家园任务、搬运优先级与 Photo Studio 优化（100411）',
+        '12 月 24 日家園任務、搬運優先級與 Photo Studio 優化（100411）'
+      ),
+      li(
+        'Hauling priority & Build List: Lowered the priority of Hauling tasks for Aniimo in Home, improved Home Build List furniture/Aniimo display, and fixed standard Frostpine placement plus Home Season quest acceptance and reward claim notifications.',
+        '搬运优先级与建造修复：下调家园伊莫搬运（Hauling）任务优先级、优化建造列表信息截断，并修复标准 Frostpine 无法放置、赛季任务无法接取与领奖状态错误。',
+        '搬運優先級與建造修正：下調家園伊莫搬運（Hauling）任務優先級、最佳化建造列表資訊截斷，並修正標準 Frostpine 無法放置、賽季任務無法接取與領獎狀態錯誤。'
+      ),
+      li(
+        'Rides, Select All & Photo Studio: Fixed missing Aniimo seats on Rides, Epic item Select All selling, controller multi-select mismatches, and added Home Aniimo support inside Photo Studio (plus Rename / Retake Cover for custom presets).',
+        '载具、批量出售与摄影棚：修复部分坐骑缺少伊莫座位、全选出售漏选 Epic 物品与手柄多选异常；Photo Studio 现支持带入家园伊莫，自定义预设新增重命名与重拍封面。',
+        '載具、批次出售與攝影棚：修正部分坐騎缺少伊莫座位、全選出售漏選 Epic 物品與手把多選異常；Photo Studio 現支援帶入家園伊莫，自訂預設新增重新命名與重拍封面。'
+      ),
+      link('https://www.aniimo.com/newslist/detail/100411', 'Official December 24 Update Notes (Dec 21)', '官方 12 月 24 日更新公告（12 月 21 日发布）', '官方 12 月 24 日更新公告（12 月 21 日發布）'),
     ];
   }
 
