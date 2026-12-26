@@ -65,7 +65,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
     const html = fs.readFileSync(`out/${locale}/guide/${slug}/index.html`, 'utf8');
     const body = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '');
     for (const term of terms) assert(body.includes(term), `${locale}/${slug}: missing ${term}`);
-    assert(html.includes(slug === 'is-aniimo-free-to-play' ? '"dateModified":"2026-12-05"' : slug === 'aniimo-catching-guide' ? '"dateModified":"2026-12-13"' : ['aniimo-prismana-event-tracker', 'aniimo-egg-heist', 'aniimo-rv-homeland-guide'].includes(slug) ? '"dateModified":"2026-12-21"' : '"dateModified":"2026-12-09"'), `${locale}/${slug}: modification date`);
+    assert(html.includes(slug === 'is-aniimo-free-to-play' ? '"dateModified":"2026-12-05"' : slug === 'aniimo-catching-guide' ? '"dateModified":"2026-12-13"' : ['aniimo-prismana-event-tracker', 'aniimo-rv-homeland-guide'].includes(slug) ? '"dateModified":"2026-12-21"' : slug === 'aniimo-egg-heist' ? '"dateModified":"2026-12-26"' : '"dateModified":"2026-12-09"'), `${locale}/${slug}: modification date`);
     assert(body.includes('100372'), `${locale}/${slug}: preview citation`);
   }
 }

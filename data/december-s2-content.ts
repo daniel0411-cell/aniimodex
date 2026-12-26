@@ -111,6 +111,11 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
         '先天技能：Biting Squall（威力 170，魔法伤害，2 秒范围攻击并减速 50%、最多叠加 10 层 Frostmark）。注意：Wiki 进化栏显示 Lumin / Nova / Nova 三阶槽位，但暂未公开前置形态名称与野外栖息地；12 月 18 日《Egg Heist AMA》已确认正在修复其核心技能钻地及大型伊莫过尖刺陷阱的问题。',
         '先天技能：Biting Squall（威力 170，魔法傷害，2 秒範圍攻擊並減速 50%、最多疊加 10 層 Frostmark）。注意：Wiki 進化欄顯示 Lumin / Nova / Nova 三階槽位，但暫未公開前置形態名稱與野外棲息地；12 月 18 日《Egg Heist AMA》已確認正在修正其核心技能鑽地及大型伊莫過尖刺陷阱的問題。'
       ),
+      li(
+        'Dec 23 Known Issues update (100275): Fixed an issue where the projectile from Frostwingel’s "Iceburst" could fail to deal damage in certain cases.',
+        '12 月 23 日已知问题更新（100275）：已修复 Frostwingel 的「Iceburst」弹道在特定情况下未能正常造成伤害的问题。',
+        '12 月 23 日已知問題更新（100275）：已修正 Frostwingel 的「Iceburst」彈道在特定情況下未能正常造成傷害的問題。'
+      ),
       h(
         '3. Malevsera (NO.113): High-BREAK Ice specialist & low-HP execution',
         '3. Malevsera（NO.113）：106 BREAK 破防手与低血线斩杀机制',
@@ -165,6 +170,11 @@ export function getS2FeaturedAniimoGuide(locale: string): LaunchGuide {
         'A Solo to Remember (Power 60) pulls enemies together and records damage for 6s, dealing 35% of accumulated damage as True DMG when it ends. Hold the Note (Innate, Power 180) stops time for 2s, pauses the target’s Break state timer (once per Break), guarantees a critical hit, and extends On the Record by 2s.',
         '核心机制：A Solo to Remember（威力 60）聚怪并记录 6 秒伤害，结束时结算 35% 真实伤害；先天大招 Hold the Note（威力 180）时停 2 秒并暂停目标的 Break 状态计时器（每次 Break 限 1 次），必暴击且延长记录时间 2 秒——在高压 Boss 战或需要延长破防窗口进行捕获/爆发时极具战略价值。',
         '核心機制：A Solo to Remember（威力 60）聚怪並記錄 6 秒傷害，結束時結算 35% 真實傷害；先天大招 Hold the Note（威力 180）時停 2 秒並暫停目標的 Break 狀態計時器（每次 Break 限 1 次），必暴擊且延長記錄時間 2 秒——在高壓 Boss 戰或需要延長破防視窗進行捕獲／爆發時極具戰略價值。'
+      ),
+      li(
+        'Dec 23 Known Issues update (100275): Fixed an issue where Baleetle would still lose HP while under Tempestra’s time-stop effect.',
+        '12 月 23 日已知问题更新（100275）：已修复 Baleetle 在 Tempestra 时停效果期间仍会掉血的异常。',
+        '12 月 23 日已知問題更新（100275）：已修正 Baleetle 在 Tempestra 時停效果期間仍會掉血的異常。'
       ),
       link('/tools/type-chart', 'Check Ice & Water matchup multipliers', '打开克制表核对冰 / 水属性倍率', '打開剋制表核對冰／水屬性倍率'),
       link('/tools/twine', 'Compare existing Fly & Swim mobility users', '在 Twine 工具反查现有飞行 / 游泳伊莫', '在 Twine 工具反查現有飛行／游泳伊莫'),
@@ -509,9 +519,14 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '《Dev Feedback | Dec 17》啟動排查：若無法啟動，官方建議保留至少 25 GB 可用空間（大更或重裝建議 30 GB）、清理快取並重啟客戶端；同時明確 Lita 考核已於 12/10 降低難度，且不卡主線、稱號晉升或新地圖解鎖。'
       ),
       li(
-        'Known Issues & Fixes (Dec 18 update, 100275): Identified a Dimensity 7025-Ultra chipset loading-screen hang on select Android devices (urgent compatibility fix in progress). Fixed mobile Egg Heist Jump/Dash buttons missing after turning into an Egg; Jarley Treasure Hunt dig sites on mobile are temporarily disabled while fixes are prepared.',
-        '12 月 18 日已知问题与修复（100275）：已定位部分安卓设备卡加载为天玑 Dimensity 7025-Ultra 芯片兼容问题（紧急修复中）；修复移动端夺蛋变蛋后缺失跳跃与冲刺按钮；Jarley Treasure Hunt 移动端部分挖掘点当前临时关闭交互。',
-        '12 月 18 日已知問題與修正（100275）：已定位部分安卓裝置卡載入為天璣 Dimensity 7025-Ultra 晶片相容問題（緊急修正中）；修正行動端奪蛋變蛋後缺失跳躍與衝刺按鈕；Jarley Treasure Hunt 行動端部分挖掘點目前臨時關閉互動。'
+        'Known Issues & Fixes (Dec 23 update, 100275): Identified a Dimensity 7025-Ultra chipset loading-screen hang on select Android devices (urgent compatibility fix in progress). Fixed mobile Egg Heist Jump/Dash buttons missing after turning into an Egg, Captain Bug Tito Bloom map marker error, Frostwingel Iceburst no-damage bug, Crystal Cavern inaccessible areas, Court of Swirling Snow open-world placement, and Baleetle HP loss under Tempestra time-stop. Jarley Treasure Hunt dig sites on mobile remain temporarily disabled.',
+        '12 月 23 日已知问题与修复（100275）：已定位部分安卓设备卡加载为天玑 Dimensity 7025-Ultra 芯片兼容问题（紧急修复中）；修复移动端夺蛋变蛋按键、Captain Bug Tito 挑战激活 Bloom 地图标记错误、Frostwingel「Iceburst」未造成伤害、Crystal Cavern 部分区域无法进入、Court of Swirling Snow 无法放置及 Baleetle 时停掉血。Jarley Treasure Hunt 移动端部分挖掘点暂仍关闭。',
+        '12 月 23 日已知問題與修正（100275）：已定位部分安卓裝置卡載入為天璣 Dimensity 7025-Ultra 晶片相容問題（緊急修正中）；修正行動端奪蛋變蛋按鍵、Captain Bug Tito 挑戰啟動 Bloom 地圖標記錯誤、Frostwingel「Iceburst」未造成傷害、Crystal Cavern 部分區域無法進入、Court of Swirling Snow 無法放置及 Baleetle 時停掉血。Jarley Treasure Hunt 行動端部分挖掘點暫仍關閉。'
+      ),
+      li(
+        'Sunset Shoals "To the Future" quest tip (100275): If stuck after "To the Future - The Present", obtain the clue "A Fossil Beneath the Vein Coral" to accept "To the Future - The End"; Vein Coral awakening requirements were also simplified.',
+        'Sunset Shoals《To the Future》系列任务卡点提示（100275）：完成「To the Future - The Present」后，现可获取线索「A Fossil Beneath the Vein Coral」来接取「To the Future - The End」，且唤醒 Vein Coral 的条件已简化。',
+        'Sunset Shoals《To the Future》系列任務卡點提示（100275）：完成「To the Future - The Present」後，現可取得線索「A Fossil Beneath the Vein Coral」來接取「To the Future - The End」，且喚醒 Vein Coral 的條件已簡化。'
       ),
       li(
         'Dec 24 Maintenance & System Fixes (100411): Server maintenance runs Dec 24 (Europe 06:00–11:00 UTC+0, Americas 02:00–07:00 UTC-4, Apac 14:00–19:00 UTC+8; Glimmer × 500 compensation). Adds the MiMo app (no NPC calls during Sim/Interlink/Egg Heist/Pathfinder Challenge), lowers "Catch and report 30 Aniimo" to catching 30 without reporting, fixes Whisperwake Ch.3 premature unlock, and attempts to fix the disappearing quest tracker.',
@@ -718,6 +733,41 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
           ],
         ],
       },
+      h(
+        'Star-Crossed Tea Party Probability & Expected Days (Derived Math)',
+        'Star-Crossed Tea Party 概率与期望天数速算（公式推导）',
+        'Star-Crossed Tea Party 機率與期望天數速算（公式推導）'
+      ),
+      p(
+        'Assuming independent 2% rolls per attempt with no undisclosed pity timer (capped at +1/day across 5 daily attempts):',
+        '按单次 2% 独立概率且无未公开保底机制计算（每日最多 5 次、单日上限 +1）：',
+        '按單次 2% 獨立機率且無未公開保底機制計算（每日最多 5 次、單日上限 +1）：'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('Milestone (5 attempts/day)', '目标里程碑（按每日 5 次）', '目標里程碑（按每日 5 次）'),
+          t('Derived Probability / Expectation', '数学概率 / 期望天数', '數學機率 / 期望天數'),
+          t('Practical Note', '实操参考', '實操參考'),
+        ],
+        rows: [
+          [
+            t('At least +1 in a single day', '单日至少触发 1 次（+1）', '單日至少觸發 1 次（+1）'),
+            '9.61% (1 − 0.98⁵)',
+            t('Even without a boost, 5 × 15s interactions yield 50 Voxel Coins/day.', '即使未触发潜力提升，每日 5 次满 15 秒仍稳拿 50 Voxel Coins。', '即使未觸發潛力提升，每日 5 次滿 15 秒仍穩拿 50 Voxel Coins。'),
+          ],
+          [
+            t('50% cumulative chance for +1', '累计触发 1 次达到 50% 概率', '累計觸發 1 次達到 50% 機率'),
+            t('~7 days (50.7%) · Mean: ~10.4 days', '约 7 天（50.7%）· 数学期望约 10.4 天', '約 7 天（50.7%）· 數學期望約 10.4 天'),
+            t('Individual luck varies; switch to another Aniimo immediately once +1 hits for that day.', '单日一旦触发 +1，当天剩余次数应立刻换其他伊莫互动。', '單日一旦觸發 +1，當天剩餘次數應立刻換其他伊莫互動。'),
+          ],
+          [
+            t('Full +4 cumulative cap on one Aniimo', '单只刷满累计 +4 上限', '單隻刷滿累計 +4 上限'),
+            t('Mean: ~41.6 days (4 × 10.4 days)', '数学期望约 41.6 天（约 6 周）', '數學期望約 41.6 天（約 6 週）'),
+            t('Shared with Tracing the Trail; check current cumulative count before spending attempts.', '与 Tracing the Trail 共享 +4 上限，互动前先核对已累计次数。', '與 Tracing the Trail 共享 +4 上限，互動前先核對已累計次數。'),
+          ],
+        ],
+      },
     ];
   }
 
@@ -770,9 +820,9 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         'Snowfield Bouldus Alpha 與 Lucky Pouchwisp：擊敗聖所新增的 Snowfield Bouldus Alpha 限時挑戰可獲鍍金海螺、神秘蛋盒及限定藏品「Collector’s Edition: Bubbles of Reverie - Joy」；向 Lucky Pouchwisp 獻祭傳說古物可獲得開箱額外獎勵祝福。'
       ),
       li(
-        'Crystal Cavern event & Nightmare+ Co-op: Legendary chest counts in Crystal Cavern-themed Sanctums increase significantly during the event, and crystal walls impede movement less. Nightmare+ Co-op extraction goals reward Chaos Tickets, Mystery Egg Boxes, Urgent Equipment Resupply, Collectible Blind Boxes, and Glimmer.',
-        'Crystal Cavern 与 Nightmare+ 合作挑战：活动期间 Crystal Cavern 传说宝箱大幅增加且水晶墙阻挡降低；组队完成 Nightmare 及以上难度累计撤离次数，可获 Chaos Tickets、神秘蛋盒、紧急装备补给、藏品盲盒与 Glimmer。',
-        'Crystal Cavern 與 Nightmare+ 合作挑戰：活動期間 Crystal Cavern 傳說寶箱大幅增加且水晶牆阻擋降低；組隊完成 Nightmare 及以上難度累計撤離次數，可獲 Chaos Tickets、神秘蛋盒、緊急裝備補給、藏品盲盒與 Glimmer。'
+        'Crystal Cavern event & Nightmare+ Co-op: Legendary chest counts in Crystal Cavern-themed Sanctums increase significantly during the event, and crystal walls impede movement less. Nightmare+ Co-op extraction goals reward Chaos Tickets, Mystery Egg Boxes, Urgent Equipment Resupply, Collectible Blind Boxes, and Glimmer. Dec 23 Known Issues (100275) also lists inaccessible Crystal Cavern areas as fixed.',
+        'Crystal Cavern 与 Nightmare+ 合作挑战：活动期间 Crystal Cavern 传说宝箱大幅增加且水晶墙阻挡降低；组队完成 Nightmare 及以上难度累计撤离次数，可获 Chaos Tickets、神秘蛋盒、紧急装备补给、藏品盲盒与 Glimmer。12 月 23 日《Known Issues》（100275）另确认已修复 Crystal Cavern 部分区域无法进入的问题。',
+        'Crystal Cavern 與 Nightmare+ 合作挑戰：活動期間 Crystal Cavern 傳說寶箱大幅增加且水晶牆阻擋降低；組隊完成 Nightmare 及以上難度累計撤離次數，可獲 Chaos Tickets、神秘蛋盒、緊急裝備補給、藏品盲盒與 Glimmer。12 月 23 日《Known Issues》（100275）另確認已修正 Crystal Cavern 部分區域無法進入的問題。'
       ),
     ];
   }

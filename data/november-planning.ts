@@ -1,36 +1,36 @@
-/** December 21 S2 Part I editorial plan from primary announcements, not live client availability. */
+/** December 26 S2 Part I editorial plan from primary announcements, not live client availability. */
 export function getNovemberPlanningCards(locale: string) {
   const t = (en: string, hans: string, hant: string) => locale === 'en' ? en : locale === 'zh-Hant' ? hant : hans;
   return [
     {
-      date: '12/24 · Maintenance & Events',
-      title: t('Dec 24 update · Guess That Aniimo & Starfrost', '12/24 更新维护与两大新活动', '12/24 更新維護與兩大新活動'),
-      action: t('Apac Dec 24 14:00–19:00 UTC+8 (Glimmer × 500). Opens Guess That Aniimo (to 1/2), Starfrost Invitation (to 1/21), and MiMo missed-call app.', '亚太 12/24 14:00–19:00 维护（补偿 500 Glimmer），上线答题活动（至 1/2）、9 关节日切磋（至 1/21）与 MiMo 回拨。', '亞太 12/24 14:00–19:00 維護（補償 500 Glimmer），上線答題活動（至 1/2）、9 關節日切磋（至 1/21）與 MiMo 回撥。'),
+      date: '12/24 – 01/02 · Daily 18:00–23:59',
+      title: t('Guess That Aniimo · final week to Jan 2', 'Guess That Aniimo · 每日答题至 1/2', 'Guess That Aniimo · 每日答題至 1/2'),
+      action: t('Live in Astra at Central Plaza - Big Screen (Student I). Faster circle answers earn better rewards before Jan 2 23:59 per server.', '现已在 Astra 中央广场大屏开启（需 Student I），每日 18:00–23:59 循环答题，越快确认奖励越好，1/2 截止。', '現已在 Astra 中央廣場大螢幕開啟（需 Student I），每日 18:00–23:59 循環答題，越快確認獎勵越好，1/2 截止。'),
       href: '/guide/aniimo-prismana-event-tracker',
     },
     {
-      date: '12/21 – 12/27 · Student II',
-      title: t('Jarfillary rotation · Tidehaze & Zephyrus', '本周轮换：Jarfillary（12/21–12/27）', '本週輪換：Jarfillary（12/21–12/27）'),
-      action: t('Vein Abundance switched Monday 04:00 to Jarfillary in Tidehaze Isle & Zephyrus Landbridge. Next week switches Dec 28 to Stashix.', '周一 04:00 已切换为 Jarfillary（Tidehaze Isle 与 Zephyrus Landbridge），12/28 将轮换至 Stashix。', '週一 04:00 已切換為 Jarfillary（Tidehaze Isle 與 Zephyrus Landbridge），12/28 將輪換至 Stashix。'),
+      date: '12/21 – 12/27 → 12/28 Stashix',
+      title: t('Jarfillary ends Sunday · Stashix opens Dec 28', 'Jarfillary 最后周末 · 12/28 轮换 Stashix', 'Jarfillary 最後週末 · 12/28 輪換 Stashix'),
+      action: t('Jarfillary (Tidehaze Isle / Zephyrus Landbridge) runs through Dec 27; Monday Dec 28 04:00 switches to Stashix in Sunset Shoals & Argent Strait.', '本周 Jarfillary（Tidehaze Isle / Zephyrus Landbridge）将于明晚结束，12/28 周一 04:00 切换至 Sunset Shoals / Argent Strait 的 Stashix。', '本週 Jarfillary（Tidehaze Isle / Zephyrus Landbridge）將於明晚結束，12/28 週一 04:00 切換至 Sunset Shoals / Argent Strait 的 Stashix。'),
       href: '/guide/aniimo-forms-explained',
     },
     {
-      date: '12/24 · Egg Heist',
-      title: t('Crystal Cavern, Bouldus Alpha & Pouchwisp', '夺蛋：Crystal Cavern 宝箱与新 Boss', '奪蛋：Crystal Cavern 寶箱與新 Boss'),
-      action: t('Dec 24 adds Snowfield Bouldus Alpha, Lucky Pouchwisp relic blessing, Nightmare+ Co-op, more Legendary chests and easier crystal walls.', '12/24 新增 Snowfield Bouldus Alpha、Lucky Pouchwisp 献祭祝福、Nightmare+ 多人撤离与水晶墙减阻。', '12/24 新增 Snowfield Bouldus Alpha、Lucky Pouchwisp 獻祭祝福、Nightmare+ 多人撤離與水晶牆減阻。'),
+      date: '12/24 – 01/21 · Starfrost',
+      title: t('Starfrost Invitation · 9 festive stages', 'Starfrost Invitation · 9 关节日切磋', 'Starfrost Invitation · 9 關節日切磋'),
+      action: t('Challenge 9 festive Pathfinders in Astra (Student I). Clear all 9 on Advanced before Jan 21 07:59 UTC+8 for the exclusive Profile.', '在 Astra 挑战 9 关节日切磋（需 Student I），1/21 07:59 UTC+8 前全通进阶（Advanced）可获专属头像框/名片。', '在 Astra 挑戰 9 關節日切磋（需 Student I），1/21 07:59 UTC+8 前全通進階（Advanced）可獲專屬頭像框／名片。'),
+      href: '/guide/aniimo-prismana-event-tracker',
+    },
+    {
+      date: '12/24 Live · Egg Heist',
+      title: t('Snowfield Bouldus Alpha & Crystal Cavern', '夺蛋：雪原 Boss 与 Crystal Cavern 修复', '奪蛋：雪原 Boss 與 Crystal Cavern 修正'),
+      action: t('Hunt Snowfield Bouldus Alpha, offer Legendary relics to Lucky Pouchwisp, and loot boosted Crystal Cavern chests (inaccessible areas fixed).', '击败 Snowfield Bouldus Alpha、向 Lucky Pouchwisp 献祭传说古物，并刷加量传说宝箱的 Crystal Cavern（卡死区域已修）。', '擊敗 Snowfield Bouldus Alpha、向 Lucky Pouchwisp 獻祭傳說古物，並刷加量傳說寶箱的 Crystal Cavern（卡死區域已修）。'),
       href: '/guide/aniimo-egg-heist',
     },
     {
-      date: '12/18 – 03/04 · Live Now',
-      title: t('Tempestra, Conchkid & Malevsera BREAK fix', 'Tempestra、Conchkid 与 Malevsera 修复', 'Tempestra、Conchkid 與 Malevsera 修正'),
-      action: t('Tempestra (to 3/4) & Conchkid (to 1/20) are live; Dec 24 fixes Malevsera’s incorrect skill/Ultimate BREAK multipliers.', 'Tempestra（至 3/4）与 Conchkid（至 1/20）进行中；12/24 正式修复 Malevsera 技能与大招 BREAK 倍率。', 'Tempestra（至 3/4）與 Conchkid（至 1/20）進行中；12/24 正式修正 Malevsera 技能與大招 BREAK 倍率。'),
-      href: '/guide/aniimo-s2-featured-aniimo',
-    },
-    {
-      date: '12/10 – 01/20 · S2 Home',
-      title: t('Starfrost Ode, Hauling priority & Frostpine', '家园 Starfrost Ode 与 12/24 修复', '家園 Starfrost Ode 與 12/24 修正'),
-      action: t('Dec 24 lowers Home Hauling priority, fixes Frostpine placement and season quests, and lets Photo Studio bring in Home Aniimo.', '12/24 下调家园搬运优先级、修复 Frostpine 放置与赛季任务，并支持 Photo Studio 带入家园伊莫。', '12/24 下調家園搬運優先級、修正 Frostpine 放置與賽季任務，並支援 Photo Studiowc 帶入家園伊莫。').replace('Photo Studiowc', 'Photo Studio'),
-      href: '/guide/aniimo-rv-homeland-guide',
+      date: 'Daily 5 · 9.61%/day',
+      title: t('Star-Crossed Tea Party probability table', 'Tea Party 潜力提升概率与期望天数', 'Tea Party 潛力提升機率與期望天數'),
+      action: t('5 daily attempts at 2% each give a 9.61% daily chance for +1 Innate Potential (plus 50 Voxel Coins/day); see the expected-days breakdown.', '每日 5 次独立 2% 概率对应单日 9.61% 触发率（稳拿 50 币/日），查看单只刷满 +4 的期望天数表。', '每日 5 次獨立 2% 機率對應單日 9.61% 觸發率（穩拿 50 幣/日），查看單隻刷滿 +4 的期望天數表。'),
+      href: '/guide/aniimo-prismana-potential-breeding-guide',
     },
     {
       date: '2027/02/14 · 23:59 UTC+8',

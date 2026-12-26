@@ -13,6 +13,13 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-known-issues-2026-12-23',
+    url: 'https://www.aniimo.com/newslist/detail/100275',
+    title: 'Known Issues & Fixes — December 23, 2026',
+    accessedAt: '2026-12-26',
+    evidence: 'Official Known Issues & Fixes page dated 2026-12-23 and read in full December 26. Expands December 18 [Bug Fixes] items 3–8: wrong map marker when activating a Bloom after Captain Bug Tito Pathfinder Challenge prerequisite, Frostwingel Iceburst projectile failing to deal damage, inaccessible Crystal Cavern Sanctum areas in Egg Heist, Court of Swirling Snow open-world placement failure, Baleetle losing HP during Tempestra time-stop effect, and special-character text color change. Also retains December 15 Sunset Shoals "To the Future" clue ("A Fossil Beneath the Vein Coral") and simplified Vein Coral awakening.',
+  },
+  {
     id: 'aniimo-s2-dec24-update-2026-12-21',
     url: 'https://www.aniimo.com/newslist/detail/100411',
     title: 'Season 2: Echoes of the Singing Sea, Part I — December 24 Update Notes',
