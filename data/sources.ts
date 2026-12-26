@@ -13,6 +13,13 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-official-wiki-trends-breakout-2026-12-26',
+    url: 'https://wiki.aniimo.com/',
+    title: 'Official Aniimo Wiki — Hypnyto, Ekrim & Hoptail Basic Form Records',
+    accessedAt: '2026-12-26',
+    evidence: 'Official English Wiki detail pages read December 26, 2026: Hypnyto (NO.10006, Wind, DPS, 520 total, Gust mobility, Refracted Feather Array, 6 skills, habitats unlisted); Ekrim (NO.111, Dark, BREAK, 542 total, Cloudreach Falls habitat, Heart Spike, 6 skills, mobility unlisted); Hoptail (NO.10004, Wind/Lightning, DPS, 505 total, High Jump mobility, Elastic Potential, 5 skills, habitats unlisted). Each main image measured at 512x840. Also verified "Lightweave" is absent from all 658 Wiki sitemap URLs and all 7 Light-element Aniimo pages.',
+  },
+  {
     id: 'aniimo-known-issues-2026-12-23',
     url: 'https://www.aniimo.com/newslist/detail/100275',
     title: 'Known Issues & Fixes — December 23, 2026',

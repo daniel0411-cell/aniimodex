@@ -38,9 +38,9 @@ assert.equal(new Set(comparisons.map((item) => item.entry.number)).size, compari
 assert.deepEqual(getDexComparisons({ ...getAniimoByNumber('001'), officialRole: undefined, officialElements: [] }), [], 'Missing labels must not match every other missing label');
 const legacy = load('data/official-wiki-snapshot.json').entries;
 const currentIndex = load('data/wiki-current-index.ts').currentWikiIndex;
-assert.equal(entries.length, 91);
-assert.equal(getAllRouteAniimos().length, 102);
-assert.equal(new Set(getAllRouteAniimos().map(e => e.number)).size, 102);
+assert.equal(entries.length, 94);
+assert.equal(getAllRouteAniimos().length, 105);
+assert.equal(new Set(getAllRouteAniimos().map(e => e.number)).size, 105);
 for (const [number, name] of currentIndex) {
   const entry = entries.find(e => e.enName === name);
   assert.equal(entry?.officialNumber, number, `${name}: wrong current number`);
@@ -95,7 +95,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
   assert(evolutions.includes(messages.collections.evolutions.unresolvedTitle));
   assert(!evolutions.includes('Complete Evolution Lines'));
   const unresolved = detailRecords.filter((detail) => detail.evolutionPublished === false);
-  assert.equal(unresolved.length, 11);
+  assert.equal(unresolved.length, 14);
   for (const detail of unresolved) assert(evolutions.includes(`/${locale}/dex/${detail.number}/`));
   for (const family of evolutionFamilies) for (const name of flattenEvolution(family)) assert(evolutions.includes(`data-evolution-name="${name}"`));
   const { sourceById } = load('data/sources.ts');
@@ -113,7 +113,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
   for (const suffix of ['locations/', 'evolutions/']) {
     const url = `https://aniimodex.com/${locale}/${suffix}`;
     const block = [...readFileSync(resolve(root, 'out/sitemap.xml'), 'utf8').matchAll(/<url>(.*?)<\/url>/gs)].find((match) => match[1].includes(`<loc>${url}</loc>`))?.[1];
-    const updatedAt = suffix === 'locations/' ? '2026-12-13' : '2026-11-09';
+    const updatedAt = suffix === 'locations/' ? '2026-12-26' : '2026-11-09';
     assert(block?.includes(`<lastmod>${updatedAt}</lastmod>`));
   }
 

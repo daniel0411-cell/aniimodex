@@ -11,14 +11,14 @@ export function getAccessGuide(locale: string, slug: string): LaunchGuide | unde
   if (slug === 'aniimo-platforms')
     return {
       title: t(
-        'Is Aniimo on Nintendo Switch or Switch 2? Platform Status',
-        '伊莫支持 Switch 或 Switch 2 吗？平台状态',
-        '伊莫支援 Switch 或 Switch 2 嗎？平台狀態'
+        'Aniimo Platforms: Switch, Switch 2, PC, PS5, Xbox & Mobile Status',
+        '伊莫全平台状态：Switch、Switch 2、PC、PS5、Xbox 与移动端',
+        '伊莫全平台狀態：Switch、Switch 2、PC、PS5、Xbox 與行動端'
       ),
       subtitle: t(
-        'Get the direct Switch answer first, then choose an official PC, console or mobile route for your region.',
-        '先查看 Switch 的直接结论，再按地区选择官方 PC、主机或移动端入口。',
-        '先查看 Switch 的直接結論，再依地區選擇官方 PC、主機或行動版入口。'
+        'Check current Nintendo Switch & Switch 2 support, official PC, PS5, Xbox and mobile access, plus Steam Deck and macOS options.',
+        '查看 Nintendo Switch 与 Switch 2 当前支持情况、官方 PC/PS5/Xbox/移动端入口，以及 Steam Deck 与 macOS 实测方案。',
+        '查看 Nintendo Switch 與 Switch 2 目前支援情況、官方 PC/PS5/Xbox/行動端入口，以及 Steam Deck 與 macOS 實測方案。'
       ),
       tag: t('Platforms', '平台', '平台'),
       lead: t(

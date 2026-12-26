@@ -10,7 +10,7 @@ import type { OfficialAniimoDetail } from '@/data/aniimo-details';
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aniimodex.com';
 const LAST_PUBLISHED = '2026-10-04';
 
-const FEATURED_DEX_NUMBERS = new Set(['001', '002', '005', '007', '011', 'wiki-300301-022', 'wiki-300301-008', 'wiki-300301-028', '089', 'wiki-1000-10007']);
+const FEATURED_DEX_NUMBERS = new Set(['001', '002', '005', '007', '011', 'wiki-300301-022', 'wiki-300301-008', 'wiki-300301-028', '089', 'wiki-1000-10007', 'wiki-1000-10006', 'wiki-300301-111', 'wiki-1000-10004']);
 const details = detailsSnapshot.details as OfficialAniimoDetail[];
 const priorityDexNumbers = new Set(
   details
@@ -43,7 +43,7 @@ const STATIC_ROUTES: {
   changefreq?: MetadataRoute.Sitemap[number]['changeFrequency'];
 }[] = [
   { path: '/', lastModified: '2026-12-26', priority: 1.0, changefreq: 'weekly' },
-  { path: '/dex/', lastModified: '2026-11-12', priority: 0.9, changefreq: 'weekly' },
+  { path: '/dex/', lastModified: '2026-12-26', priority: 0.9, changefreq: 'weekly' },
   { path: '/tools/', lastModified: '2026-12-13', priority: 0.8, changefreq: 'monthly' },
   {
     path: '/guide/',
@@ -63,7 +63,7 @@ const STATIC_ROUTES: {
     priority: 0.85,
     changefreq: 'weekly',
   },
-  { path: '/locations/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
+  { path: '/locations/', lastModified: '2026-12-26', priority: 0.85, changefreq: 'weekly' },
   {
     path: '/abilities/',
     lastModified: '2026-12-13',

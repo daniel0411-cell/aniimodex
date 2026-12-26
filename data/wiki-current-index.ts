@@ -93,11 +93,15 @@ export const currentWikiIndex = [
   ['028', 'Jeburst', '300301'],
   ['010', 'Glameep', '300301'],
   ['10007', 'Jaguaraun', '1000'],
+  // Trends breakout entries verified December 26.
+  ['10006', 'Hypnyto', '1000'],
+  ['111', 'Ekrim', '300301'],
+  ['10004', 'Hoptail', '1000'],
 ] as const;
 
 export function getCurrentWikiEntry(name: string) {
   const entry = currentWikiIndex.find(([, currentName]) => currentName === name);
   return entry
-    ? { number: entry[0], checkedAt: entry[1] === 'Jaguaraun' ? '2026-11-09' : entry.length === 3 ? '2026-11-08' : '2026-10-23', url: `https://wiki.aniimo.com/item/${entry[0]}/basic-form${entry.length === 3 ? `/${entry[2]}` : ''}` }
+    ? { number: entry[0], checkedAt: ['Hypnyto', 'Ekrim', 'Hoptail'].includes(entry[1]) ? '2026-12-26' : entry[1] === 'Jaguaraun' ? '2026-11-09' : entry.length === 3 ? '2026-11-08' : '2026-10-23', url: `https://wiki.aniimo.com/item/${entry[0]}/basic-form${entry.length === 3 ? `/${entry[2]}` : ''}` }
     : undefined;
 }

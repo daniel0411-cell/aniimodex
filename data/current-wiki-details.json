@@ -15829,6 +15829,530 @@
           "wikiId": "10007/basic-form/1000"
         }
       ]
+    },
+    {
+      "number": "wiki-1000-10006",
+      "wikiId": "10006/basic-form/1000",
+      "checkedAt": "2026-12-26",
+      "habitats": [],
+      "evolution": {
+        "name": "Hypnyto",
+        "stage": 0,
+        "children": []
+      },
+      "evolutionPublished": false,
+      "mobility": [
+        {
+          "name": "Gust",
+          "description": "Flaps the wings to create a rectangular wind field that lasts 5s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057300_Skill_9400150_Icon.png"
+        }
+      ],
+      "traits": [
+        {
+          "name": "Refracted Feather Array",
+          "description": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather lasts 15s. This effect can trigger only once every 3s. Up to 3 instances of [Refracting Feather] can exist at the same time. No more feathers will drop while 3 are already present. For each [Refracting Feather] present, increases the caster’s Crit Rate by 6%.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057400_Feature_157401_Icon.png"
+        }
+      ],
+      "skills": [
+        {
+          "group": "Combat",
+          "name": "Featherblade Chase",
+          "description": "Fires a feather to deal damage, dropping [Refracting Feathers] to the left and right of the locked-on target. If there is a [Refracted Feather Array] on the field, move [Refracted Feather Array] to under the target’s feet.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057400_Skill_10900700_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Magic"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "63"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Gale Bind",
+          "description": "Fires a Wind Bomb to deal damage to the targets. Hit targets enter [Lockdown] for 12s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057400_Skill_10900710_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Magic"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "30"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Gleamwing Chase",
+          "description": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057400_Skill_11300210_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Magic"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "30"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Dazzling Prismglare",
+          "description": "Fires a beam forward from both eyes and wings, dealing damage to the target. If there are 3 instances of [Refracting Feather] on the field, relocates them all to the area near the target. Beams link between the [Refracting Feather] to form a closed area, creating a [Refracted Feather Array] that lasts 8s. Every 0.3s, it deals 1 hit with damage equal to 9 Might to targets on the edge of the span.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057400_Skill_10900690_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Magic"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "75"
+            }
+          ]
+        },
+        {
+          "group": "Innate",
+          "name": "Bewinged Kaleido-Eye",
+          "description": "Pulls targets in the area toward a point 8 m in front. After 1s, it detonates, dealing damage to targets within range and applying [Confused] for 3s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1057400_Skill_10900730_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Magic"
+            },
+            {
+              "label": "Cost",
+              "value": "0"
+            },
+            {
+              "label": "Power",
+              "value": "165"
+            }
+          ]
+        },
+        {
+          "group": "Innate",
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets from a distance.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1026200_Skill_14400000_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Magic"
+            },
+            {
+              "label": "Cost",
+              "value": "0"
+            },
+            {
+              "label": "Power",
+              "value": "6"
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "HP",
+          "value": 103
+        },
+        {
+          "name": "BREAK",
+          "value": 50
+        },
+        {
+          "name": "ATK",
+          "value": 130
+        },
+        {
+          "name": "M.DEF",
+          "value": 70
+        },
+        {
+          "name": "P.DEF",
+          "value": 70
+        },
+        {
+          "name": "REGEN",
+          "value": 97
+        }
+      ],
+      "morphologyList": [
+        {
+          "wikiId": "10006/basic-form/1000",
+          "name": "Basic Form",
+          "url": "https://wiki.aniimo.com/item/10006/basic-form/1000"
+        },
+        {
+          "wikiId": "10006/prismana-form/1000",
+          "name": "Prismana Form",
+          "url": "https://wiki.aniimo.com/item/10006/prismana-form/1000"
+        }
+      ]
+    },
+    {
+      "number": "wiki-300301-111",
+      "wikiId": "111/basic-form/300301",
+      "checkedAt": "2026-12-26",
+      "habitats": [
+        "Cloudreach Falls"
+      ],
+      "evolution": {
+        "name": "Ekrim",
+        "stage": 0,
+        "children": []
+      },
+      "evolutionPublished": false,
+      "mobility": [],
+      "traits": [
+        {
+          "name": "Heart Spike",
+          "description": "Landing a CRIT grants 1 stack of [Shadow]. Accumulating 8 stacks of [Shadow] turns the next Basic Attack into an enhanced Tail Hook attack, dealing damage equal to 45 Might to the locked-on target and restoring 3% of the caster’s lost HP.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044403_Feature_144402_Icon.png"
+        }
+      ],
+      "skills": [
+        {
+          "group": "Combat",
+          "name": "Shadow Wing Slash",
+          "description": "Dashes toward the target and slashes with the wings to deal damage. Increases the caster’s Crit Rate by 35% for 20s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044400_Skill_11200440_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "50"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Shadow Avatar",
+          "description": "Blinks to the target and deals damage once. Cast the second stage to slam the ground. If the second-stage damage lands a Crit, immediately gains max stacks of [Shadow] (8 stacks). The second-stage skill grants additional Crit Rate ranging from 0% to 30%; the farther the target, the higher the bonus.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044400_Skill_11200420_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "30"
+            },
+            {
+              "label": "Power",
+              "value": "52/Segment"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Guilty Hook",
+          "description": "Launches a Hookshot to damage targets in a frontal cone. Then retracts the Hookshot to damage them again and pulls non-Alpha targets in front of the caster.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044400_Skill_11200430_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "73"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Flamewing Slash",
+          "description": "Quickly charges toward the target, dealing damage with wing slashes, and applies [Lockdown] on hit, lasting 20s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044400_Skill_10500750_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "15"
+            }
+          ]
+        },
+        {
+          "group": "Innate",
+          "name": "Honor Among Thieves",
+          "description": "Dives and surges behind the target to deal wide-area damage. Steals 20% BREAK Efficiency from the target for 20s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_11201240_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "0"
+            },
+            {
+              "label": "Power",
+              "value": "130"
+            }
+          ]
+        },
+        {
+          "group": "Innate",
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of darkness to attack targets at close range.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1003200_Skill_11200000_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "0"
+            },
+            {
+              "label": "Power",
+              "value": "6"
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "HP",
+          "value": 110
+        },
+        {
+          "name": "BREAK",
+          "value": 108
+        },
+        {
+          "name": "ATK",
+          "value": 88
+        },
+        {
+          "name": "M.DEF",
+          "value": 70
+        },
+        {
+          "name": "P.DEF",
+          "value": 76
+        },
+        {
+          "name": "REGEN",
+          "value": 90
+        }
+      ],
+      "morphologyList": [
+        {
+          "wikiId": "111/basic-form/300301",
+          "name": "Basic Form",
+          "url": "https://wiki.aniimo.com/item/111/basic-form/300301"
+        }
+      ]
+    },
+    {
+      "number": "wiki-1000-10004",
+      "wikiId": "10004/basic-form/1000",
+      "checkedAt": "2026-12-26",
+      "habitats": [],
+      "evolution": {
+        "name": "Hoptail",
+        "stage": 0,
+        "children": []
+      },
+      "evolutionPublished": false,
+      "mobility": [
+        {
+          "name": "High Jump",
+          "description": "Allows you to perform a higher jump.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1022100_Skill_9400109_Icon.png"
+        }
+      ],
+      "traits": [
+        {
+          "name": "Elastic Potential",
+          "description": "After entering combat, each time Hoptail hits a target with a tail attack or bounces, it gains 1 stack of [Bounce]. At 4 stacks of [Bounce], it gains the [Bounce Burst] state, empowering its skills.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1022300_Feature_122301_Icon.png"
+        }
+      ],
+      "skills": [
+        {
+          "group": "Combat",
+          "name": "Hop Dash",
+          "description": "Gathers lightning power and dashes toward the target. Hold to charge and release; at full charge, the attack range increases and damage is increased by 50%, and also inflicts [Paralysis] for 6s. In the [Elastic Burst] state, releasing without charging will also inflict [Paralysis].",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1022300_Skill_10400460_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "58/87"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Spring Thrust",
+          "description": "Blinks near the target and attacks with a rapid series of thrusts. Using this while [Elastic Burst] is active increases the caster’s damage by 30% for 20s.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1022300_Skill_10900460_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "20"
+            },
+            {
+              "label": "Power",
+              "value": "68"
+            }
+          ]
+        },
+        {
+          "group": "Combat",
+          "name": "Tail Flick Combo",
+          "description": "Leaps into the air and slams the ground with its spring tail, dealing damage to the target. Can be used 3 times in a row. The third attack can consume [Elastic Burst] to enhance the skill, dealing additional damage equal to 80% Might.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1022300_Skill_10900440_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "10"
+            },
+            {
+              "label": "Power",
+              "value": "35/Segment"
+            }
+          ]
+        },
+        {
+          "group": "Innate",
+          "name": "Bouncy",
+          "description": "Bounces continuously at high speed, dealing multi-hit damage to targets within range, and immediately gains [Elastic Burst].",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1022300_Skill_10900470_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "0"
+            },
+            {
+              "label": "Power",
+              "value": "168"
+            }
+          ]
+        },
+        {
+          "group": "Innate",
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets at close range.",
+          "iconUrl": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1026200_Skill_14400000_Icon.png",
+          "parameters": [
+            {
+              "label": "Type",
+              "value": "Physical"
+            },
+            {
+              "label": "Cost",
+              "value": "0"
+            },
+            {
+              "label": "Power",
+              "value": "6"
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "HP",
+          "value": 95
+        },
+        {
+          "name": "BREAK",
+          "value": 50
+        },
+        {
+          "name": "ATK",
+          "value": 125
+        },
+        {
+          "name": "M.DEF",
+          "value": 85
+        },
+        {
+          "name": "P.DEF",
+          "value": 65
+        },
+        {
+          "name": "REGEN",
+          "value": 85
+        }
+      ],
+      "morphologyList": [
+        {
+          "wikiId": "10004/basic-form/1000",
+          "name": "Basic Form",
+          "url": "https://wiki.aniimo.com/item/10004/basic-form/1000"
+        }
+      ]
     }
   ],
   "failures": []
