@@ -9,9 +9,9 @@ export function getNovemberPlanningCards(locale: string) {
       href: '/guide/aniimo-prismana-event-tracker',
     },
     {
-      date: '12/21 – 12/27 → 12/28 Stashix',
-      title: t('Jarfillary ends Sunday · Stashix opens Dec 28', 'Jarfillary 最后周末 · 12/28 轮换 Stashix', 'Jarfillary 最後週末 · 12/28 輪換 Stashix'),
-      action: t('Jarfillary (Tidehaze Isle / Zephyrus Landbridge) runs through Dec 27; Monday Dec 28 04:00 switches to Stashix in Sunset Shoals & Argent Strait.', '本周 Jarfillary（Tidehaze Isle / Zephyrus Landbridge）将于明晚结束，12/28 周一 04:00 切换至 Sunset Shoals / Argent Strait 的 Stashix。', '本週 Jarfillary（Tidehaze Isle / Zephyrus Landbridge）將於明晚結束，12/28 週一 04:00 切換至 Sunset Shoals / Argent Strait 的 Stashix。'),
+      date: '12/28 – 01/03 · S2 Prismana',
+      title: t('Stashix rotation live & Dec 29 patch fixes', 'Stashix 本周棱镜轮换进行中 · 12/29 修复上线', 'Stashix 本週稜鏡輪換進行中 · 12/29 修正上線'),
+      action: t('Stashix Prismana rotation is active in Sunset Shoals & Argent Strait (since Dec 28 04:00). Check v1.2.4263658 fixes for Prismatic Badges and Home placement.', 'Stashix 棱镜轮换已在 Sunset Shoals / Argent Strait 开启（12/28 04:00 起）；同时可核对 v1.2.4263658 棱镜徽章与家园放置修复。', 'Stashix 稜鏡輪換已在 Sunset Shoals / Argent Strait 開啟（12/28 04:00 起）；同時可核對 v1.2.4263658 稜鏡徽章與家園放置修正。'),
       href: '/guide/aniimo-forms-explained',
     },
     {

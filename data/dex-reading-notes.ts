@@ -188,4 +188,72 @@ export const dexReadingNotes: Record<string, Record<string, ReadingNote[]>> = {
       { question: '技能名稱裡的 Glide 能證明探索滑翔嗎？', answer: 'Star Glide 位於戰鬥技能列表，移動能力列表則為空，因此戰鬥動作不能證明具備探索滑翔。需要跨越地形時，應尋找有明確移動能力記載的候選；資料為空也不證明 Celestis 在目前遊戲中完全沒有移動能力。', section: 'mobility' },
     ],
   },
+  '083': {
+    en: [
+      { question: 'How do Power Surge and Charged Geyser sustain Energy?', answer: 'Power Surge refunds 4 EP whenever Besauce casts a skill while below 20 EP. Charged Geyser separately restores 15 Energy immediately plus 0.8 Energy/s for 12s (9.6 over time, 24.6 total). Time low-EP casts before refilling above 20 EP to trigger the 4 EP refund.', section: 'traits' },
+      { question: 'Why pair Besauce with a Lightning main DPS?', answer: 'Innate skill Electric Dance Frenzy creates a music space that lowers hit targets’ Lightning resistance by 24% for 30s. That 30s debuff window aligns well with swapping back to a primary Lightning attacker.', section: 'skills' },
+      { question: 'Are habitats or mobility abilities listed on the Wiki?', answer: 'The Basic Form Wiki record does not currently list habitats or open-world mobility abilities for Besauce (#082). Check the in-game Aniilog for live spawn tracking.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: 'Power Surge 与 Charged Geyser 如何联动回能？', answer: '特性 Power Surge 在低于 20 EP 施放技能时返还 4 EP；战斗技能 Charged Geyser 则立即回复 15 Energy，并在 12 秒内每秒回复 0.8 Energy（共 24.6）。先在低 EP 区间触发 4 EP 返还、再抬升能量线更贴合条件。', section: 'traits' },
+      { question: '为什么适合搭配雷系主 C？', answer: '固有技 Electric Dance Frenzy 生成独立音乐空间造成伤害，并使目标雷属性抗性降低 24%，持续长达 30 秒，覆盖切回雷系主输出手的爆发窗口。', section: 'skills' },
+      { question: '官方页面是否标注了栖息地与移动能力？', answer: '当前官方基础形态记录暂未列出 Besauce（#082）的栖息地与探索移动能力，具体分布请以游戏内图鉴追踪为准。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: 'Power Surge 與 Charged Geyser 如何聯動回能？', answer: '特性 Power Surge 在低於 20 EP 施放技能時返還 4 EP；戰鬥技能 Charged Geyser 則立即回復 15 Energy，並在 12 秒內每秒回復 0.8 Energy（共 24.6）。先在低 EP 區間觸發 4 EP 返還、再抬升能量線更貼合條件。', section: 'traits' },
+      { question: '為什麼適合搭配雷系主 C？', answer: '固有技 Electric Dance Frenzy 生成獨立音樂空間造成傷害，並使目標雷屬性抗性降低 24%，持續長達 30 秒，覆蓋切回雷系主輸出手的爆發視窗。', section: 'skills' },
+      { question: '官方頁面是否標註了棲息地與移動能力？', answer: '目前官方基礎形態記錄暫未列出 Besauce（#082）的棲息地與探索移動能力，具體分佈請以遊戲內圖鑑追蹤為準。', section: 'habitats' },
+    ],
+  },
+  'wiki-1000-10006': {
+    en: [
+      { question: 'What is the fastest way to place 3 Refracting Feathers?', answer: 'Refracted Feather Array caps at 3 feathers (+6% Crit Rate each, up to +18%), and Basic Attacks drop at most 1 feather every 3s. Featherblade Chase and Gleamwing Chase drop feathers on both sides of the target immediately, while Gleamwing Chase also removes caster debuffs.', section: 'traits' },
+      { question: 'How does Dazzling Prismglare form the closed array?', answer: 'Dazzling Prismglare requires 3 Refracting Feathers on the field to relocate them around the target and link beams into an 8s closed array dealing 9 Might every 0.3s along its boundary. Gale Bind (12s Lockdown) and Bewinged Kaleido-Eye (8m pull + 3s Confused) help keep targets on that edge.', section: 'skills' },
+      { question: 'What does Gust provide outside battle?', answer: 'Mobility lists Gust, creating a rectangular wind field lasting 5s.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: '如何快速铺满 3 枚折射羽（Refracting Feather）？', answer: '特性最多同时存在 3 枚羽毛（每枚提升 6% 暴击率，满层 +18%），仅靠普攻每 3 秒最多掉落 1 枚。使用 Featherblade Chase 或带驱散自身的 Gleamwing Chase 可直接在锁定目标左右两侧落羽，更快凑齐 3 枚上限。', section: 'traits' },
+      { question: 'Dazzling Prismglare 闭合羽阵需要什么前置条件？', answer: '场上必须已有 3 枚羽毛，Dazzling Prismglare 才会将它们重定位至目标周围并连线形成持续 8 秒的闭合阵（边缘每 0.3 秒造成 9 Might 伤害）；配合 Gale Bind（12 秒定身）或 Bewinged Kaleido-Eye（8 米聚怪 + 3 秒混乱）更容易命中边缘。', section: 'skills' },
+      { question: '大世界探索提供什么移动能力？', answer: '移动能力栏列出 Gust，可拍翼生成持续 5 秒的矩形风场。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: '如何快速鋪滿 3 枚折射羽（Refracting Feather）？', answer: '特性最多同時存在 3 枚羽毛（每枚提升 6% 暴擊率，滿層 +18%），僅靠普攻每 3 秒最多掉落 1 枚。使用 Featherblade Chase 或帶驅散自身的 Gleamwing Chase 可直接在鎖定目標左右兩側落羽，更快湊齊 3 枚上限。', section: 'traits' },
+      { question: 'Dazzling Prismglare 閉合羽陣需要什麼前置條件？', answer: '場上必須已有 3 枚羽毛，Dazzling Prismglare 才會將它們重定位至目標周圍並連線形成持續 8 秒的閉合陣（邊緣每 0.3 秒造成 9 Might 傷害）；配合 Gale Bind（12 秒定身）或 Bewinged Kaleido-Eye（8 公尺聚怪 + 3 秒混亂）更容易命中邊緣。', section: 'skills' },
+      { question: '大世界探索提供什麼移動能力？', answer: '移動能力欄列出 Gust，可拍翼生成持續 5 秒的矩形風場。', section: 'mobility' },
+    ],
+  },
+  'wiki-300301-111': {
+    en: [
+      { question: 'How do you shortcut the 8 Shadow stacks on Heart Spike?', answer: 'Heart Spike normally builds 1 Shadow stack per Crit up to 8 stacks for an enhanced 45 Might Tail Hook that heals 3% of lost HP. Landing a Crit on the second slam of Shadow Avatar immediately grants all 8 stacks, and distance raises its Crit Rate bonus up to +30% (stacking well after Shadow Wing Slash’s +35% Crit Rate for 20s).', section: 'traits' },
+      { question: 'How does Ekrim support the team’s Break window?', answer: 'As a Dark BREAK specialist (542 BST), Ekrim’s Innate skill Honor Among Thieves steals 20% BREAK Efficiency from hit targets for 20s, while Flamewing Slash applies a 20s Lockdown and Guilty Hook pulls non-Alpha enemies forward.', section: 'skills' },
+      { question: 'Where is Ekrim’s published habitat?', answer: 'The official Basic Form record lists Cloudreach Falls.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: '如何快速叠满 Heart Spike 的 8 层暗影（Shadow）？', answer: '常规每次暴击叠 1 层，满 8 层强化下次普攻（45 Might 伤害并回复已损失生命值的 3%）。若先开 Shadow Wing Slash（20 秒内 +35% 暴击率），再用 Shadow Avatar 二段砸地触发暴击（距离越远额外暴击率越高，最高 +30%），可直接一次性叠满 8 层。', section: 'traits' },
+      { question: '作为暗系破韧手（BREAK）有哪些核心控制与削韧手段？', answer: '固有技 Honor Among Thieves 可偷取目标 20% 破韧效率持续 20 秒；配合 Flamewing Slash 的 20 秒定身（Lockdown）以及 Guilty Hook 对非首领目标的钩爪拉拽，兼具削韧与控场。', section: 'skills' },
+      { question: '官方记录的栖息地在哪里？', answer: '官方基础形态页面列出栖息地为 Cloudreach Falls。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: '如何快速疊滿 Heart Spike 的 8 層暗影（Shadow）？', answer: '常規每次暴擊疊 1 層，滿 8 層強化下次普攻（45 Might 傷害並回復已損失生命值的 3%）。若先開 Shadow Wing Slash（20 秒內 +35% 暴擊率），再用 Shadow Avatar 二段砸地觸發暴擊（距離越遠額外暴擊率越高，最高 +30%），可直接一次性疊滿 8 層。', section: 'traits' },
+      { question: '作為暗系破韌手（BREAK）有哪些核心控制與削韌手段？', answer: '固有技 Honor Among Thieves 可偷取目標 20% 破韌效率持續 20 秒；配合 Flamewing Slash 的 20 秒定身（Lockdown）以及 Guilty Hook 對非首領目標的鉤爪拉拽，兼具削韌與控場。', section: 'skills' },
+      { question: '官方記錄的棲息地在哪裡？', answer: '官方基礎形態頁面列出棲息地為 Cloudreach Falls。', section: 'habitats' },
+    ],
+  },
+  'wiki-1000-10004': {
+    en: [
+      { question: 'Which skills keep Elastic Burst active vs consume it?', answer: 'The Wiki labels the 4-stack state [Bounce Burst] in Elastic Potential and [Elastic Burst] across skills (also granted instantly by Innate skill Bouncy). Spring Thrust (+30% caster DMG for 20s) and Hop Dash (instant uncharged 6s Paralysis) check for the state without consuming it, whereas the 3rd hit of Tail Flick Combo consumes it for +80% Might bonus damage—cast your non-consuming buffs first.', section: 'skills' },
+      { question: 'When should you charge Hop Dash?', answer: 'Outside the burst state, holding Hop Dash to full charge increases range, adds +50% damage, and applies 6s Paralysis. While the burst state is active, even an uncharged tap inflicts Paralysis.', section: 'traits' },
+      { question: 'What mobility utility does Hoptail bring?', answer: 'Hoptail provides High Jump for vertical open-world traversal alongside dual Wind / Lightning element coverage.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: '施放顺序上哪些技能保留爆发态、哪个技能会消耗它？', answer: '特性满 4 层或施放固有技 Bouncy 可直接进入爆发态（官方特性写作 Bounce Burst，技能文本写作 Elastic Burst）。Spring Thrust（获得 20 秒 +30% 增伤）与 Hop Dash（无需蓄力直接附加 6 秒麻痹）只判定状态而不消耗；Tail Flick Combo 第三段则会消耗该状态打出 80% Might 额外伤害，因此应先开增伤/麻痹再打三段收尾。', section: 'skills' },
+      { question: 'Hop Dash 什么时候需要长按蓄力？', answer: '非爆发态下蓄满可扩大距离、提升 50% 伤害并附加 6 秒麻痹；处于爆发态时点按即可附加麻痹，长按则侧重拿满 +50% 蓄力增伤与距离。', section: 'traits' },
+      { question: '探索与配队上有什么双栖价值？', answer: '提供大世界垂直探索常用的 High Jump（高跳），同时具备风 / 雷双属性打击面。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: '施放順序上哪些技能保留爆發態、哪個技能會消耗它？', answer: '特性滿 4 層或施放固有技 Bouncy 可直接進入爆發態（官方特性寫作 Bounce Burst，技能文本寫作 Elastic Burst）。Spring Thrust（獲得 20 秒 +30% 增傷）與 Hop Dash（無需蓄力直接附加 6 秒麻痺）只判定狀態而不消耗；Tail Flick Combo 第三段則會消耗該狀態打出 80% Might 額外傷害，因此應先開增傷／麻痺再打三段收尾。', section: 'skills' },
+      { question: 'Hop Dash 什麼時候需要長按蓄力？', answer: '非爆發態下蓄滿可擴大距離、提升 50% 傷害並附加 6 秒麻痺；處於爆發態時點按即可附加麻痺，長按則側重拿滿 +50% 蓄力增傷與距離。', section: 'traits' },
+      { question: '探索與配隊上有什麼雙棲價值？', answer: '提供大世界垂直探索常用的 High Jump（高跳），同時具備風／雷雙屬性打擊面。', section: 'mobility' },
+    ],
+  },
 };

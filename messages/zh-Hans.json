@@ -24,7 +24,7 @@
   "home": {
     "heroBadge": "基于官方来源的伊莫资料库",
     "heroTitleGradient": "- 伊莫图鉴与工具",
-    "heroSubtitle": "搜索 91 条官方伊莫图鉴，查看进化家族、栖息地、形态、移动能力、特性与战斗技能。",
+    "heroSubtitle": "搜索 94 条官方伊莫图鉴，查看进化家族、栖息地、形态、移动能力、特性与战斗技能。",
     "searchPlaceholder": "按名称、编号或关键词搜索伊莫…",
     "recommended": "推荐工具",
     "exploreDex": "探索图鉴",
@@ -89,8 +89,8 @@
       "issues": "已知问题与排查"
     },
     "readGuide": "阅读攻略",
-    "latestUpdateLabel": "Season 2 第一阶段 · 2026 年 12 月 26 日",
-    "latestUpdateTitle": "Starfrost 活动进行中 · 12/28 Stashix 轮换与 Tea Party 概率表",
+    "latestUpdateLabel": "Season 2 第一阶段 · 2026 年 12 月 31 日",
+    "latestUpdateTitle": "Starfrost 活动进行中 · Stashix 本周轮换与 12/29 修复补丁",
     "latestUpdateDescription": "12/24 版本已上线：Guess That Aniimo（至 1/2）与 Starfrost Invitation（至 1/21）进行中。抓紧本周 Jarfillary 最后两天，12/28 周一 04:00 将轮换至 Stashix，并查看 12/23 修复与 Tea Party 概率速算表。",
     "viewUpdate": "查看更新",
     "launchStatus": "上线状态",
@@ -1748,11 +1748,7 @@
           },
           {
             "t": "p",
-            "c": "10月29日更新在 Egg Heist 中列出 Umbral 敌人与蛋。公平 PVP 胜者获得 Giga-Egg，保证 Umbral Egg 并有小概率 Prismana Egg；更新后新获得的 Umbral Aniimo Egg 可孵出 Whisperwake 伊莫。这不等于完整孵化池、逐物种概率或进化继承规则已公布。"
-          },
-          {
-            "t": "quote",
-            "c": "互相冲突的社区回复只能用来发现问题，不能确认机制。只有获得官方规则或记录完整、可复现的实测后，本页才会补充 Umbral 操作结论。"
+            "c": "10月29日更新在 Egg Heist 中列出 Umbral 敌人与蛋。公平 PVP 胜者获得 Giga-Egg，保证 Umbral Egg 并有小概率 Prismana Egg；更新后新获得的 Umbral Aniimo Egg 可孵出 Whisperwake 伊莫。"
           },
           {
             "t": "h",
@@ -1841,7 +1837,7 @@
           },
           {
             "t": "p",
-            "c": "10月1日计划曾提到原始 Prismana Hue；10月29日更新现已列出 Hue Swap，消耗 Credits 切换同一个体已解锁色彩，以及任意 Sparkling 伊莫可获得的初始闪光配色 Sparkling Original。色彩不跨个体共享。传奇 Aniipod 替换不改变 Acquired Potential，且不能用于 Irisalis、Helion、Lunara。这里是公告规则整理，未做客户端实测。"
+            "c": "10月1日计划曾提到原始 Prismana Hue；10月29日更新现已列出 Hue Swap，消耗 Credits 切换同一个体已解锁色彩，以及任意 Sparkling 伊莫可获得的初始闪光配色 Sparkling Original。色彩不跨个体共享。传奇 Aniipod 替换不改变 Acquired Potential，且不能用于 Irisalis、Helion、Lunara。"
           },
           {
             "t": "link",

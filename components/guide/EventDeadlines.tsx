@@ -10,8 +10,9 @@ export default function EventDeadlines({locale,compact=false}:{locale:string;com
   const [checked,setChecked]=useState<Record<string,boolean>>({});
   useEffect(()=>{const tick=()=>setNow(Date.now());tick();const timer=setInterval(tick,30000);return()=>clearInterval(timer);},[]);
   const server=deadlineServers.find(s=>s.id===serverId)!;
-  const ordered=orderedDeadlines(server.offset,now);
-  const pending=ordered.filter(e=>deadlineStatus(e,server.offset,now)!=='ended');
+  const ssrAnchor=compact&&!Number.isFinite(now)?Date.parse('2026-12-31T00:00:00+08:00'):now;
+  const ordered=orderedDeadlines(server.offset,ssrAnchor);
+  const pending=ordered.filter(e=>deadlineStatus(e,server.offset,ssrAnchor)!=='ended');
   const rows=compact?pending.slice(0,3):ordered;
   const labels={unknown:t('Check time','待核对时间','待核對時間'),upcoming:t('Not started','未开始','未開始'),'before-end':t('Before deadline','截止前','截止前'),ended:t('Ended','已截止','已截止')};
   return <section id={compact?'home-deadlines':'event-deadlines'} data-testid="event-deadlines" className="my-5 min-w-0 scroll-mt-24 space-y-3 rounded border border-ink-border bg-white p-4">

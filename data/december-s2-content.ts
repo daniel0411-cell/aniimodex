@@ -454,86 +454,6 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
   if (slug === 'aniimo-launch-checklist-known-issues') {
     return [
       h(
-        'December 10 Known Issues & S2 Update Fixes (checked Dec 13)',
-        '12 月 10 日最新已知问题与 S2 修复清单（12 月 13 日核对）',
-        '12 月 10 日最新已知問題與 S2 修正清單（12 月 13 日核對）'
-      ),
-      p(
-        'The official Known Issues & Fixes page updated December 10 lists three active issues under investigation and one PC stutter workaround, alongside the full S2 Part I fix notes.',
-        '官方 12 月 10 日更新的《Known Issues & Fixes》页面列出了 3 项正在排查中的 S2 已知问题与 PC 卡顿应对方案，同时伴随 S2 Part I 完整修复清单。',
-        '官方 12 月 10 日更新的《Known Issues & Fixes》頁面列出了 3 項正在排查中的 S2 已知問題與 PC 卡頓應對方案，同時伴隨 S2 Part I 完整修正清單。'
-      ),
-      {
-        t: 'table',
-        head: [
-          t('Symptom / Area', '症状 / 范围', '症狀 / 範圍'),
-          t('Current Status (Dec 10)', '当前状态（12/10）', '目前狀態（12/10）'),
-          t('Recommended Check', '排查建议', '排查建議'),
-        ],
-        rows: [
-          [
-            t('Prawn Punch Hat (Curio Corner Shop)', 'Prawn Punch Hat（奇珍角商店）', 'Prawn Punch Hat（奇珍角商店）'),
-            t('May fail to unlock after purchase; Polaris Institute will mail later.', '购买后可能未解锁；官方后续将通过邮件补发。', '購買後可能未解鎖；官方後續將透過郵件補發。'),
-            t('Do not repurchase repeatedly; keep purchase record and wait for official mail.', '勿重复购买，保留购买记录等待官方补发邮件。', '勿重複購買，保留購買紀錄等待官方補發郵件。'),
-          ],
-          [
-            t('Main screen left-side quest tracker', '主界面左侧任务追踪栏', '主畫面左側任務追蹤欄'),
-            t('May get stuck or disappear in rare cases (investigating).', '极少数情况下可能卡住或消失（正在修复）。', '極少數情況下可能卡住或消失（正在修正）。'),
-            t('Open the Log directly (now supports Astra / Home region filters).', '直接打开任务日志查看（现已支持 Astra / Home 区域筛选）。', '直接打開任務日誌查看（現已支援 Astra / Home 區域篩選）。'),
-          ],
-          [
-            t('Icewind Coast & Frostbound Reaches wind FPS', 'Icewind Coast / Frostbound Reaches 地面风效掉帧', 'Icewind Coast / Frostbound Reaches 地面風效掉幀'),
-            t('Ground-level wind effects in high-wind areas may render at low FPS on Android and PC.', 'Android 与 PC 端强风区域地面风效可能帧率偏低。', 'Android 與 PC 端強風區域地面風效可能幀率偏低。'),
-            t('Lower environmental effects temporarily in affected zones until patched.', '在强风区域可临时调低画面特效等待后续优化。', '在強風區域可臨時調低畫面特效等待後續優化。'),
-          ],
-          [
-            t('PC rare stutter', 'PC 端偶发卡顿', 'PC 端偶發卡頓'),
-            t('Marked fixed in Dec 10 update; if it occurs, restart the game client.', '12 月 10 日公告标记已修复，若仍偶发建议重启客户端。', '12 月 10 日公告標記已修正，若仍偶發建議重啟客戶端。'),
-            t('Restart client first; verify version is updated post-S2 maintenance.', '先重启客户端并确认已更新至 S2 维护后版本。', '先重啟客戶端並確認已更新至 S2 維護後版本。'),
-          ],
-        ],
-      },
-      li(
-        'S2 system & mobile/console fixes (100398): Fixed egg-hatch black screen, mobile catch-mode touch issues, iQOO Neo9 freezes, MatePad HarmonyOS fog, PS5 teleport white screen, and Quick Twine temporary Party cleanup on teleport or Party switch.',
-        'S2 专项修复（100398）：已修复孵蛋黑屏、移动端捕获触控失灵、iQOO Neo9 卡死、MatePad 鸿蒙雾效异常、PS5 传送白屏，以及 Quick Twine 临时队伍在传送或切队时的清理逻辑。',
-        'S2 專項修正（100398）：已修正孵蛋黑屏、行動端捕獲觸控失靈、iQOO Neo9 卡死、MatePad 鴻蒙霧效異常、PS5 傳送白屏，以及 Quick Twine 臨時隊伍在傳送或切隊時的清理邏輯。'
-      ),
-      h(
-        'Patches v1.2.4168523 (Dec 12) & v1.2.4192295 / Dev Feedback (Dec 17–18)',
-        'v1.2.4168523（12/12）与 v1.2.4192295 / 开发者答疑（12/17–18）更新',
-        'v1.2.4168523（12/12）與 v1.2.4192295 / 開發者答疑（12/17–18）更新'
-      ),
-      li(
-        'v1.2.4192295 active known issues (Dec 17): In addition to Prawn Punch Hat and the left-side quest tracker, the notice adds two tracked bugs—Egg Heist Season Recap showing a mismatched rank (fix scheduled for a future update), and Companion Mode slot 1 seeing other Pathfinders’ feet slide.',
-        'v1.2.4192295 新增追踪问题（12/17）：除 Prawn Punch Hat 与左侧任务追踪栏外，新增两项已知问题——Egg Heist 赛季回顾段位显示与实际不符（将在后续修复），以及同行模式 1 号位视角看到队友脚部滑步。',
-        'v1.2.4192295 新增追蹤問題（12/17）：除 Prawn Punch Hat 與左側任務追蹤欄外，新增兩項已知問題——Egg Heist 賽季回顧段位顯示與實際不符（將在後續修正），以及同行模式 1 號位視角看到隊友腳部滑步。'
-      ),
-      li(
-        'Dec 12–17 completed fixes: Resolved HarmonyOS OS-update black screens/freezes, abnormal GPU performance drops, Slumbering Treasure Jarley loop and extra NPCs, Face screen missing buttons, Title Promotion map markers, Iris Highland/Forest mobile models, Starfrost Tree offset, and Moondew Radish icon.',
-        '12/12–17 已修复项：解决部分鸿蒙设备系统更新后黑屏/卡死、部分设备 GPU 性能异常下降、Slumbering Treasure 对话死循环与额外 NPC、捏脸按钮缺失、称号任务地图标记错误、Iris 移动端模型、Starfrost Tree 错位及 Moondew Radish 图标。',
-        '12/12–17 已修正項：解決部分鴻蒙裝置系統更新後黑屏/卡死、部分裝置 GPU 效能異常下降、Slumbering Treasure 對話死循環與額外 NPC、捏臉按鈕缺失、稱號任務地圖標記錯誤、Iris 行動端模型、Starfrost Tree 錯位及 Moondew Radish 圖示。'
-      ),
-      li(
-        'Dev Feedback | Dec 17 storage & launch checklist: If the game fails to launch, ensure at least 25 GB of free storage (30 GB recommended for major updates or reinstalls), close background apps, or clear cache and restart. Lita’s Pathfinder Challenge difficulty was lowered Dec 10 and does not block main story, title promotions, or new maps.',
-        '《Dev Feedback | Dec 17》启动排查：若无法启动，官方建议保留至少 25 GB 可用空间（大更或重装建议 30 GB）、清理缓存并重启客户端；同时明确 Lita 考核已于 12/10 降低难度，且不卡主线、称号晋升或新地图解锁。',
-        '《Dev Feedback | Dec 17》啟動排查：若無法啟動，官方建議保留至少 25 GB 可用空間（大更或重裝建議 30 GB）、清理快取並重啟客戶端；同時明確 Lita 考核已於 12/10 降低難度，且不卡主線、稱號晉升或新地圖解鎖。'
-      ),
-      li(
-        'Known Issues & Fixes (Dec 23 update, 100275): Identified a Dimensity 7025-Ultra chipset loading-screen hang on select Android devices (urgent compatibility fix in progress). Fixed mobile Egg Heist Jump/Dash buttons missing after turning into an Egg, Captain Bug Tito Bloom map marker error, Frostwingel Iceburst no-damage bug, Crystal Cavern inaccessible areas, Court of Swirling Snow open-world placement, and Baleetle HP loss under Tempestra time-stop. Jarley Treasure Hunt dig sites on mobile remain temporarily disabled.',
-        '12 月 23 日已知问题与修复（100275）：已定位部分安卓设备卡加载为天玑 Dimensity 7025-Ultra 芯片兼容问题（紧急修复中）；修复移动端夺蛋变蛋按键、Captain Bug Tito 挑战激活 Bloom 地图标记错误、Frostwingel「Iceburst」未造成伤害、Crystal Cavern 部分区域无法进入、Court of Swirling Snow 无法放置及 Baleetle 时停掉血。Jarley Treasure Hunt 移动端部分挖掘点暂仍关闭。',
-        '12 月 23 日已知問題與修正（100275）：已定位部分安卓裝置卡載入為天璣 Dimensity 7025-Ultra 晶片相容問題（緊急修正中）；修正行動端奪蛋變蛋按鍵、Captain Bug Tito 挑戰啟動 Bloom 地圖標記錯誤、Frostwingel「Iceburst」未造成傷害、Crystal Cavern 部分區域無法進入、Court of Swirling Snow 無法放置及 Baleetle 時停掉血。Jarley Treasure Hunt 行動端部分挖掘點暫仍關閉。'
-      ),
-      li(
-        'Sunset Shoals "To the Future" quest tip (100275): If stuck after "To the Future - The Present", obtain the clue "A Fossil Beneath the Vein Coral" to accept "To the Future - The End"; Vein Coral awakening requirements were also simplified.',
-        'Sunset Shoals《To the Future》系列任务卡点提示（100275）：完成「To the Future - The Present」后，现可获取线索「A Fossil Beneath the Vein Coral」来接取「To the Future - The End」，且唤醒 Vein Coral 的条件已简化。',
-        'Sunset Shoals《To the Future》系列任務卡點提示（100275）：完成「To the Future - The Present」後，現可取得線索「A Fossil Beneath the Vein Coral」來接取「To the Future - The End」，且喚醒 Vein Coral 的條件已簡化。'
-      ),
-      li(
-        'Dec 24 Maintenance & System Fixes (100411): Server maintenance runs Dec 24 (Europe 06:00–11:00 UTC+0, Americas 02:00–07:00 UTC-4, Apac 14:00–19:00 UTC+8; Glimmer × 500 compensation). Adds the MiMo app (no NPC calls during Sim/Interlink/Egg Heist/Pathfinder Challenge), lowers "Catch and report 30 Aniimo" to catching 30 without reporting, fixes Whisperwake Ch.3 premature unlock, and attempts to fix the disappearing quest tracker.',
-        '12 月 24 日维护与系统修复（100411）：维护时间（欧服 06:00–11:00 UTC+0、美服 02:00–07:00 UTC-4、亚太 14:00–19:00 UTC+8；补偿 Glimmer × 500）。新增 MiMo 通讯应用（战斗玩法不再弹 NPC 来电）、取消「捕获并汇报 30 只伊莫」的汇报步骤、修复 Whisperwake 第三章提前解锁并尝试修复主界面任务栏偶发消失。',
-        '12 月 24 日維護與系統修正（100411）：維護時間（歐服 06:00–11:00 UTC+0、美服 02:00–07:00 UTC-4、亞太 14:00–19:00 UTC+8；補償 Glimmer × 500）。新增 MiMo 通訊應用（戰鬥玩法不再彈 NPC 來電）、取消「捕獲並回報 30 隻伊莫」的回報步驟、修正 Whisperwake 第三章提前解鎖並嘗試修正主畫面任務欄偶發消失。'
-      ),
-      h(
         'Patch v1.2.4263658 & Active Known Issues (Dec 29)',
         'v1.2.4263658 修复补丁与最新已知问题（12 月 29 日）',
         'v1.2.4263658 修正補丁與最新已知問題（12 月 29 日）'
@@ -553,6 +473,76 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '12/29 战斗、操作与界面修复（v1.2.4263658）：修复携带道具 Vanguard’s Whistle（Gamma Stage）终伤未生效；修复抢蛋大作战 Quick Ping 自动触发追踪与组队时无法改键；修复 PS5 手柄排序卡顿与选中状态异常；修复个人资料风格分仅显示前四位、Snowfield Form Dewlop 图鉴立绘、Tempestra 大招贴图及血条 Buff 图标异常。移动端优化：调整了 Quick Ping 按钮位置。',
         '12/29 戰鬥、操作與介面修正（v1.2.4263658）：修正攜帶道具 Vanguard’s Whistle（Gamma Stage）終傷未生效；修正搶蛋大作戰 Quick Ping 自動觸發追蹤與組隊時無法改鍵；修正 PS5 手把排序卡頓與選中狀態異常；修正個人資料風格分僅顯示前四位、Snowfield Form Dewlop 圖鑑立繪、Tempestra 大招貼圖及血條 Buff 圖示異常。行動端最佳化：調整了 Quick Ping 按鈕位置。'
       ),
+      h(
+        'Dec 23–24 Maintenance, Chipset & Quest Clues (100275 / 100411)',
+        '12 月 23–24 日维护更新、天玑芯片排查与任务线索（100275 / 100411）',
+        '12 月 23–24 日維護更新、天璣晶片排查與任務線索（100275 / 100411）'
+      ),
+      li(
+        'Dec 24 Maintenance & System Fixes (100411): Server maintenance ran Dec 24 (Glimmer × 500 compensation). Added the MiMo app (suppressing NPC calls during Sim/Interlink/Egg Heist/Pathfinder Challenge), lowered "Catch and report 30 Aniimo" to catching 30 without reporting, fixed Whisperwake Ch.3 premature unlock, and addressed disappearing quest trackers.',
+        '12 月 24 日系统修复（100411）：新增 MiMo 通讯应用（战斗玩法不再弹 NPC 来电）、取消「捕获并汇报 30 只伊莫」的汇报步骤、修复 Whisperwake 第三章提前解锁并优化主界面任务栏偶发消失。',
+        '12 月 24 日系統修正（100411）：新增 MiMo 通訊應用（戰鬥玩法不再彈 NPC 來電）、取消「捕獲並回報 30 隻伊莫」的回報步驟、修正 Whisperwake 第三章提前解鎖並最佳化主畫面任務欄偶發消失。'
+      ),
+      li(
+        'Dec 23 Fixes & Dimensity 7025-Ultra Status (100275): Identified a Dimensity 7025-Ultra chipset loading-screen hang on select Android devices (compatibility fix in progress). Fixed mobile Egg Heist Jump/Dash buttons after turning into an Egg, Captain Bug Tito Bloom map marker error, Frostwingel Iceburst no-damage bug, Crystal Cavern inaccessible areas, Court of Swirling Snow placement, and Baleetle HP loss under Tempestra time-stop.',
+        '12 月 23 日修复与天玑芯片排查（100275）：定位部分安卓卡加载为天玑 Dimensity 7025-Ultra 兼容问题（紧急修复中）；已修复移动端夺蛋变蛋按键、Captain Bug Tito 挑战 Bloom 地图标记、Frostwingel「Iceburst」无伤害、Crystal Cavern 卡死区域与 Baleetle 时停掉血。',
+        '12 月 23 日修正與天璣晶片排查（100275）：定位部分安卓卡載入為天璣 Dimensity 7025-Ultra 相容問題（緊急修正中）；已修正行動端奪蛋變蛋按鍵、Captain Bug Tito 挑戰 Bloom 地圖標記、Frostwingel「Iceburst」無傷害、Crystal Cavern 卡死區域與 Baleetle 時停掉血。'
+      ),
+      li(
+        'Sunset Shoals "To the Future" quest tip (100275): After finishing "To the Future - The Present", obtain the clue "A Fossil Beneath the Vein Coral" to accept "To the Future - The End"; Vein Coral awakening requirements were also simplified.',
+        'Sunset Shoals《To the Future》任务卡点提示（100275）：完成「To the Future - The Present」后，获取线索「A Fossil Beneath the Vein Coral」即可接取「To the Future - The End」，且唤醒 Vein Coral 条件已简化。',
+        'Sunset Shoals《To the Future》任務卡點提示（100275）：完成「To the Future - The Present」後，取得線索「A Fossil Beneath the Vein Coral」即可接取「To the Future - The End」，且喚醒 Vein Coral 條件已簡化。'
+      ),
+      h(
+        'Patches v1.2.4168523 & v1.2.4192295 / 25–30 GB Launch Checklist (Dec 12–18)',
+        '12 月 12–18 日热修复与 25–30 GB 启动空间排查',
+        '12 月 12–18 日熱修正與 25–30 GB 啟動空間排查'
+      ),
+      li(
+        'Launch & Storage Checklist (Dev Feedback Dec 17): If the game fails to launch, keep at least 25 GB of free storage (30 GB recommended for major updates or reinstalls), close background apps, or clear cache and restart. Lita’s Pathfinder Challenge difficulty was lowered Dec 10 and does not block main story, title promotions, or new maps.',
+        '启动与空间自查（12/17 答疑）：无法启动时请保留至少 25 GB 可用空间（大更或重装建议 30 GB）、清理缓存并重启；Lita 考核已于 12/10 降难且不卡主线、称号晋升或新地图。',
+        '啟動與空間自查（12/17 答疑）：無法啟動時請保留至少 25 GB 可用空間（大更或重裝建議 30 GB）、清理快取並重啟；Lita 考核已於 12/10 降難且不卡主線、稱號晉升或新地圖。'
+      ),
+      li(
+        'Dec 12–17 Fixes & Tracked Bugs: Resolved HarmonyOS OS-update black screens, abnormal GPU drops, Slumbering Treasure Jarley loop, Face screen missing buttons, Title Promotion map markers, Iris mobile models, Starfrost Tree offset, and Moondew Radish icon. Still tracked: Egg Heist Season Recap rank mismatch and Companion Mode slot 1 sliding feet.',
+        '12/12–17 已修复与追踪项：解决部分鸿蒙更新后黑屏、GPU 性能骤降、Slumbering Treasure 对话死循环、捏脸按钮缺失、称号地图标记及 Iris 移动端模型；继续追踪夺蛋赛季回顾段位显示不符与同行模式 1 号位滑步。',
+        '12/12–17 已修正與追蹤項：解決部分鴻蒙更新後黑屏、GPU 效能驟降、Slumbering Treasure 對話死循環、捏臉按鈕缺失、稱號地圖標記及 Iris 行動端模型；繼續追蹤奪蛋賽季回顧段位顯示不符與同行模式 1 號位滑步。'
+      ),
+      h(
+        'Season 2 Launch Known Issues & Workarounds (Dec 10)',
+        'S2 开季基础已知问题与应对方案（12 月 10 日）',
+        'S2 開季基礎已知問題與應對方案（12 月 10 日）'
+      ),
+      {
+        t: 'table',
+        head: [
+          t('Symptom / Area', '症状 / 范围', '症狀 / 範圍'),
+          t('Official Status', '官方状态', '官方狀態'),
+          t('Recommended Workaround', '排查建议', '排查建議'),
+        ],
+        rows: [
+          [
+            t('Prawn Punch Hat (Curio Corner Shop)', 'Prawn Punch Hat（奇珍角商店）', 'Prawn Punch Hat（奇珍角商店）'),
+            t('May fail to unlock after purchase; Polaris Institute will mail later.', '购买后可能未解锁；官方后续通过邮件补发。', '購買後可能未解鎖；官方後續透過郵件補發。'),
+            t('Do not repurchase repeatedly; keep purchase record and check mail.', '勿重复购买，保留记录等待补发邮件。', '勿重複購買，保留紀錄等待補發郵件。'),
+          ],
+          [
+            t('Main screen left-side quest tracker', '主界面左侧任务追踪栏', '主畫面左側任務追蹤欄'),
+            t('Rarely stuck or hidden (fix deployed Dec 24).', '偶发卡住或消失（12/24 已实装修复）。', '偶發卡住或消失（12/24 已實裝修正）。'),
+            t('Open the Quest Log directly (supports Astra / Home region filters).', '直接打开任务日志查看（支持 Astra / Home 区域筛选）。', '直接打開任務日誌查看（支援 Astra / Home 區域篩選）。'),
+          ],
+          [
+            t('Icewind Coast & Frostbound Reaches wind FPS', 'Icewind Coast / Frostbound Reaches 地面风效掉帧', 'Icewind Coast / Frostbound Reaches 地面風效掉幀'),
+            t('Ground wind effects may render at low FPS on Android and PC.', 'Android 与 PC 强风区域地面风效可能帧率偏低。', 'Android 與 PC 強風區域地面風效可能幀率偏低。'),
+            t('Lower environmental effects temporarily in high-wind zones.', '在强风区域临时调低环境特效。', '在強風區域臨時調低環境特效。'),
+          ],
+          [
+            t('S2 system & console fixes (100398)', 'S2 开季系统修复（100398）', 'S2 開季系統修正（100398）'),
+            t('Fixed egg-hatch black screen, mobile catch touch, PS5 teleport white screen, and Quick Twine cleanup.', '已修复孵蛋黑屏、移动端捕获触控、PS5 传送白屏与 Quick Twine 临时编队清理。', '已修正孵蛋黑屏、行動端捕獲觸控、PS5 傳送白屏與 Quick Twine 臨時編隊清理。'),
+            t('Restart client if rare PC stutter occurs.', '若 PC 偶发卡顿，优先重启客户端。', '若 PC 偶發卡頓，優先重啟客戶端。'),
+          ],
+        ],
+      },
       link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 29)', '官方 Known Issues & Fixes（12 月 29 日更新）', '官方 Known Issues & Fixes（12 月 29 日更新）'),
       link('https://www.aniimo.com/newslist/detail/100411', 'Official December 24 Update Notes (Dec 21)', '官方 12 月 24 日更新公告（12 月 21 日发布）', '官方 12 月 24 日更新公告（12 月 21 日發布）'),
       link('https://www.aniimo.com/newslist/detail/100398', 'S2 Dec 10 Update — Full Fixes & Improvements', 'S2 12 月 10 日更新完整修复说明', 'S2 12 月 10 日更新完整修正說明'),

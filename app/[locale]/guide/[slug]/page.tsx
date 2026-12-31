@@ -18,6 +18,7 @@ import Breadcrumb from '@/components/ui/Breadcrumb';
 import Badge from '@/components/ui/Badge';
 import Card from '@/components/ui/Card';
 import { localizedLanguages } from '@/lib/i18n-metadata';
+import { isIndexableGuide } from '@/lib/index-policy';
 import { getGuidePost, getPublishedGuidePosts } from '@/data/guides';
 import { locales } from '@/i18n/routing';
 import { sourceById } from '@/data/sources';
@@ -83,13 +84,17 @@ export async function generateMetadata({
   const path = `/guide/${slug}/`;
   const representative = getGuidePreviewImage(slug, locale);
 
+  const indexable = isIndexableGuide(post.slug, Boolean(post.sourceIds?.length));
+
   return {
     title,
     description,
-    robots: { 'max-image-preview': 'large', index: Boolean(post.sourceIds?.length), follow: true },
+    robots: indexable
+      ? { 'max-image-preview': 'large', index: true, follow: true }
+      : { index: false, follow: true },
     alternates: {
       canonical: `${SITE_URL}/${locale}${path}`,
-      languages: localizedLanguages(path),
+      ...(indexable ? { languages: localizedLanguages(path) } : {}),
     },
     openGraph: {
       type: 'article',
@@ -152,9 +157,64 @@ export default async function GuidePostPage({
   const season = wrapup.length ? wrapup : getSeasonTransitionBlocks(locale, post.slug);
   const november = getNovember26Blocks(locale, post.slug);
   const december13 = getDecember13UpdateBlocks(locale, post.slug);
-  const body: Block[] = post.slug === 'aniimo-egg-heist'
-    ? curateEggHeist(locale, originalBody as LaunchGuideBlock[], practicalBlocks, december, november, [...previewBlocks, ...season])
-    : [...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []), ...getCurrentFixBlocks(locale, post.slug), ...december13, ...(post.slug === 'aniimo-forms-explained' ? [...december, ...previewBlocks] : [...previewBlocks, ...december]), ...season, ...november, ...previousBody];
+  const currentFixes = getCurrentFixBlocks(locale, post.slug);
+  const historyLabel =
+    locale === 'en'
+      ? 'Season 1 historical updates & patch archive'
+      : locale === 'zh-Hant'
+        ? '第一賽季歷史更新與補丁歸檔'
+        : '第一赛季历史更新与补丁归档';
+
+  let body: Block[];
+  if (post.slug === 'aniimo-egg-heist') {
+    body = curateEggHeist(
+      locale,
+      originalBody as LaunchGuideBlock[],
+      practicalBlocks,
+      december,
+      november,
+      [...previewBlocks, ...season],
+      december13
+    );
+  } else if (post.slug === 'aniimo-launch-checklist-known-issues') {
+    // originalBody already places active triage steps before `{ t: 'history' }` and S1 tables after it.
+    body = [
+      ...december13,
+      ...originalBody,
+      ...currentFixes,
+      ...previewBlocks,
+      ...december,
+      ...season,
+      ...november,
+      ...practicalBlocks,
+    ];
+  } else if (
+    ['aniimo-forms-explained', 'aniimo-platforms', 'aniimo-prismana-potential-breeding-guide'].includes(
+      post.slug
+    )
+  ) {
+    const activeDec =
+      post.slug === 'aniimo-forms-explained'
+        ? [...december, ...december13, ...previewBlocks]
+        : [...december13, ...previewBlocks, ...december];
+    const archivedS1 = [...currentFixes, ...season, ...november, ...practicalBlocks];
+    body = [
+      ...activeDec,
+      ...originalBody,
+      ...(archivedS1.length ? ([{ t: 'history', c: historyLabel }, ...archivedS1] as Block[]) : []),
+    ];
+  } else {
+    body = [
+      ...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []),
+      ...currentFixes,
+      ...december13,
+      ...previewBlocks,
+      ...december,
+      ...season,
+      ...november,
+      ...previousBody,
+    ];
+  }
   const historyStart = body.findIndex(block => block.t === 'history');
   const sources = (post.sourceIds ?? [])
     .map((sourceId) => sourceById.get(sourceId))
@@ -169,11 +229,6 @@ export default async function GuidePostPage({
   if (post.dataTopic && post.dataTopic !== 'elements') {
     outline.push({ index: body.length, id: 'published-data', label: dataGuide(`${post.dataTopic}Title`), level: 'h' });
   }
-  const faqItems = body.flatMap((block, index) => {
-    if ((block.t !== 'h' && block.t !== 'h3') || !block.c.endsWith('?')) return [];
-    const answer = body[index + 1];
-    return answer?.t === 'p' ? [{ question: block.c, answer: answer.c }] : [];
-  });
 
   // 相关工具：href → 翻译 key 映射
   const toolLinkKeys: Record<string, string> = {
@@ -228,14 +283,6 @@ export default async function GuidePostPage({
           },
         ],
       },
-      ...(faqItems.length > 0 ? [{
-        '@type': 'FAQPage',
-        mainEntity: faqItems.map((item) => ({
-          '@type': 'Question',
-          name: item.question,
-          acceptedAnswer: { '@type': 'Answer', text: item.answer },
-        })),
-      }] : []),
     ],
   };
 

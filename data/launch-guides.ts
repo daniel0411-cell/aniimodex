@@ -13,7 +13,7 @@ import { getOfficialAniimoDetail } from '@/data/aniimo-details';
 import { sourceById } from '@/data/sources';
 
 export type LaunchGuideBlock =
-  { t: 'p' | 'h' | 'li' | 'quote'; c: string } | { t: 'link'; c: string; href: string } | { t: 'prismanaSchedule' | 'sparklingDecision' | 'eventDeadlines' } | {t:'seasonLookup';kind:'egg'|'rank'|'home'} | { t: 'table'; head: string[]; rows: string[][] };
+  { t: 'p' | 'h' | 'li' | 'quote' | 'history'; c: string } | { t: 'link'; c: string; href: string } | { t: 'prismanaSchedule' | 'sparklingDecision' | 'eventDeadlines' } | {t:'seasonLookup';kind:'egg'|'rank'|'home'} | { t: 'table'; head: string[]; rows: string[][] };
 
 export type LaunchGuide = {
   title: string;

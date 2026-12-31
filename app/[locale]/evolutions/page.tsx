@@ -26,13 +26,9 @@ export default async function EvolutionsPage({ params }: { params: Promise<{ loc
   const branchingFamilyEntries = evolutionFamilies.filter((family) => family.children.length > 1);
   const mappedMembers = new Set(familyMembers.flat()).size;
   const unresolved = currentDetails.filter((detail) => detail.evolutionPublished === false).map((detail) => getAniimoByNumber(detail.number)).filter((entry) => entry !== undefined);
-  const faqItems = [
-    { question: t('faq.branching.question'), answer: t('faq.branching.answer') },
-    { question: t('faq.requirements.question'), answer: t('faq.requirements.answer') },
-  ];
   return (
     <div className="space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: t('title'), description: t('description'), url: `${SITE_URL}/${locale}/evolutions/` }, { '@type': 'FAQPage', mainEntity: faqItems.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t('title'), description: t('description'), url: `${SITE_URL}/${locale}/evolutions/` }) }} />
       <header className="border-b border-ink-border pb-6"><h1 className="text-3xl font-bold text-text-primary">{t('title')}</h1><p className="mt-2 max-w-3xl text-text-secondary">{t('description')}</p><p className="mt-3 text-xs text-emerald-700">{t('sourceNote')}</p></header>
       <section className="grid divide-y divide-ink-border border-y border-ink-border bg-white sm:grid-cols-3 sm:divide-x sm:divide-y-0"><div className="p-4"><strong className="text-2xl text-primary-light">{evolutionFamilies.length}</strong><p className="mt-1 text-xs text-text-muted">{t('stats.families')}</p></div><div className="p-4"><strong className="text-2xl text-primary-light">{branchingFamilies}</strong><p className="mt-1 text-xs text-text-muted">{t('stats.branching')}</p></div><div className="p-4"><strong className="text-2xl text-primary-light">{mappedMembers}</strong><p className="mt-1 text-xs text-text-muted">{t('stats.members')}</p></div></section>
       <p className="border-l-4 border-secondary bg-emerald-50 px-4 py-3 text-sm leading-6 text-emerald-950">{t('definition', { families: evolutionFamilies.length, members: mappedMembers })}</p>

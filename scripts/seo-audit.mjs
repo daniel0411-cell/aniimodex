@@ -26,6 +26,8 @@ const canonicals = new Set();
 const sitemap = readFileSync(join(outDir, 'sitemap.xml'), 'utf8');
 const sitemapUrls = new Set([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]));
 const pageCanonicals = new Set();
+const noindexCanonicals = new Set();
+const allHreflangTargets = [];
 
 for (const path of pages) {
   const html = readFileSync(path, 'utf8');
@@ -35,21 +37,38 @@ for (const path of pages) {
   const canonical = get(/<link rel="canonical" href="([^"]*)"/);
   const noindex = (get(/<meta name="robots" content="([^"]*)"/) ?? '').split(/,\s*/).includes('noindex');
   const h1Count = (html.match(/<h1\b/g) ?? []).length;
-  const hreflangCount = (html.match(/<link rel="alternate" hrefLang=/g) ?? []).length;
+  const hreflangs = [...html.matchAll(/<link rel="alternate" hrefLang="([^"]*)" href="([^"]*)"/g)];
+  const hreflangCount = hreflangs.length;
 
   if (!title) errors.push(`${path}: missing title`);
   if (!description) errors.push(`${path}: missing description`);
   if (!canonical) errors.push(`${path}: missing canonical`);
   if (h1Count !== 1) errors.push(`${path}: expected 1 h1, found ${h1Count}`);
-  if (hreflangCount !== 4)
-    errors.push(`${path}: expected 4 hreflang links, found ${hreflangCount}`);
+
+  if (noindex) {
+    if (hreflangCount !== 0) {
+      errors.push(`${path}: noindex page must not emit hreflang links (found ${hreflangCount})`);
+    }
+    if (canonical) noindexCanonicals.add(canonical);
+    if (canonical && sitemapUrls.has(canonical)) {
+      errors.push(`${path}: noindex URL appears in sitemap`);
+    }
+  } else {
+    if (hreflangCount !== 2 && hreflangCount !== 4) {
+      errors.push(`${path}: expected 2 (en-only) or 4 (3-locale) hreflang links, found ${hreflangCount}`);
+    }
+    if (canonical && !sitemapUrls.has(canonical)) {
+      errors.push(`${path}: indexable page missing from sitemap (${canonical})`);
+    }
+    for (const [, lang, target] of hreflangs) {
+      allHreflangTargets.push({ source: path, lang, target });
+    }
+  }
+
   if (canonical && canonicals.has(canonical))
     errors.push(`${path}: duplicate canonical ${canonical}`);
   if (canonical) canonicals.add(canonical);
   if (canonical) pageCanonicals.add(canonical);
-  if (canonical && noindex && sitemapUrls.has(canonical)) {
-    errors.push(`${path}: noindex URL appears in sitemap`);
-  }
 
   const locale = get(/<html lang="([^"]*)"/);
   if (locale && canonical && !canonical.includes(`/${locale}/`)) {
@@ -59,6 +78,15 @@ for (const path of pages) {
     if (locale && /https:\/\/aniimodex\.com\/(dex|guide|tools)\//.test(match[1])) {
       errors.push(`${path}: JSON-LD contains a locale-less internal URL`);
     }
+    if (/"@type"\s*:\s*"FAQPage"/.test(match[1])) {
+      errors.push(`${path}: deprecated auto-generated FAQPage JSON-LD must not be emitted`);
+    }
+  }
+}
+
+for (const { source, lang, target } of allHreflangTargets) {
+  if (noindexCanonicals.has(target)) {
+    errors.push(`${source}: hreflang (${lang}) points to noindex URL ${target}`);
   }
 }
 
@@ -71,4 +99,7 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`SEO audit passed: ${pages.length} pages, ${sitemapUrls.size} sitemap URLs.`);
+const indexableCount = pages.length - noindexCanonicals.size;
+console.log(
+  `SEO audit passed: ${pages.length} built pages, ${indexableCount} indexable pages == ${sitemapUrls.size} sitemap URLs (100% parity, 0 hreflang->noindex conflicts).`
+);

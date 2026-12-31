@@ -11,7 +11,7 @@ function section(blocks: B[], heading: string): B[] {
   return blocks.slice(start, next < 0 ? undefined : next);
 }
 
-export function curateEggHeist(locale: string, base: B[], practical: B[], december: B[], november: B[], season: B[]): PlayerTaskBlock[] {
+export function curateEggHeist(locale: string, base: B[], practical: B[], december: B[], november: B[], season: B[], december13: B[] = []): PlayerTaskBlock[] {
   const t = copy(locale);
   const mode = section(base, t('1. Select the ruleset', '1. 先选规则组', '1. 先選規則組'));
   const finish = section(base, t('2. Understand the Giga-Egg finish condition', '2. 理解 Giga-Egg 终局判定', '2. 理解 Giga-Egg 終局判定'));
@@ -47,10 +47,10 @@ export function curateEggHeist(locale: string, base: B[], practical: B[], decemb
       [t('Door, Twine or control issue', '门、Twine或操控异常', '門、Twine或操控異常'), t('Update/restart, then reproduce the exact action once. Compare the dated fixes below; capture mode, difficulty, version and trigger if it persists. Historical fixes do not prove every similar symptom is resolved.', '更新重启后复测一次具体操作，对照下方历史修复；仍复现则记录模式、难度、版本与触发步骤。旧修复不能证明全部相似症状均已解决。', '更新重啟後複測一次具體操作，對照下方歷史修正；仍重現則記錄模式、難度、版本與觸發步驟。舊修正不能證明全部相似症狀均已解決。')],
     ] },
     { t: 'link', href: '/guide/aniimo-launch-checklist-known-issues', c: t('Prepare a useful official-support report', '整理可供官方排查的反馈', '整理可供官方排查的回報') },
+    ...december13,
     ...season,
     ...november.filter(b => b.t === 'link'),
-    { t: 'quote', c: t('This is a curated reading workflow based on the dated official sources below, not a gameplay test. Exact item pools, numeric collectible rates, cross-rank scoring remain unverified; named S2 carryover now follows the December 3 notice.', '本页按下列有日期的官方来源整理操作顺序，不是实机测试；完整物品池、藏品数值掉率、跨段计分仍未核验；已点名的S2继承按12月3日公告。', '本頁按下列有日期的官方來源整理操作順序，不是實機測試；完整物品池、藏品數值掉率、跨段計分仍未核驗；已點名的S2繼承按12月3日公告。') },
-    { t: 'history', c: t('Dated patches and older developer guidance', '历史补丁与较早开发者说明', '歷史補丁與較早開發者說明') },
+    { t: 'history', c: t('Dated Season 1 patches and older developer guidance', '第一赛季历史补丁与较早开发者说明', '第一賽季歷史補丁與較早開發者說明') },
     ...finish.slice(1, -1),
     ...handling,
     ...base.slice(historyStart + 1),

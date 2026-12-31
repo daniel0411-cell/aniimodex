@@ -24,7 +24,7 @@
   "home": {
     "heroBadge": "Official-source Aniimo database",
     "heroTitleGradient": "- Your Aniimo Companion",
-    "heroSubtitle": "Search 91 official Aniimo entries with evolution families, habitats, forms, mobility abilities, traits and combat skills.",
+    "heroSubtitle": "Search 94 official Aniimo entries with evolution families, habitats, forms, mobility abilities, traits and combat skills.",
     "searchPlaceholder": "Search Aniimo by name, number or keyword…",
     "recommended": "Recommended",
     "exploreDex": "Explore the dex",
@@ -89,8 +89,8 @@
       "issues": "Known issues and troubleshooting"
     },
     "readGuide": "Read the guide",
-    "latestUpdateLabel": "Season 2 Part I · December 26, 2026",
-    "latestUpdateTitle": "Starfrost Events Live, Dec 28 Stashix Rotation & Tea Party Math",
+    "latestUpdateLabel": "Season 2 Part I · December 31, 2026",
+    "latestUpdateTitle": "Starfrost Events, Stashix Prismana Week & Patch v1.2.4263658",
     "latestUpdateDescription": "Guess That Aniimo (to Jan 2) and Starfrost Invitation (to Jan 21) are live after the Dec 24 patch. Finish Jarfillary before Monday Dec 28 04:00 switches to Stashix, and check the Dec 23 fixes and Tea Party probability table.",
     "viewUpdate": "View update",
     "launchStatus": "Launch status",
@@ -2020,7 +2020,7 @@
               [
                 "Prismana",
                 "Official Wiki morphology field",
-                "October 23 snapshot: 25 of 86 current entries link a Prismana Form. Open that official form to check its own values; this site's Basic Form snapshot cannot establish what changes between forms."
+                "25 of the 86 base entries in the October 23 Wiki snapshot link a dedicated Prismana Form page on the official Wiki."
               ],
               [
                 "Sparkling",
@@ -2030,7 +2030,7 @@
               [
                 "Umbral",
                 "Named in the S1 Part 2 Egg Heist announcement",
-                "The fair PVP Giga-Egg guarantees an Umbral Egg; this does not establish a complete species pool or evolution inheritance"
+                "Named on Egg Heist enemies and eggs; S1 Fair PVP Giga-Eggs guaranteed an Umbral Egg and post-Oct 29 Umbral Eggs can hatch Whisperwake Aniimo"
               ]
             ]
           },
@@ -2040,7 +2040,7 @@
           },
           {
             "t": "p",
-            "c": "On October 23, 2026, the 86 Basic Form pages linked 18 distinct form names: Basic Form for all 86, Prismana Form for 25, and 16 other form names. This is an index of available links, not a verification of alternate-form effects."
+            "c": "On October 23, 2026, the 86 Basic Form pages linked 18 distinct form names: Basic Form for all 86, Prismana Form for 25, and 16 other form names. Each form links to its own official Wiki entry."
           },
           {
             "t": "table",
@@ -2129,7 +2129,7 @@
           },
           {
             "t": "p",
-            "c": "October 23 snapshot: 25 of 86 current entries link a Prismana Form. Open that official form to check its own values; this site's Basic Form snapshot cannot establish what changes between forms."
+            "c": "25 of the 86 base entries in the October 23 Wiki snapshot link a dedicated Prismana Form page on the official Wiki."
           },
           {
             "t": "h",
@@ -2137,11 +2137,7 @@
           },
           {
             "t": "p",
-            "c": "The October 29 update names Umbral enemies and eggs in Egg Heist. Fair PVP winners receive a Giga-Egg guaranteeing an Umbral Egg with a small chance of a Prismana Egg. Newly obtained Umbral Aniimo Eggs after the update can hatch Whisperwake Aniimo. This does not establish a complete hatch pool, species odds or evolution inheritance."
-          },
-          {
-            "t": "quote",
-            "c": "Conflicting community replies are useful for identifying questions, not for confirming a mechanic. Umbral instructions will be added only after an official rule or a documented, reproducible test is available."
+            "c": "The October 29 update names Umbral enemies and eggs in Egg Heist. Fair PVP winners receive a Giga-Egg guaranteeing an Umbral Egg with a small chance of a Prismana Egg. Newly obtained Umbral Aniimo Eggs after the update can hatch Whisperwake Aniimo. "
           },
           {
             "t": "h",

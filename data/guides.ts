@@ -114,7 +114,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-platforms',
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-31',
     date: '2026-09-29',
     readMinutes: 5,
     relatedToolHrefs: ['/dex'],
@@ -261,7 +261,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-egg-heist',
-    updatedAt: '2026-12-26',
+    updatedAt: '2026-12-31',
     date: '2026-10-16',
     readMinutes: 8,
     relatedToolHrefs: ['/dex', '/tools/catch'],
@@ -569,7 +569,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-forms-explained',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-31',
     date: '2026-10-11',
     readMinutes: 8,
     relatedToolHrefs: ['/dex'],

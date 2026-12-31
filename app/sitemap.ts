@@ -2,154 +2,105 @@ import type { MetadataRoute } from 'next';
 import { locales, defaultLocale } from '@/i18n/routing';
 import { getPublishedGuidePosts } from '@/data/guides';
 import { getAllAniimos } from '@/lib/aniimo';
-import { ELEMENTS } from '@/lib/aniimo-ui';
 import detailsSnapshot from '@/data/current-wiki-details.json';
 import type { OfficialAniimoDetail } from '@/data/aniimo-details';
+import {
+  getIndexableDexLocales,
+  isIndexableGuide,
+} from '@/lib/index-policy';
 
-// 站点根地址：优先读环境变量，默认使用正式域名 aniimodex.com
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aniimodex.com';
-const LAST_PUBLISHED = '2026-10-04';
-
-const FEATURED_DEX_NUMBERS = new Set(['001', '002', '005', '007', '011', 'wiki-300301-022', 'wiki-300301-008', 'wiki-300301-028', '089', 'wiki-1000-10007', 'wiki-1000-10006', 'wiki-300301-111', 'wiki-1000-10004']);
 const details = detailsSnapshot.details as OfficialAniimoDetail[];
-const priorityDexNumbers = new Set(
-  details
-    .map((detail) => ({
-      number: detail.number,
-      score:
-        detail.habitats.length +
-        detail.mobility.length +
-        detail.traits.length +
-        detail.skills.length +
-        detail.morphologyList.length +
-        (detail.evolution.children.length > 0 ? 1 : 0),
-    }))
-    .sort((a, b) => b.score - a.score || a.number.localeCompare(b.number))
-    .slice(0, 30)
-    .map(({ number }) => number)
-);
-FEATURED_DEX_NUMBERS.forEach((number) => priorityDexNumbers.add(number));
 
-// output: 'export' 静态导出模式下，metadata route 需提供静态参数生成
 export function generateStaticParams() {
   return [{ __metadata_id__: [] }];
 }
 
-// 只提交已核验且允许索引的入口页；工具和内容详情待数据来源确认后再加入。
 const STATIC_ROUTES: {
   path: string;
   lastModified: string;
   priority: number;
   changefreq?: MetadataRoute.Sitemap[number]['changeFrequency'];
 }[] = [
-  { path: '/', lastModified: '2026-12-26', priority: 1.0, changefreq: 'weekly' },
+  { path: '/', lastModified: '2026-12-31', priority: 1.0, changefreq: 'weekly' },
   { path: '/dex/', lastModified: '2026-12-26', priority: 0.9, changefreq: 'weekly' },
-  { path: '/tools/', lastModified: '2026-12-13', priority: 0.8, changefreq: 'monthly' },
-  {
-    path: '/guide/',
-    lastModified: '2026-12-01',
-    priority: 0.7,
-    changefreq: 'monthly',
-  },
-  {
-    path: '/guide/how-we-verify/',
-    lastModified: '2026-11-02',
-    priority: 0.7,
-    changefreq: 'monthly',
-  },
-  {
-    path: '/evolutions/',
-    lastModified: '2026-11-09',
-    priority: 0.85,
-    changefreq: 'weekly',
-  },
+  { path: '/tools/', lastModified: '2026-12-31', priority: 0.85, changefreq: 'weekly' },
+  { path: '/guide/', lastModified: '2026-12-31', priority: 0.8, changefreq: 'weekly' },
+  { path: '/evolutions/', lastModified: '2026-11-09', priority: 0.85, changefreq: 'weekly' },
   { path: '/locations/', lastModified: '2026-12-26', priority: 0.85, changefreq: 'weekly' },
-  {
-    path: '/abilities/',
-    lastModified: '2026-12-13',
-    priority: 0.8,
-    changefreq: 'weekly',
-  },
-  {
-    path: '/tools/type-chart/',
-    lastModified: '2026-11-09',
-    priority: 0.85,
-    changefreq: 'weekly',
-  },
+  { path: '/abilities/', lastModified: '2026-12-13', priority: 0.8, changefreq: 'weekly' },
+  { path: '/tools/type-chart/', lastModified: '2026-11-09', priority: 0.85, changefreq: 'weekly' },
   { path: '/tools/catch/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
-  { path: '/tools/twine/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
-  {
-    path: '/tools/team-builder/',
-    lastModified: '2026-12-13',
-    priority: 0.85,
-    changefreq: 'weekly',
-  },
-  { path: '/about/', lastModified: '2026-09-23', priority: 0.6, changefreq: 'monthly' },
-  { path: '/contact/', lastModified: '2026-10-24', priority: 0.6, changefreq: 'monthly' },
-  { path: '/privacy/', lastModified: '2026-11-12', priority: 0.5, changefreq: 'monthly' },
-  { path: '/terms/', lastModified: '2026-09-23', priority: 0.5, changefreq: 'monthly' },
+  { path: '/tools/twine/', lastModified: '2026-12-31', priority: 0.85, changefreq: 'weekly' },
+  { path: '/tools/team-builder/', lastModified: '2026-12-31', priority: 0.85, changefreq: 'weekly' },
+  { path: '/about/', lastModified: '2026-09-23', priority: 0.5, changefreq: 'monthly' },
+  { path: '/contact/', lastModified: '2026-10-24', priority: 0.5, changefreq: 'monthly' },
 ];
 
-// 为单个（无 locale 的）路径生成所有 locale 的 URL + hreflang alternates
-function buildLocalizedUrls(
+function buildUrlsForLocales(
+  activeLocales: readonly string[],
   path: string,
   lastModified: string,
   priority: number,
   changefreq: MetadataRoute.Sitemap[number]['changeFrequency']
 ): MetadataRoute.Sitemap {
-  const fullPath = path === '/' ? '/' : path; // 路径本身带尾斜杠
-  return locales.map((locale) => {
-    const url = `${SITE_URL}/${locale}${fullPath}`;
-    // 构建当前 URL 对应的 hreflang 语言版本（含 x-default → defaultLocale）
-    const languages: Record<string, string> = {};
-    locales.forEach((l) => {
-      languages[l] = `${SITE_URL}/${l}${fullPath}`;
-    });
-    languages['x-default'] = `${SITE_URL}/${defaultLocale}${fullPath}`;
-
-    return {
-      url,
-      lastModified,
-      changeFrequency: changefreq,
-      priority,
-      alternates: { languages },
-    };
+  if (activeLocales.length === 0) return [];
+  const fullPath = path === '/' ? '/' : path;
+  const languages: Record<string, string> = {};
+  activeLocales.forEach((l) => {
+    languages[l] = `${SITE_URL}/${l}${fullPath}`;
   });
+  const fallback = activeLocales.includes(defaultLocale) ? defaultLocale : activeLocales[0];
+  languages['x-default'] = `${SITE_URL}/${fallback}${fullPath}`;
+
+  return activeLocales.map((locale) => ({
+    url: `${SITE_URL}/${locale}${fullPath}`,
+    lastModified,
+    changeFrequency: changefreq,
+    priority,
+    alternates: { languages },
+  }));
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // 静态页面（每个页面 × 每个 locale）
   const staticUrls = STATIC_ROUTES.flatMap((route) =>
-    buildLocalizedUrls(
+    buildUrlsForLocales(
+      locales,
       route.path,
       route.lastModified,
       route.priority,
       route.changefreq ?? 'monthly'
     )
   );
-  const guideUrls = getPublishedGuidePosts()
-    .filter((post) => post.sourceIds?.length)
-    .flatMap((post) => buildLocalizedUrls(`/guide/${post.slug}/`, post.updatedAt ?? post.date, 0.8, 'weekly'));
-  // Submit priority Dex entries across all three locales to support multilingual search discovery.
-  const dexUrls = getAllAniimos()
-    .filter((aniimo) => priorityDexNumbers.has(aniimo.number))
-    .flatMap((aniimo) => {
-      const detail = details.find((d) => d.number === aniimo.number);
-      const lastModified = [detail?.checkedAt, detail?.habitatsCheckedAt, '2026-11-02']
-        .filter((date): date is string => Boolean(date))
-        .sort()
-        .at(-1)!;
-      return buildLocalizedUrls(`/dex/${aniimo.number}/`, lastModified, 0.75, 'weekly');
-    });
-  const elementUrls = ELEMENTS.flatMap((element) =>
-    buildLocalizedUrls(`/elements/${element.toLowerCase()}/`, element === 'Lightning' ? '2026-11-09' : ['Wind', 'Dark', 'Water', 'Grass'].includes(element) ? '2026-11-08' : '2026-10-23', 0.8, 'weekly')
-  );
-  return [...staticUrls, ...guideUrls, ...dexUrls, ...elementUrls];
-}
 
-function localizedLanguagesForPath(path: string): Record<string, string> {
-  const languages = Object.fromEntries(
-    locales.map((locale) => [locale, `${SITE_URL}/${locale}${path}`])
-  );
-  return { ...languages, 'x-default': `${SITE_URL}/${defaultLocale}${path}` };
+  const guideUrls = getPublishedGuidePosts()
+    .filter((post) => isIndexableGuide(post.slug, Boolean(post.sourceIds?.length)))
+    .flatMap((post) =>
+      buildUrlsForLocales(
+        locales,
+        `/guide/${post.slug}/`,
+        post.updatedAt ?? post.date,
+        0.8,
+        'weekly'
+      )
+    );
+
+  const dexUrls = getAllAniimos().flatMap((aniimo) => {
+    const activeLocales = getIndexableDexLocales(aniimo.number, aniimo.archived);
+    if (activeLocales.length === 0) return [];
+    const detail = details.find((d) => d.number === aniimo.number);
+    const lastModified = [detail?.checkedAt, detail?.habitatsCheckedAt, '2026-12-31']
+      .filter((date): date is string => Boolean(date))
+      .sort()
+      .at(-1)!;
+    return buildUrlsForLocales(
+      activeLocales,
+      `/dex/${aniimo.number}/`,
+      lastModified,
+      0.75,
+      'weekly'
+    );
+  });
+
+  return [...staticUrls, ...guideUrls, ...dexUrls];
 }

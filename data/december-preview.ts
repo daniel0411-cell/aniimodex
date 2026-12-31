@@ -36,9 +36,9 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
     '官方12月8日維護更新公告（12月10日上線）——12月9日核對'
   );
   const dateNote = p(
-    'These are announced future windows, not live availability on December 5. The artwork gives dates without exact hours or timezone; January–March follow December into 2027. Check the in-game notice for eligibility and server cutoffs.',
-    '以下是已公布的未来窗口，不是12月5日已开放内容。预告只给日期，未标准确时刻及时区；接续12月的1至3月为2027年。资格及各服截止须核对游戏公告。',
-    '以下是已公布的未來視窗，不是12月5日已開放內容。預告只給日期，未標準確時刻及時區；接續12月的1至3月為2027年。資格及各服截止須核對遊戲公告。'
+    'Dates below come from the official Season 2 schedule announcements; exact daily reset hours and regional cutoffs follow your in-game server clock.',
+    '以下日期来自官方第 2 赛季排期公告；具体每日刷新时刻与分服截止以游戏内所在服务器面板为准。',
+    '以下日期來自官方第 2 賽季排期公告；具體每日刷新時刻與分服截止以遊戲內所在伺服器面板為準。'
   );
   let blocks: B[] = [];
   if (slug === 'aniimo-prismana-event-tracker')
@@ -543,20 +543,5 @@ export function getDecemberPreviewBlocks(locale: string, slug: string): B[] {
       ),
       dec8Source,
     ];
-  if (slug === 'aniimo-platforms') {
-    return [
-      h(
-        'December 8 update notice: native macOS Steam support & Steam Deck verification',
-        '12月8日更新公告：Steam 原生支持 macOS 与 Steam Deck 兼容认证',
-        '12月8日更新公告：Steam 原生支援 macOS 與 Steam Deck 相容性認證'
-      ),
-      p(
-        'The December 8 Season 2 update notice states that the Steam version now runs natively on macOS and has passed Steam Deck compatibility verification. It also adds QSSR super resolution on PS5, upgraded PSSR AI on PS5 Pro, FSR 4.1 on Xbox, DualSense motion-control flight, and a console User Center / account-unlinking shortcut. These changes are scheduled for the December 10 maintenance update and have not yet been independently tested after maintenance.',
-        '12月8日 S2 更新公告宣布 Steam 版现已原生支持 macOS，并通过了 Steam Deck 兼容性认证；主机端同步新增 PS5 QSSR 超分、PS5 Pro 升级版 PSSR AI、Xbox FSR 4.1 超分、DualSense 体感飞行，以及 User Center 快捷入口与账号解绑选项。上述改动随 12月10日维护更新实装，尚未在开服后实机复测。',
-        '12月8日 S2 更新公告宣布 Steam 版現已原生支援 macOS，並通過了 Steam Deck 相容性認證；主機端同步新增 PS5 QSSR 超分、PS5 Pro 升級版 PSSR AI、Xbox FSR 4.1 超分、DualSense 體感飛行，以及 User Center 捷徑與帳號解除綁定選項。上述改動隨 12月10日維護更新實裝，尚未在開服後實機複測。'
-      ),
-      dec8Source,
-    ];
-  }
   return blocks.length ? [...blocks, source] : [];
 }

@@ -22,9 +22,9 @@ export function getAccessGuide(locale: string, slug: string): LaunchGuide | unde
       ),
       tag: t('Platforms', '平台', '平台'),
       lead: t(
-        'The official website links its PC launcher, Steam, Epic, PS5, Xbox, App Store and Google Play. Steam currently offers the free base game. These routes identify where to check access; they do not establish identical availability or shared saves across all platforms.',
-        '官网列出 PC 启动器、Steam、Epic、PS5、Xbox、App Store 和 Google Play。Steam 当前提供免费本体。这些入口能帮助确认下载渠道，但不能证明所有地区同步开放或所有平台共享存档。',
-        '官網列出 PC 啟動器、Steam、Epic、PS5、Xbox、App Store 和 Google Play。Steam 目前提供免費本體。這些入口能協助確認下載管道，但不能證明所有地區同步開放或所有平台共用存檔。'
+        'Aniimo is currently available free-to-play on Windows PC (Official Launcher, Steam, Epic), macOS (native Steam build added in Season 2), Steam Deck (Verified), PS5, Xbox Series X|S, iOS, and Android. Nintendo Switch and Switch 2 have no official release or store listing.',
+        '《伊莫》目前免费登陆 Windows PC（官方启动器、Steam、Epic）、macOS（S2 新增 Steam 原生支持）、Steam Deck（已通过兼容认证）、PS5、Xbox Series X|S、iOS 与 Android；Nintendo Switch 与 Switch 2 暂无官方版本或商店页面。',
+        '《伊莫》目前免費登陸 Windows PC（官方啟動器、Steam、Epic）、macOS（S2 新增 Steam 原生支援）、Steam Deck（已通過相容認證）、PS5、Xbox Series X|S、iOS 與 Android；Nintendo Switch 與 Switch 2 暫無官方版本或商店頁面。'
       ),
       body: [
         {
@@ -38,62 +38,75 @@ export function getAccessGuide(locale: string, slug: string): LaunchGuide | unde
         {
           t: 'table',
           head: [
-            t('Device', '设备', '裝置'),
-            t('Route checked October 23', '10 月 23 日核对的入口', '10 月 23 日核對的入口'),
-            t('Before installing', '安装前确认', '安裝前確認'),
+            t('Device / Platform', '设备 / 平台', '裝置 / 平台'),
+            t('Official Route & S2 Status', '官方入口与 S2 当前状态', '官方入口與 S2 目前狀態'),
+            t('Key Setup Check', '安装与运行要点', '安裝與執行要點'),
           ],
           rows: [
             [
-              'Windows PC',
+              'Nintendo Switch / Switch 2',
+              t('Not supported (no official listing)', '暂不支持（无官方商店页）', '暫不支援（無官方商店頁）'),
               t(
-                'Official PC Launcher / Steam / Epic',
-                '官网 PC 启动器 / Steam / Epic',
-                '官網 PC 啟動器 / Steam / Epic'
-              ),
-              t(
-                'Steam lists Windows 10 minimum and 40 GB free space; compare the full requirements before choosing a client.',
-                'Steam 最低要求列出 Windows 10 和 40 GB 可用空间；选择客户端前请核对完整配置。',
-                'Steam 最低需求列出 Windows 10 和 40 GB 可用空間；選擇用戶端前請核對完整規格。'
+                'Absent from all official download routes checked since 2026-10-23; avoid unofficial third-party "Switch build" links.',
+                '自 2026-10-23 起核对的官方下载渠道均无任天堂平台；勿下载任何非官方所谓 Switch 安装包。',
+                '自 2026-10-23 起核對的官方下載管道均無任天堂平台；勿下載任何非官方所謂 Switch 安裝包。'
               ),
             ],
             [
-              'PS5',
+              'Windows PC',
               t(
-                'Official PlayStation Store concept 10018491',
-                '官方 PlayStation 商店 concept 10018491',
-                '官方 PlayStation 商店 concept 10018491'
+                'Official PC Launcher / Steam (4126040) / Epic',
+                '官网 PC 启动器 / Steam (4126040) / Epic',
+                '官網 PC 啟動器 / Steam (4126040) / Epic'
               ),
               t(
-                'Check the regional store action and online-play requirements. No PS4 support is established by this route.',
-                '确认地区商店按钮与联网要求；此入口不能证明支持 PS4。',
-                '確認地區商店按鈕與連線需求；此入口不能證明支援 PS4。'
+                'Requires Windows 10+ and 40 GB listed storage on Steam (keep 25–30 GB free for major S2 patches).',
+                'Steam 标注最低 Windows 10 与 40 GB 空间（S2 大版本更新建议至少预留 25–30 GB 可用空间）。',
+                'Steam 標註最低 Windows 10 與 40 GB 空間（S2 大版本更新建議至少預留 25–30 GB 可用空間）。'
+              ),
+            ],
+            [
+              'macOS & Steam Deck',
+              t(
+                'Steam Native macOS & Steam Deck Verified (S2)',
+                'Steam 原生支持 macOS · Steam Deck 兼容认证（S2）',
+                'Steam 原生支援 macOS · Steam Deck 相容認證（S2）'
+              ),
+              t(
+                'Added in the Season 2 Dec 10 update with 30% lower main-scene UI overhead; Steam Deck also supports 40/45 FPS presets.',
+                'S2（12/10 更新）已实装 Steam 原生 macOS 运行与 Steam Deck 兼容认证，掌机端推荐配合 40/45 FPS 档位。',
+                'S2（12/10 更新）已實裝 Steam 原生 macOS 執行與 Steam Deck 相容認證，掌機端推薦配合 40/45 FPS 檔位。'
+              ),
+            ],
+            [
+              'PS5 / PS5 Pro',
+              t(
+                'PlayStation Store (concept 10018491)',
+                '官方 PlayStation 商店 (concept 10018491)',
+                '官方 PlayStation 商店 (concept 10018491)'
+              ),
+              t(
+                'Supports PS5 QSSR, PS5 Pro PSSR, DualSense motion flight, and User Center account unlinking (no PS4 version).',
+                'S2 支持 PS5 QSSR、PS5 Pro PSSR 超分、DualSense 体感飞行与 User Center 解绑（无 PS4 版）。',
+                'S2 支援 PS5 QSSR、PS5 Pro PSSR 超分、DualSense 體感飛行與 User Center 解除綁定（無 PS4 版）。'
               ),
             ],
             [
               'Xbox Series X|S',
-              'Xbox Store 9pk8phlcqdf6',
+              'Xbox Store (9pk8phlcqdf6)',
               t(
-                'Confirm the supported-device list in your store; do not infer Xbox One support.',
-                '核对所在商店的支持设备，不要据此推断支持 Xbox One。',
-                '核對所在商店的支援裝置，不要據此推斷支援 Xbox One。'
+                'Supports FSR 4.1 super resolution and User Center unlinking in S2 (Series X|S only, not Xbox One).',
+                'S2 支持 FSR 4.1 超分与 User Center 账号解绑（仅限 Series X|S，不支持 Xbox One）。',
+                'S2 支援 FSR 4.1 超分與 User Center 帳號解除綁定（僅限 Series X|S，不支援 Xbox One）。'
               ),
             ],
             [
-              'iPhone / iPad',
-              'App Store 6759098797',
+              'iPhone / iPad & Android',
+              'App Store (6759098797) / Google Play (com.x.aniimos)',
               t(
-                'The international link can redirect by region. If it opens the App Store home page, it has not confirmed game availability.',
-                '国际版链接可能按地区跳转。若进入 App Store 首页，不能据此认定游戏可下载。',
-                '國際版連結可能依地區跳轉。若進入 App Store 首頁，不能據此認定遊戲可下載。'
-              ),
-            ],
-            [
-              'Android',
-              'Google Play: com.x.aniimos',
-              t(
-                'Check compatibility and account region on the listing; the official website link alone does not confirm an Install button.',
-                '在商店页确认兼容性与账号地区；官网链接本身不等于存在安装按钮。',
-                '在商店頁確認相容性與帳號地區；官網連結本身不等於存在安裝按鈕。'
+                '60 FPS option unlocked in S2; keep 25–30 GB free space and verify store availability in your Apple/Google account region.',
+                'S2 已开放 60 FPS 选项；需确认所在账号地区商店上架状态并预留 25–30 GB 可用空间。',
+                'S2 已開放 60 FPS 選項；需確認所在帳號地區商店上架狀態並預留 25–30 GB 可用空間。'
               ),
             ],
           ],

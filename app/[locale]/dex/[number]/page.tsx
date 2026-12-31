@@ -5,16 +5,17 @@ import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getAllAniimos, getAllRouteAniimos, getAniimoByNumber } from '@/lib/aniimo';
 import { getDexComparisons } from '@/lib/dex-comparison';
-import { ELEMENT_BADGE_CLASSES, ROLE_BADGE_CLASSES, ROLE_ICONS } from '@/lib/aniimo-ui';
+import { ELEMENT_BADGE_CLASSES, ELEMENTS, ROLE_BADGE_CLASSES, ROLE_ICONS } from '@/lib/aniimo-ui';
 import { cn } from '@/lib/utils';
 import { Link } from '@/i18n/navigation';
-import { localizedLanguages } from '@/lib/i18n-metadata';
+import { dexAlternatesLanguages, isIndexableDex } from '@/lib/index-policy';
 import { locales } from '@/i18n/routing';
 import { sourceById } from '@/data/sources';
 import { getOfficialAniimoDetail, isSuspiciousOfficialDescription, type OfficialSkill } from '@/data/aniimo-details';
 import { formKind, type FormKind } from '@/data/forms';
 import { flattenEvolution } from '@/data/aniimo-collections';
 import AniimoLinkList from '@/components/dex/AniimoLinkList';
+import DexInsightsPanel from '@/components/dex/DexInsightsPanel';
 import SnapshotNotice from '@/components/dex/SnapshotNotice';
 import { dexReadingNotes } from '@/data/dex-reading-notes';
 import EvolutionTree from '@/components/dex/EvolutionTree';
@@ -83,14 +84,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const description = `${aniimo.archived ? 'Historical Wiki record. ' : ''}${td('title')}: ${aniimo.enName} (#${aniimo.officialNumber ?? aniimo.number})${elements ? `, ${elements}` : ''}${role ? `, ${role}` : ''}${stage ? `, ${stage}` : ''}. ${aniimo.description}`;
   const url = `${SITE_URL}/${locale}/dex/${aniimo.number}/`;
   const representative = getDexImage(aniimo.number, aniimo.imageUrl);
+  const indexable = isIndexableDex(aniimo.number, locale, aniimo.archived);
+  const languages = dexAlternatesLanguages(aniimo.number, locale, aniimo.archived);
 
   return {
     title,
     description,
-    robots: { 'max-image-preview': 'large', index: true, follow: true },
+    robots: indexable
+      ? { 'max-image-preview': 'large', index: true, follow: true }
+      : { index: false, follow: true },
     alternates: {
       canonical: url,
-      languages: localizedLanguages(`/dex/${aniimo.number}/`),
+      ...(languages ? { languages } : {}),
     },
     openGraph: {
       title,
@@ -288,6 +293,15 @@ export default async function DexDetailPage({ params }: PageProps) {
         <p className="mt-2 text-sm leading-6 text-text-secondary">{t('attributesScope')}</p>
         <dl className="mt-4 grid grid-cols-3 gap-4 sm:grid-cols-6">{detail.attributes.map((attribute) => <div key={attribute.name}><dt className="text-xs text-text-secondary">{attribute.name}</dt><dd className="mt-1 text-2xl font-semibold tabular-nums text-text-primary">{attribute.value}</dd></div>)}</dl>
       </section>}
+
+      {!aniimo.archived && !!detail?.attributes?.length && (
+        <DexInsightsPanel
+          number={aniimo.number}
+          locale={locale}
+          elementLabels={Object.fromEntries(ELEMENTS.map((el) => [el, tr(`elements.${el}`)]))}
+          roleLabel={aniimo.officialRole ? tr(`roles.${aniimo.officialRole}`) : undefined}
+        />
+      )}
 
       {detail && <nav className="flex gap-4 overflow-x-auto border-b border-ink-border pb-3 text-sm font-semibold text-primary-light"><a href="#evolution">{t('officialEvolution')}</a><a href="#habitats">{t('officialHabitats')}</a>{detail.morphologyList.length > 0 && <a href="#forms">{t('officialForms')}</a>}<a href="#mobility">{t('officialMobility')}</a><a href="#traits">{t('officialTraits')}</a><a href="#skills">{t('officialSkills')}</a></nav>}
 

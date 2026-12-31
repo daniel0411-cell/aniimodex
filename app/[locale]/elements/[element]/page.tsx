@@ -26,7 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const tr = await getTranslations({ locale, namespace: 'elements' });
   const name = tr(element);
   const path = `/elements/${slug}/`;
-  return collectionMetadata(locale, path, t('metaTitle', { element: name }), t('metaDescription', { element: name }));
+  const base = collectionMetadata(locale, path, t('metaTitle', { element: name }), t('metaDescription', { element: name }));
+  return {
+    ...base,
+    robots: { index: false, follow: true },
+    alternates: { canonical: `${SITE_URL}/${locale}${path}` },
+  };
 }
 
 export default async function ElementPage({ params }: { params: Promise<{ locale: string; element: string }> }) {

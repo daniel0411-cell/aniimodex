@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import PolicyPage, { type PolicySection } from '@/components/PolicyPage';
-import { localizedLanguages } from '@/lib/i18n-metadata';
 import { locales } from '@/i18n/routing';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aniimodex.com';
@@ -11,7 +10,12 @@ export function generateStaticParams() { return locales.map((locale) => ({ local
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'legal.terms' });
-  return { title: `${t('title')} | AniimoDex`, description: t('intro'), alternates: { canonical: `${SITE_URL}/${locale}/terms/`, languages: localizedLanguages('/terms/') } };
+  return {
+    title: `${t('title')} | AniimoDex`,
+    description: t('intro'),
+    robots: { index: false, follow: true },
+    alternates: { canonical: `${SITE_URL}/${locale}/terms/` },
+  };
 }
 
 export default async function TermsPage({ params }: { params: Promise<{ locale: string }> }) {

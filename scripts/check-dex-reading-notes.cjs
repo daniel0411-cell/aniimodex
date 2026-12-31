@@ -30,7 +30,7 @@ for (const locale of ['en', 'zh-Hans', 'zh-Hant']) {
     assert.equal(notes.length, 3);
     assert(html.includes(messages.dexDetail.readingNotesTitle));
     assert(html.includes(details.find(entry => entry.number === number).checkedAt));
-    assert(!html.includes('noindex'));
+    assert(locale === 'en' ? !html.includes('noindex') : html.includes('noindex'));
     assert(html.indexOf('id="reading-notes-title"') < html.indexOf('id="attributes-title"'));
     for (const note of notes) {
       assert(html.includes(note.question));

@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import Breadcrumb from '@/components/ui/Breadcrumb';
-import { localizedLanguages } from '@/lib/i18n-metadata';
 import { sources } from '@/data/sources';
 import { verifiedClaims } from '@/data/verification';
 import { EVIDENCE_BADGE_CLASSES, EVIDENCE_STATUS_ORDER, getClaimSources } from '@/lib/evidence';
@@ -24,7 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t('title')} | AniimoDex`,
     description: t('description'),
-    alternates: { canonical: `${SITE_URL}/${locale}${PATH}`, languages: localizedLanguages(PATH) },
+    robots: { index: false, follow: true },
+    alternates: { canonical: `${SITE_URL}/${locale}${PATH}` },
   };
 }
 
@@ -132,7 +132,6 @@ export default async function VerificationPage({ params }: { params: Promise<{ l
                   </span>
                 )}
               </div>
-              <p className="mt-1 text-xs text-text-muted">{source.evidence}</p>
               <p className="mt-1 text-xs text-text-muted">{t('checkedOn', { date: source.accessedAt })}</p>
             </li>
           ))}
