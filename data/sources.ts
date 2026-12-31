@@ -13,6 +13,13 @@ export interface SourceReference {
 
 export const sources: SourceReference[] = [
   {
+    id: 'aniimo-patch-1-2-4263658-2026-12-29',
+    url: 'https://www.aniimo.com/newslist/detail/100275',
+    title: 'Known Issues & Fixes / Patch Notes-v1.2.4263658 — December 29, 2026',
+    accessedAt: '2026-12-30',
+    evidence: 'Official Known Issues & Fixes notice (aniimo.com/newslist/detail/100275) and matching Steam Patch Notes-v1.2.4263658 (app 4126040) dated December 29, 2026 and read December 30. Lists 2 active Known Issues under investigation: smaller-than-intended text in some interfaces, and an issue temporarily preventing players from participating in Pathfinder Duel as usual. Lists 13 December 29 Bug Fixes (Profile Style Points 4-digit truncation, Snowfield Form Dewlop Aniilog image, team Quick Ping keybind, Egg Heist Quick Ping auto-tracking, Tempestra Ebbing Ballad Ultimate texture, missing Breezy Plains Teleport button from Whisperwake Isles map sidebar, Home blueprint application and Aniimo placement failures, Held Item Vanguard’s Whistle Gamma Stage Final Damage, Frostbound Reaches & Icewind Coast Prismatic Badge unlock, Elite Training progress after Part I of "To the Future" Journey Quest—re-logging updates progress, rare HP bar buff icon display, PS5 controller Aniimo sorting stutter/selection) and 1 optimization (moved mobile Quick Ping button). Notice scope only; no independent live-client reproduction performed.',
+  },
+  {
     id: 'aniimo-official-wiki-trends-breakout-2026-12-26',
     url: 'https://wiki.aniimo.com/',
     title: 'Official Aniimo Wiki — Hypnyto, Ekrim & Hoptail Basic Form Records',

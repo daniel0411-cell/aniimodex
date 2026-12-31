@@ -533,8 +533,28 @@ export function getDecember13UpdateBlocks(locale: string, slug: string): B[] {
         '12 月 24 日维护与系统修复（100411）：维护时间（欧服 06:00–11:00 UTC+0、美服 02:00–07:00 UTC-4、亚太 14:00–19:00 UTC+8；补偿 Glimmer × 500）。新增 MiMo 通讯应用（战斗玩法不再弹 NPC 来电）、取消「捕获并汇报 30 只伊莫」的汇报步骤、修复 Whisperwake 第三章提前解锁并尝试修复主界面任务栏偶发消失。',
         '12 月 24 日維護與系統修正（100411）：維護時間（歐服 06:00–11:00 UTC+0、美服 02:00–07:00 UTC-4、亞太 14:00–19:00 UTC+8；補償 Glimmer × 500）。新增 MiMo 通訊應用（戰鬥玩法不再彈 NPC 來電）、取消「捕獲並回報 30 隻伊莫」的回報步驟、修正 Whisperwake 第三章提前解鎖並嘗試修正主畫面任務欄偶發消失。'
       ),
+      h(
+        'Patch v1.2.4263658 & Active Known Issues (Dec 29)',
+        'v1.2.4263658 修复补丁与最新已知问题（12 月 29 日）',
+        'v1.2.4263658 修正補丁與最新已知問題（12 月 29 日）'
+      ),
+      li(
+        'Active Known Issues (Dec 29, 100275): Two issues are currently under investigation—(1) an issue temporarily preventing players from participating in Pathfinder Duel as usual, and (2) text in some interfaces appearing smaller than intended.',
+        '当前待修复已知问题（12/29，100275）：官方正在排查两项新问题——（1）部分玩家暂时无法正常参与 Pathfinder Duel；（2）部分界面文字显示比预期偏小。',
+        '目前待修正已知問題（12/29，100275）：官方正在排查兩項新問題——（1）部分玩家暫時無法正常參與 Pathfinder Duel；（2）部分介面文字顯示比預期偏小。'
+      ),
+      li(
+        'Dec 29 Progression, Home & Map Fixes (v1.2.4263658): Fixed inability to earn the Prismatic Badge in Frostbound Reaches and Icewind Coast despite meeting area requirements; fixed Elite Training progress not updating after Part I of the "To the Future" Journey Quest series (re-logging updates progress); fixed missing Breezy Plains Teleport button in the sidebar when viewing from Whisperwake Isles; fixed Home blueprint application and Home Aniimo placement failures under certain conditions.',
+        '12/29 进度、家园与地图修复（v1.2.4263658）：修复 Frostbound Reaches 与 Icewind Coast 达标却无法获得棱镜徽章（Prismatic Badge）；修复完成《To the Future》系列任务第一阶段后 Elite Training 进度未刷新（重新登录即可更新）；修复在 Whisperwake Isles 地图查看 Breezy Plains 时侧边栏缺失传送按钮；修复特定条件下家园蓝图无法应用与无法放置伊莫。',
+        '12/29 進度、家園與地圖修正（v1.2.4263658）：修正 Frostbound Reaches 與 Icewind Coast 達標卻無法獲得稜鏡徽章（Prismatic Badge）；修正完成《To the Future》系列任務第一階段後 Elite Training 進度未刷新（重新登入即可更新）；修正在 Whisperwake Isles 地圖查看 Breezy Plains 時側邊欄缺失傳送按鈕；修正特定條件下家園藍圖無法套用與無法放置伊莫。'
+      ),
+      li(
+        'Dec 29 Combat, Controls & UI Fixes (v1.2.4263658): Fixed Held Item Vanguard’s Whistle Gamma Stage Final Damage not applying; fixed Egg Heist Quick Ping auto-triggering tracking and team Quick Ping keybind changes; fixed PS5 controller Aniimo sorting stutter and selection state; fixed Profile Style Points 4-digit truncation, Snowfield Form Dewlop Aniilog image, Tempestra Ebbing Ballad Ultimate texture, and rare HP bar buff icons. Mobile optimization: moved the Quick Ping button.',
+        '12/29 战斗、操作与界面修复（v1.2.4263658）：修复携带道具 Vanguard’s Whistle（Gamma Stage）终伤未生效；修复抢蛋大作战 Quick Ping 自动触发追踪与组队时无法改键；修复 PS5 手柄排序卡顿与选中状态异常；修复个人资料风格分仅显示前四位、Snowfield Form Dewlop 图鉴立绘、Tempestra 大招贴图及血条 Buff 图标异常。移动端优化：调整了 Quick Ping 按钮位置。',
+        '12/29 戰鬥、操作與介面修正（v1.2.4263658）：修正攜帶道具 Vanguard’s Whistle（Gamma Stage）終傷未生效；修正搶蛋大作戰 Quick Ping 自動觸發追蹤與組隊時無法改鍵；修正 PS5 手把排序卡頓與選中狀態異常；修正個人資料風格分僅顯示前四位、Snowfield Form Dewlop 圖鑑立繪、Tempestra 大招貼圖及血條 Buff 圖示異常。行動端最佳化：調整了 Quick Ping 按鈕位置。'
+      ),
+      link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 29)', '官方 Known Issues & Fixes（12 月 29 日更新）', '官方 Known Issues & Fixes（12 月 29 日更新）'),
       link('https://www.aniimo.com/newslist/detail/100411', 'Official December 24 Update Notes (Dec 21)', '官方 12 月 24 日更新公告（12 月 21 日发布）', '官方 12 月 24 日更新公告（12 月 21 日發布）'),
-      link('https://www.aniimo.com/newslist/detail/100275', 'Official Known Issues & Fixes (Dec 18)', '官方 Known Issues & Fixes（12 月 18 日）', '官方 Known Issues & Fixes（12 月 18 日）'),
       link('https://www.aniimo.com/newslist/detail/100398', 'S2 Dec 10 Update — Full Fixes & Improvements', 'S2 12 月 10 日更新完整修复说明', 'S2 12 月 10 日更新完整修正說明'),
     ];
   }

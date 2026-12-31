@@ -474,7 +474,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-launch-checklist-known-issues',
-    updatedAt: '2026-12-26',
+    updatedAt: '2026-12-31',
     date: '2026-10-16',
     readMinutes: 12,
     relatedToolHrefs: ['/dex', '/tools/catch'],
@@ -486,7 +486,7 @@ export const guidePosts: GuidePost[] = [
       'aniimo-system-requirements',
       'aniimo-language-controller-support',
     ],
-    sourceIds: ['aniimo-known-issues-2026-12-23', 'aniimo-s2-dec24-update-2026-12-21', 'aniimo-known-issues-2026-12-18', 'aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-known-issues-2026-12-10', 'aniimo-s2-fixes-2026-12-08', 'aniimo-december-fixes-2026-12-04', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-26-announcement-2026-11-25',
+    sourceIds: ['aniimo-patch-1-2-4263658-2026-12-29', 'aniimo-known-issues-2026-12-23', 'aniimo-s2-dec24-update-2026-12-21', 'aniimo-known-issues-2026-12-18', 'aniimo-dev-feedback-2026-12-17', 'aniimo-patch-1-2-4192295-2026-12-17', 'aniimo-patch-1-2-4168523-2026-12-12', 'aniimo-known-issues-2026-12-10', 'aniimo-s2-fixes-2026-12-08', 'aniimo-december-fixes-2026-12-04', 'aniimo-s1-closeout-2026-11-30', 'aniimo-s2-preview-2026-11-30', 'aniimo-s2-registration-2026-11-30', 'aniimo-november-26-announcement-2026-11-25',
       'aniimo-late-november-fixes-2026-11-23',
       'aniimo-november-12-update-2026-11-12',
       'aniimo-november-2-fixes-2026-11-09',
