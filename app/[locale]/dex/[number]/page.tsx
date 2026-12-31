@@ -225,7 +225,7 @@ export default async function DexDetailPage({ params }: PageProps) {
           <p className="mt-1 text-text-secondary">{aniimo.enName}</p>
           <div className="mt-4 flex flex-wrap gap-2">
             {aniimo.officialElements?.map((element) => (
-              <Link key={element} href={`/elements/${element.toLowerCase()}`} className={cn('rounded border px-2.5 py-1 text-xs', ELEMENT_BADGE_CLASSES[element])}>
+              <Link key={element} href={{ pathname: '/dex', query: { element } }} className={cn('rounded border px-2.5 py-1 text-xs', ELEMENT_BADGE_CLASSES[element])}>
                 {tr(`elements.${element}`)}
               </Link>
             ))}

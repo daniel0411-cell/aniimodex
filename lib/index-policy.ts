@@ -17,6 +17,9 @@ export const NOINDEX_GUIDE_SLUGS = new Set<string>([
   'official-aniimo-dex-status',
   'aniimo-choose-by-mobility-role',
   'aniimo-roles-explained',
+  'aniimo-habitats-locations',
+  'aniimo-evolution-system',
+  'aniimo-mobility-abilities',
 ]);
 
 /**

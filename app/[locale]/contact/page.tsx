@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import PolicyPage, { type PolicySection } from '@/components/PolicyPage';
-import { localizedLanguages } from '@/lib/i18n-metadata';
 import { locales } from '@/i18n/routing';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aniimodex.com';
@@ -20,9 +19,9 @@ export async function generateMetadata({
   return {
     title: `${t('title')} | AniimoDex`,
     description: t('intro'),
+    robots: { index: false, follow: true },
     alternates: {
       canonical: `${SITE_URL}/${locale}/contact/`,
-      languages: localizedLanguages('/contact/'),
     },
   };
 }

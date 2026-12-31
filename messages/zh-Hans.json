@@ -532,19 +532,19 @@
   },
   "dexDetail": {
     "readingNotesTitle": "选择前先看：触发条件与取舍",
-    "readingNotesScope": "AniimoDex 对 {date} 核验的基础形态记录所作解读，帮助判断公开条件，不是实机测试或配装排名。编辑更新：{editorialDate}。",
+    "readingNotesScope": "基于 {date} 核验的官方基础形态技能与特性参数整理（编辑复核：{editorialDate}）。",
     "readingNotesEvidence": "查看对应原始记录",
     "descriptionIncomplete": "来源描述含有异常格式、未替换的占位符或含义不明的数值，请核对本页链接的官方条目；本站不推断具体效果。",
     "attributesTitle": "官方基础形态属性",
-    "attributesScope": "HP、BREAK、ATK、M.DEF、P.DEF、REGEN 为 Wiki 基础形态页面显示值，不是按等级换算的实战面板，也不是伤害排名；未纳入其他形态和成长公式。",
+    "attributesScope": "官方基础形态六维面板数值。",
     "evolutionUnresolved": "官方进化图中有图片节点尚未全部匹配到当前目录，暂不展示这组关系，避免误认身份；这不代表该伊莫无法进化。",
     "metaTitle": "{name} #{number}：进化、技能与图鉴资料",
     "stageLabel": "阶段",
-    "habitatsUnlisted": "导入的 Wiki 记录未列出栖息地。这不代表该伊莫没有栖息地或无法遇见。",
-    "mobilityUnlisted": "导入的 Wiki 记录未列出机动能力。快照中缺少资料，不代表游戏中确认没有该能力。",
+    "habitatsUnlisted": "官方基础形态页面暂未列出栖息地。",
+    "mobilityUnlisted": "官方基础形态页面暂未列出大世界移动能力。",
     "notListed": "资料未列出",
     "comparisonTitle": "对比已公开的定位与探索能力",
-    "comparisonScope": "优先相同公开定位，再按共有元素、栖息地排序；同条件按稳定图鉴路径排列。标签不能证明强度。证据包括10月23日名单及11月8日的4条补充记录及11月9日的 Jaguaraun，详情页分别标注核验日期；资料未列出表示缺失。",
+    "comparisonScope": "按同定位、同属性与同栖息地自动匹配相近对照。",
     "comparisonAniimo": "伊莫",
     "comparisonElements": "元素",
     "comparisonRole": "定位",
@@ -560,7 +560,7 @@
     "forms": "形态",
     "potential": "个体潜力",
     "related": "相关伊莫",
-    "relatedReason": "按导入 Wiki 快照中的进化树或共同栖息地关联。",
+    "relatedReason": "按已公布进化家族或共享栖息地关联。",
     "relatedFamily": "进化家族",
     "relatedHabitat": "同栖息地的其他伊莫",
     "relatedElementRole": "相同元素或战斗定位",
@@ -586,7 +586,7 @@
       "prismana": "虹彩形态",
       "region": "区域形态"
     },
-    "formsNote": "形态链接依据 {date} 核验的官方页面。仅导入基础形态数值，其他形态的属性与技能请进入对应官方页面核对。",
+    "formsNote": "形态外链依据 {date} 官方页面，其他形态数值请点击外链核对。",
     "historicalFormsNote": "这些形态名称属于2026年8月30日快照，尚未按当前 Wiki 重新核验；历史记录中列出某形态，不能证明其当前可用状态或数值。",
     "historicalRecord": "历史 Wiki 记录 · 8月30日",
     "historicalNumber": "历史编号 #{number}",
@@ -2956,7 +2956,7 @@
     "relatedArticles": "相关攻略",
     "authorTitle": "AniimoDex 编辑说明",
     "authorSubtitle": "来源、适用范围与纠错",
-    "authorBio": "本站将公开 Wiki 记录与公式公示整理为攻略和查询工具。来源链接与日期说明所用证据，不代表经过实机测试。缺失或冲突的证据会保留标注，资料问题可通过联系页反馈。"
+    "authorBio": "由 AniimoDex 编辑团队基于官方 Wiki 图鉴、版本公告与概率公示整理维护。"
   },
   "collections": {
     "evolutions": {

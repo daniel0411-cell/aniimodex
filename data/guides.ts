@@ -385,7 +385,7 @@ export const guidePosts: GuidePost[] = [
   },
   {
     slug: 'aniimo-crossplay-cross-save',
-    updatedAt: '2026-11-06',
+    updatedAt: '2026-12-31',
     date: '2026-10-15',
     readMinutes: 5,
     relatedSlugs: [

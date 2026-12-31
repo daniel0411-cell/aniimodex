@@ -8,6 +8,114 @@ export function getAccessGuide(locale: string, slug: string): LaunchGuide | unde
     '官网入口与 Steam 商店于 2026 年 10 月 23 日核对。列出入口不代表已完成安装或实测服务器；地区商店可用性请用自己的账号确认。',
     '官網入口與 Steam 商店於 2026 年 10 月 23 日核對。列出入口不代表已完成安裝或實測伺服器；地區商店可用性請用自己的帳號確認。'
   );
+  if (slug === 'aniimo-crossplay-cross-save')
+    return {
+      title: t(
+        'Aniimo Crossplay & Cross-Save: Platform Pairing & Account Unlink Guide',
+        '伊莫支持跨平台联机与互通存档吗？平台组合与账号解绑指南',
+        '伊莫支援跨平台連線與互通存檔嗎？平台組合與帳號解除綁定指南'
+      ),
+      subtitle: t(
+        'Check cross-platform multiplayer status across PC, macOS, PS5, Xbox and mobile, cross-save limits, and official Steam/Epic/Console unlink steps.',
+        '核对 PC、macOS、PS5、Xbox 与移动端跨平台联机现状、跨平台存档边界，以及官方 Steam/Epic/主机解绑与换绑流程。',
+        '核對 PC、macOS、PS5、Xbox 與行動端跨平台連線現狀、跨平台存檔邊界，以及官方 Steam／Epic／主機解除綁定與換綁流程。'
+      ),
+      tag: t('Cross-platform', '跨平台', '跨平台'),
+      lead: t(
+        'Aniimo officially lists cross-platform multiplayer on Steam, and Season 2 added native macOS Steam support plus console User Center account unlinking on PS5 and Xbox. However, a complete official cross-save or cross-store purchase transfer matrix is still not published—keep one primary account and verify UID binding before switching devices.',
+        '《伊莫》在 Steam 商店明确标注支持跨平台多人联机，且第 2 赛季已新增 Steam 原生 macOS 支持与 PS5/Xbox 主机端 User Center 账号解绑入口；但官方尚未公布完整的全平台存档互通或跨商店充值转移规则，换设备前务必先核对 UID 与绑定方式。',
+        '《伊莫》在 Steam 商店明確標註支援跨平台多人連線，且第 2 賽季已新增 Steam 原生 macOS 支援與 PS5／Xbox 主機端 User Center 帳號解除綁定入口；但官方尚未公布完整的全平台存檔互通或跨商店儲值轉移規則，換裝置前務必先核對 UID 與綁定方式。'
+      ),
+      body: [
+        {
+          t: 'h',
+          c: t(
+            'Crossplay & Cross-Save Status by Platform (S2)',
+            '各平台跨平台联机与账号解绑现状（S2）',
+            '各平台跨平台連線與帳號解除綁定現狀（S2）'
+          ),
+        },
+        {
+          t: 'table',
+          head: [
+            t('Platform', '平台', '平台'),
+            t('Multiplayer / Access', '联机与入口状态', '連線與入口狀態'),
+            t('Account Unlink & Cross-Save', '解绑与互通说明', '解除綁定與互通說明'),
+          ],
+          rows: [
+            [
+              t('Windows PC / macOS (Steam) / Epic', 'Windows PC / macOS（Steam）/ Epic', 'Windows PC / macOS（Steam）/ Epic'),
+              t('Cross-platform multiplayer listed; S2 adds native macOS & Steam Deck verification.', '支持跨平台多人；S2 新增 Steam 原生 macOS 与 Steam Deck 兼容认证。', '支援跨平台多人；S2 新增 Steam 原生 macOS 與 Steam Deck 相容認證。'),
+              t('In-game self-unlink available via Settings > Account Settings for Steam/Epic.', '支持游戏内 Settings > Account Settings 自助解绑 Steam / Epic。', '支援遊戲內 Settings > Account Settings 自助解除綁定 Steam / Epic。'),
+            ],
+            [
+              'PlayStation 5 & Xbox Series X|S',
+              t('Available via official PS5 & Xbox stores.', '通过官方 PS5 / Xbox 商店下载。', '透過官方 PS5 / Xbox 商店下載。'),
+              t('S2 adds a console User Center account-unlinking shortcut; full cross-save transfer is unconfirmed.', 'S2 新增主机端 User Center 账号解绑快捷入口；完整跨平台存档转移规则未公开。', 'S2 新增主機端 User Center 帳號解除綁定捷徑；完整跨平台存檔轉移規則未公開。'),
+            ],
+            [
+              'iOS & Android',
+              t('Available via App Store & Google Play.', '通过 App Store 与 Google Play 下载。', '透過 App Store 與 Google Play 下載。'),
+              t('Exact PC/console-to-mobile pairing & purchase transfer rules are not published.', '与 PC/主机的全模式配对细则及充值跨端转移尚未公布。', '與 PC／主機的全模式配對細則及儲值跨端轉移尚未公布。'),
+            ],
+            [
+              'Nintendo Switch / Switch 2',
+              t('Not currently supported.', '暂不支持（无官方版本）。', '暫不支援（無官方版本）。'),
+              t('No official release or account policy.', '暂无官方商店页或账号政策。', '暫無官方商店頁或帳號政策。'),
+            ],
+          ],
+        },
+        {
+          t: 'h',
+          c: t(
+            'Crossplay vs Cross-Save: What Is Confirmed?',
+            '跨平台联机（Crossplay）与跨平台存档（Cross-Save）有什么区别？',
+            '跨平台連線（Crossplay）與跨平台存檔（Cross-Save）有什麼區別？'
+          ),
+        },
+        {
+          t: 'p',
+          c: t(
+            'Crossplay lets players on supported platforms team up in multiplayer modes, whereas cross-save governs whether your character, inventory, achievements, and paid currency carry over between stores. Do not assume paid items or store-bound purchases transfer automatically between PC, PlayStation, Xbox, and mobile.',
+            '跨平台联机只代表不同平台玩家可以在多人模式中同场游玩，并不自动等同于角色进度、成就和充值货币在所有商店之间无缝同步。在官方发布完整跨端转移说明前，不建议在不同商店重复充值或随意解绑主号。',
+            '跨平台連線只代表不同平台玩家可以在多人模式中同場遊玩，並不自動等同於角色進度、成就和儲值貨幣在所有商店之間無縫同步。在官方發布完整跨端轉移說明前，不建議在不同商店重複儲值或隨意解除綁定主號。'
+          ),
+        },
+        {
+          t: 'h',
+          c: t(
+            'How to Unlink or Fix a Wrong Steam, PSN or Xbox UID Binding',
+            'Steam、PSN 或 Xbox 绑错 UID 怎么解绑与换绑？',
+            'Steam、PSN 或 Xbox 綁錯 UID 怎麼解除綁定與換綁？'
+          ),
+        },
+        {
+          t: 'li',
+          c: t(
+            'Steam & Epic self-unlink: Open Settings > Account Settings inside the game client (added in v1.1.3880756.0). On PS5/Xbox, check the S2 User Center shortcut.',
+            'Steam 与 Epic 自助解绑：进入游戏内 Settings > Account Settings 操作（v1.1.3880756.0 起支持）；PS5 与 Xbox 玩家可在 S2 新增的主机 User Center 入口查看解绑选项。',
+            'Steam 與 Epic 自助解除綁定：進入遊戲內 Settings > Account Settings 操作（v1.1.3880756.0 起支援）；PS5 與 Xbox 玩家可在 S2 新增的主機 User Center 入口查看解除綁定選項。'
+          ),
+        },
+        {
+          t: 'li',
+          c: t(
+            'Official relink ticket: Go to Customer Support > Quick Support Links > Account Issues > Steam Relink (PSN/Xbox). Prepare your platform ID, current UID & bound email, the UID to unlink, and the platform linked to that UID.',
+            '官方换绑工单路径：打开 Customer Support > Quick Support Links > Account Issues > Steam Relink (PSN/Xbox)，提前准备好平台 ID、当前 UID 与绑定邮箱、需要解除的 UID 及该 UID 所绑平台。',
+            '官方換綁工單路徑：開啟 Customer Support > Quick Support Links > Account Issues > Steam Relink (PSN/Xbox)，提前準備好平台 ID、目前 UID 與綁定信箱、需要解除的 UID 及該 UID 所綁平台。'
+          ),
+        },
+        {
+          t: 'link',
+          href: '/guide/aniimo-progress-account-safety',
+          c: t(
+            'Missing character or wrong server after switching devices? Follow the account recovery checklist',
+            '切换设备后找不到原角色或进错服务器？查看账号找回与防丢进度清单',
+            '切換裝置後找不到原角色或進錯伺服器？查看帳號找回與防丟進度清單'
+          ),
+        },
+      ],
+    };
   if (slug === 'aniimo-platforms')
     return {
       title: t(

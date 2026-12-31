@@ -28,13 +28,11 @@ const STATIC_ROUTES: {
   { path: '/guide/', lastModified: '2026-12-31', priority: 0.8, changefreq: 'weekly' },
   { path: '/evolutions/', lastModified: '2026-11-09', priority: 0.85, changefreq: 'weekly' },
   { path: '/locations/', lastModified: '2026-12-26', priority: 0.85, changefreq: 'weekly' },
-  { path: '/abilities/', lastModified: '2026-12-13', priority: 0.8, changefreq: 'weekly' },
   { path: '/tools/type-chart/', lastModified: '2026-11-09', priority: 0.85, changefreq: 'weekly' },
   { path: '/tools/catch/', lastModified: '2026-12-13', priority: 0.85, changefreq: 'weekly' },
   { path: '/tools/twine/', lastModified: '2026-12-31', priority: 0.85, changefreq: 'weekly' },
   { path: '/tools/team-builder/', lastModified: '2026-12-31', priority: 0.85, changefreq: 'weekly' },
-  { path: '/about/', lastModified: '2026-09-23', priority: 0.5, changefreq: 'monthly' },
-  { path: '/contact/', lastModified: '2026-10-24', priority: 0.5, changefreq: 'monthly' },
+  { path: '/about/', lastModified: '2026-12-31', priority: 0.5, changefreq: 'monthly' },
 ];
 
 function buildUrlsForLocales(
@@ -102,5 +100,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
   });
 
-  return [...staticUrls, ...guideUrls, ...dexUrls];
+  const abilitiesUrls = buildUrlsForLocales(['en'], '/abilities/', '2026-12-31', 0.8, 'weekly');
+
+  return [...staticUrls, ...abilitiesUrls, ...guideUrls, ...dexUrls];
 }

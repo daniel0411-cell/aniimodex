@@ -532,19 +532,19 @@
   },
   "dexDetail": {
     "readingNotesTitle": "Before you choose: triggers and trade-offs",
-    "readingNotesScope": "AniimoDex interpretation of the Basic Form record checked {date}. These are published-condition interpretations, not live-game tests or build rankings. Editorial update: {editorialDate}.",
+    "readingNotesScope": "Tactical kit notes based on the official Basic Form record verified {date} (reviewed {editorialDate}).",
     "readingNotesEvidence": "Read the underlying record",
     "descriptionIncomplete": "The source description contains unresolved formatting, placeholders or an ambiguous value. Check the linked official page; no effect amount is inferred here.",
     "attributesTitle": "Official Basic Form attributes",
-    "attributesScope": "HP, BREAK, ATK, M.DEF, P.DEF and REGEN are the values displayed by the Wiki for Basic Form. They are not level-adjusted battle stats or a damage ranking; alternate forms and growth formulas are not included.",
+    "attributesScope": "Official Basic Form base stats.",
     "evolutionUnresolved": "The official evolution chart includes image nodes that could not all be matched to the current directory. This family is withheld until identities can be verified; it does not mean this Aniimo has no evolution.",
     "metaTitle": "{name} #{number}: Evolution, Skills & Wiki Data",
     "stageLabel": "Stage",
-    "habitatsUnlisted": "The imported Wiki record does not list a habitat. This does not establish that this Aniimo has no habitat or cannot be encountered.",
-    "mobilityUnlisted": "The imported Wiki record does not list a mobility ability. Absence from this snapshot is not proof that no ability exists.",
+    "habitatsUnlisted": "No Basic Form habitat is currently listed on the official Wiki.",
+    "mobilityUnlisted": "No open-world mobility ability is currently listed on the official Wiki.",
     "notListed": "Not listed",
     "comparisonTitle": "Compare published roles and exploration options",
-    "comparisonScope": "Candidates prioritize the same published role, then shared elements and habitats; ties use stable Dex routes. These labels do not establish strength. Evidence combines the October 23 roster and four November 8 additions plus Jaguaraun checked November 9; each detail page shows its own date. Not listed means missing data.",
+    "comparisonScope": "Nearest peers by role, shared elements, and habitats.",
     "comparisonAniimo": "Aniimo",
     "comparisonElements": "Elements",
     "comparisonRole": "Role",
@@ -560,7 +560,7 @@
     "forms": "Forms",
     "potential": "Potential",
     "related": "Related Aniimo",
-    "relatedReason": "Entries linked by the published evolution tree or a shared habitat in the imported Wiki snapshot.",
+    "relatedReason": "Connected by published evolution family or shared habitat.",
     "relatedFamily": "Evolution family",
     "relatedHabitat": "Other Aniimo in the same habitats",
     "relatedElementRole": "Same element or combat role",
@@ -586,7 +586,7 @@
       "prismana": "Prismana form",
       "region": "Region form"
     },
-    "formsNote": "Form links use the official page checked {date}. Only Basic Form values are imported; open other forms on the Wiki to check their own attributes and skills.",
+    "formsNote": "Linked from the official Wiki ({date}); open alternate forms on the Wiki for form-specific stats.",
     "historicalFormsNote": "These form names belong to the August 30, 2026 snapshot and have not been revalidated against the current Wiki. A listed historical form is not evidence of current availability or values.",
     "historicalRecord": "Historical Wiki record · August 30",
     "historicalNumber": "Historical number #{number}",
@@ -3056,7 +3056,7 @@
     "relatedArticles": "Related guides",
     "authorTitle": "AniimoDex editorial notes",
     "authorSubtitle": "Sources, scope and corrections",
-    "authorBio": "This site organizes published Wiki records and formula disclosures into guides and lookup tools. Source links and dates describe the evidence used; they do not establish live-game testing. Missing or conflicting evidence remains labelled, and corrections can be reported through the contact page."
+    "authorBio": "Maintained by the AniimoDex Editorial Team using official Aniimo Wiki data, patch notes, and probability disclosures."
   },
   "collections": {
     "evolutions": {

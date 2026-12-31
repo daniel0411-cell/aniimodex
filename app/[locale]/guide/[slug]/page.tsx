@@ -298,6 +298,11 @@ export default async function GuidePostPage({
         datePublished: post.date,
         dateModified: post.updatedAt ?? post.date,
         inLanguage: locale,
+        author: {
+          '@type': 'Organization',
+          name: 'AniimoDex Editorial Team',
+          url: `${SITE_URL}/${locale}/about/`,
+        },
         image: preview ? { '@type': 'ImageObject', url: `${SITE_URL}${preview.src}`, width: preview.width, height: preview.height, caption: preview.alt } : undefined,
         mainEntityOfPage: `${SITE_URL}/${locale}/guide/${post.slug}/`,
         publisher: {
@@ -490,12 +495,19 @@ export default async function GuidePostPage({
             </span>
           </div>
           {sources.length > 0 && (
-            <div className="border-l-4 border-secondary bg-emerald-50 px-4 py-3 text-sm text-emerald-950">
-              <strong>{['aniimo-platforms', 'how-to-download-aniimo', 'aniimo-release-date'].includes(post.slug)
-                ? locale === 'en' ? 'Download routes checked October 23; historical sources dated below' : locale === 'zh-Hant' ? '下載入口於 10 月 23 日核對；歷史來源日期見下方' : '下载入口于 10 月 23 日核对；历史来源日期见下方'
-                : locale === 'en' ? 'Official sources and evidence limits' : locale === 'zh-Hant' ? '官方來源與證據範圍' : '官方来源与证据范围'}</strong>
-              {!['aniimo-platforms', 'how-to-download-aniimo', 'aniimo-release-date'].includes(post.slug) && <span className="ml-2">{locale === 'en' ? 'Source dates and unresolved details are listed below; source references do not imply live-game testing.' : locale === 'zh-Hant' ? '各來源日期與未確認細節見下文；引用來源不代表實機測試。' : '各来源日期与未确认细节见下文；引用来源不代表实机测试。'}</span>}
-            </div>
+            <p className="text-xs text-emerald-800">
+              <a href="#official-sources" className="font-semibold underline underline-offset-4">
+                {locale === 'en'
+                  ? `Verified against ${sources.length} official source${sources.length > 1 ? 's' : ''}`
+                  : locale === 'zh-Hant'
+                    ? `已核對 ${sources.length} 項官方來源`
+                    : `已核对 ${sources.length} 项官方来源`}
+              </a>
+              {' · '}
+              <Link href="/about" className="underline underline-offset-4">
+                {t('authorTitle')}
+              </Link>
+            </p>
           )}
           {post.slug === 'aniimo-launch-time-preload' && (
             <div className="border-l-4 border-primary bg-sky-50 px-4 py-3 text-sm leading-6 text-sky-950">

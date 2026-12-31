@@ -11,7 +11,22 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aniimodex.com';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'collections.abilities' });
-  return collectionMetadata(locale, '/abilities/', t('title'), t('description'));
+  const base = collectionMetadata(locale, '/abilities/', t('title'), t('description'));
+  if (locale !== 'en') {
+    return {
+      ...base,
+      robots: { index: false, follow: true },
+      alternates: { canonical: `${SITE_URL}/${locale}/abilities/` },
+    };
+  }
+  return {
+    ...base,
+    robots: { 'max-image-preview': 'large', index: true, follow: true },
+    alternates: {
+      canonical: `${SITE_URL}/en/abilities/`,
+      languages: { en: `${SITE_URL}/en/abilities/`, 'x-default': `${SITE_URL}/en/abilities/` },
+    },
+  };
 }
 
 export default async function AbilitiesPage({ params }: { params: Promise<{ locale: string }> }) {
