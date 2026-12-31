@@ -189,9 +189,16 @@ export default async function GuidePostPage({
       ...practicalBlocks,
     ];
   } else if (
-    ['aniimo-forms-explained', 'aniimo-platforms', 'aniimo-prismana-potential-breeding-guide'].includes(
-      post.slug
-    )
+    [
+      'aniimo-forms-explained',
+      'aniimo-platforms',
+      'aniimo-prismana-potential-breeding-guide',
+      'aniimo-rv-homeland-guide',
+      'aniimo-catching-guide',
+      'aniimo-mobile',
+      'aniimo-team-composition',
+      'aniimo-progress-account-safety',
+    ].includes(post.slug)
   ) {
     const activeDec =
       post.slug === 'aniimo-forms-explained'
@@ -200,6 +207,44 @@ export default async function GuidePostPage({
     const archivedS1 = [...currentFixes, ...season, ...november, ...practicalBlocks];
     body = [
       ...activeDec,
+      ...originalBody,
+      ...(archivedS1.length ? ([{ t: 'history', c: historyLabel }, ...archivedS1] as Block[]) : []),
+    ];
+  } else if (post.slug === 'is-aniimo-free-to-play') {
+    const archivedS1 = [...currentFixes, ...season, ...november, ...practicalBlocks];
+    body = [
+      ...originalBody,
+      ...december13,
+      ...previewBlocks,
+      ...december,
+      ...(archivedS1.length ? ([{ t: 'history', c: historyLabel }, ...archivedS1] as Block[]) : []),
+    ];
+  } else if (post.slug === 'aniimo-prismana-event-tracker') {
+    const carnivalHeading =
+      locale === 'en'
+        ? 'November 27 Carnival: claim free rewards before comparing spending tiers'
+        : '11月27日嘉年华：先领免费，再看消费档位';
+    const carnivalHeadingHant = '11月27日嘉年華：先領免費，再看消費檔位';
+    const targetH = locale === 'zh-Hant' ? carnivalHeadingHant : carnivalHeading;
+    const novIdx = november.findIndex((b) => b.t === 'h' && b.c === targetH);
+    const novNext = novIdx >= 0 ? november.findIndex((b, i) => i > novIdx && b.t === 'h') : -1;
+    const carnivalSection = novIdx >= 0 ? november.slice(novIdx, novNext < 0 ? undefined : novNext) : [];
+    const restNov = novIdx >= 0 ? [...november.slice(0, novIdx), ...(novNext < 0 ? [] : november.slice(novNext))] : november;
+    const archivedS1 = [...currentFixes, ...season, ...restNov, ...originalBody, ...practicalBlocks];
+    body = [
+      ...december13,
+      ...previewBlocks,
+      ...december,
+      ...carnivalSection,
+      ...(archivedS1.length ? ([{ t: 'history', c: historyLabel }, ...archivedS1] as Block[]) : []),
+    ];
+  } else if (['aniimo-version-1-1-update', 'aniimo-holo-battle-interlink', 'getting-started'].includes(post.slug)) {
+    const archivedS1 = [...currentFixes, ...season, ...november, ...practicalBlocks];
+    body = [
+      ...(post.slug === 'aniimo-version-1-1-update' ? getExperienceTriage(locale) : []),
+      ...december13,
+      ...previewBlocks,
+      ...december,
       ...originalBody,
       ...(archivedS1.length ? ([{ t: 'history', c: historyLabel }, ...archivedS1] as Block[]) : []),
     ];

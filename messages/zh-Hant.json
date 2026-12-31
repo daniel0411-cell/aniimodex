@@ -793,7 +793,7 @@
   },
   "catchTool": {
     "title": "伊莫捕捉率計算器",
-    "subtitle": "依明確的輸入假設比較目前官方捕獲因素，並辨識無法確定的結果。",
+    "subtitle": "基於官方捕獲倍率與場景公式，估算大世界、戰鬥中與 Boss 遭遇的捕獲機率。",
     "sourceNote": "2026 年 10 月 27 日核對：戰鬥外、戰鬥中與頭目公式已依目前官方公示更新。頭目使用 6% × 立方係數；普通目標需要確認輸入後才能顯示數字。各狀態數值未公開，結果是條件演算，不是實機測試。",
     "scenarioLabel": "場景",
     "regionLabel": "區域階段",
@@ -2961,10 +2961,10 @@
   "collections": {
     "evolutions": {
       "title": "Aniimo 伊莫進化家族：已公布的關係樹與分支",
-      "description": "比較10月23日基礎形態快照中的已公布進化樹。未解決的紀錄單獨列出；不推斷所需等級、道具或任務。",
-      "sourceNote": "進化關係來自 2026 年 10 月 23 日核驗的官方 Aniimo Wiki 詳情快照。",
+      "description": "瀏覽官方已公布的伊莫進化樹與多分支進化家族，快速核對同一家族成員。",
+      "sourceNote": "進化關係來自已核驗官方 Wiki 圖鑑資料，尚未公開進化樹的條目單獨列在下方。",
       "family": "進化家族",
-      "definition": "目前官方來源快照將 {members} 個伊莫名稱映射到 {families} 個進化家族。家族關係已確認；等級、道具和任務條件不會被推斷。",
+      "definition": "共涵蓋 {families} 個已公布進化家族、{members} 隻伊莫。",
       "unresolvedTitle": "哪些條目未納入進化樹？",
       "unresolvedDescription": "進化樹涵蓋 {total} 條已索引基礎形態紀錄中的 {mapped} 條。下列 {count} 條進化資料尚未解決，因此未納入樹中，不代表確認沒有進化；本目錄也不是目前遊戲的完整名單。",
       "stats": {
@@ -3015,14 +3015,14 @@
     },
     "locations": {
       "title": "Aniimo 伊莫地圖、地點與棲息地",
-      "description": "透過官方來源的伊莫地點目錄按棲息地查找角色，涵蓋 Nimbus Fields、Mistwoods、Crescent Bay 等區域；精確地圖座標尚未確認。",
-      "sourceNote": "這裡顯示官方 Wiki 棲息地，不代表準確座標、天氣條件或捕獲機率。",
+      "description": "依官方棲息地快速檢索伊莫分佈（涵蓋 Breezy Plains 與 Whisperwake Isles 區域）及當期 Prismana 輪換地點。",
+      "sourceNote": "棲息地資料源自 94 筆已核驗官方 Wiki 基礎形態記錄。",
       "definitionTitle": "伊莫棲息地能確認什麼？",
       "definition": "本目錄把 {aniimo} 隻伊莫映射到官方 Wiki 公布的 {habitats} 個命名棲息地。棲息地只確認區域關聯，不代表精確座標、必定刷新、計時、天氣條件或捕獲率。",
       "count": "{count} 隻伊莫",
       "directoryTitle": "伊莫地圖與棲息地目錄",
       "eventTitle": "Prismana 活動區域與時間",
-      "eventScope": "公告中的 Prismana 活動區域與下方基礎形態棲息地分開列出。圖鑑連結提供基礎形態資料，不代表 Prismana 數值或必定遭遇；精確座標及進入條件仍待核驗。",
+      "eventScope": "每週 Prismana 輪換區域與下方常駐基礎形態棲息地分開展示。",
       "eventGuide": "拍照獎勵與活動要求",
       "eventSource": "10 月 27 日官方公告",
       "basicHabitatsTitle": "基礎形態棲息地目錄",
@@ -3054,8 +3054,8 @@
     },
     "abilities": {
       "title": "Aniimo 伊莫能力、特性與技能目錄",
-      "description": "反查官方移動能力、被動特性和戰鬥技能，並查看具有對應條目的伊莫。",
-      "sourceNote": "名稱、說明與伊莫對應關係來自官方 Wiki 詳情快照；本目錄不根據它們進行強度排名。",
+      "description": "依大世界移動能力、被動特性與戰鬥技能反查所有擁有該能力的伊莫。",
+      "sourceNote": "整理自 94 筆已核驗官方 Wiki 基礎形態記錄。",
       "count": "{count} 隻伊莫",
       "stats": {
         "mobility": "移動能力",

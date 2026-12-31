@@ -256,4 +256,276 @@ export const dexReadingNotes: Record<string, Record<string, ReadingNote[]>> = {
       { question: '探索與配隊上有什麼雙棲價值？', answer: '提供大世界垂直探索常用的 High Jump（高跳），同時具備風／雷雙屬性打擊面。', section: 'mobility' },
     ],
   },
+  '010': {
+    en: [
+      { question: 'How do you activate Victory Concerto’s +40% BREAK efficiency?', answer: 'Victory Concerto grants +40% BREAK efficiency while shielded, and Gale Guard grants a 20s shield (10% max HP base, scaling +10% per hit taken in stance up to +100%). Open with Gale Guard before your BREAK window, then trigger BREAK to play Concerto and cut team stamina cost by 30%.', section: 'traits' },
+      { question: 'Which tornado skill fits different encounters?', answer: 'Leaf Tornado absorbs nearby puddles for +100% extra damage (pairs well with Water puddle creators), Water Tornado deducts 4 Energy per hit, and Pause Gust pulls enemies along two converging whirlwinds. Ceasefire Drum separately gives allies 35% damage reduction for 7s.', section: 'skills' },
+      { question: 'Where is Tubster’s published habitat?', answer: 'The official Basic Form record lists The Argent Strait; no open-world mobility ability is listed.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: '如何触发特性 Victory Concerto 的 +40% 破韧效率？', answer: '特性要求处于护盾状态才能获得 +40% BREAK 效率。先施放 Gale Guard 获得持续 20 秒的护盾（基础 10% 最大生命，防御姿态受击每次 +10% 最高 +100%），再打破韧即可触发 Concerto 使全队体力消耗降低 30%。', section: 'traits' },
+      { question: '几个龙卷技能分别适合什么场景？', answer: 'Leaf Tornado 可吸收附近水洼造成 +100% 额外伤害（适合搭档造水洼队友）；Water Tornado 每次命中扣除目标 4 点能量；Pause Gust 双旋风交汇聚怪爆炸；固有技 Ceasefire Drum 则提供 7 秒 35% 全队减伤领域。', section: 'skills' },
+      { question: '官方标注的栖息地在哪里？', answer: '官方基础形态记录列出栖息地为 The Argent Strait，暂未列出大世界移动能力。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: '如何觸發特性 Victory Concerto 的 +40% 破韌效率？', answer: '特性要求處於護盾狀態才能獲得 +40% BREAK 效率。先施放 Gale Guard 獲得持續 20 秒的護盾（基礎 10% 最大生命，防禦姿態受擊每次 +10% 最高 +100%），再打破韌即可觸發 Concerto 使全隊體力消耗降低 30%。', section: 'traits' },
+      { question: '幾個龍捲技能分別適合什麼場景？', answer: 'Leaf Tornado 可吸收附近水窪造成 +100% 額外傷害（適合搭檔造水窪隊友）；Water Tornado 每次命中扣除目標 4 點能量；Pause Gust 雙旋風交匯聚怪爆炸；固有技 Ceasefire Drum 則提供 7 秒 35% 全隊減傷領域。', section: 'skills' },
+      { question: '官方標註的棲息地在哪裡？', answer: '官方基礎形態記錄列出棲息地為 The Argent Strait，暫未列出大世界移動能力。', section: 'habitats' },
+    ],
+  },
+  '053': {
+    en: [
+      { question: 'How do Appeal and Hydro Roll stack BREAK efficiency?', answer: 'Appeal grants +30% BREAK efficiency for 15s (20s CD) on entering battle when an opposite-sex Susuta family member is in the party. Hydro Roll separately absorbs nearby water environments for +30% BREAK efficiency for 15s—pair with Water Cannon / Water Cannonade puddles when fighting away from natural water.', section: 'traits' },
+      { question: 'What makes Splash Shield valuable in multi-hit combos?', answer: 'Splash Shield provides an 8% max HP Water Shield for 15s and adds one extra instance of skill damage per skill hit (0.5s trigger interval), turning sustained hits into steady extra output.', section: 'skills' },
+      { question: 'Where can Panpanta be found?', answer: 'The Basic Form Wiki record lists Echoback Landing as its habitat.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: 'Appeal 与 Hydro Roll 如何叠加破韧效率？', answer: '队伍中有异性 Susuta 家族成员时，入战触发 Appeal 获得 15 秒 +30% BREAK 效率（冷却 20 秒）；在有水环境或用 Water Cannon / Water Cannonade 制造水洼后施放 Hydro Roll，可再获 15 秒 +30% BREAK 效率。', section: 'traits' },
+      { question: 'Splash Shield 在技能循环中的核心价值是什么？', answer: '除 15 秒 8% 最大生命护盾外，护盾存续期间每次技能命中还会额外附加一段技能伤害（触发间隔 0.5 秒），适合衔接高频命中技能。', section: 'skills' },
+      { question: '官方记录的栖息地在哪里？', answer: '基础形态官方记录列出栖息地为 Echoback Landing。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: 'Appeal 與 Hydro Roll 如何疊加破韌效率？', answer: '隊伍中有異性 Susuta 家族成員時，入戰觸發 Appeal 獲得 15 秒 +30% BREAK 效率（冷卻 20 秒）；在有水環境或用 Water Cannon / Water Cannonade 製造水窪後施放 Hydro Roll，可再獲 15 秒 +30% BREAK 效率。', section: 'traits' },
+      { question: 'Splash Shield 在技能循環中的核心價值是什麼？', answer: '除 15 秒 8% 最大生命護盾外，護盾存續期間每次技能命中還會額外附加一段技能傷害（觸發間隔 0.5 秒），適合銜接高頻命中技能。', section: 'skills' },
+      { question: '官方記錄的棲息地在哪裡？', answer: '基礎形態官方記錄列出棲息地為 Echoback Landing。', section: 'habitats' },
+    ],
+  },
+  '067': {
+    en: [
+      { question: 'How do Counter Strike and Wind Counter synergize?', answer: 'Counter Strike grants +25% BREAK efficiency for 10s whenever Helgon is attacked. Timing Wind Counter (+30% damage reduction) right as an enemy hits adds another +20% BREAK efficiency for 10s and stuns the attacker for 1.5s.', section: 'traits' },
+      { question: 'How do you stay durable while fishing for counters?', answer: 'Wind Tackle grants 15% damage reduction for 10s and knocks back small targets, bridging the gap between Wind Counter windows before finishing with Skyfall.', section: 'skills' },
+      { question: 'What habitat and mobility are published for Helgon?', answer: 'Official Basic Form records list Russet Highlands as its habitat and Bilateral as its mobility ability.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: 'Counter Strike 与 Wind Counter 如何联动破韧？', answer: '受击即触发特性 Counter Strike（10 秒 +25% BREAK 效率）；若在敌人攻击瞬间施放 Wind Counter（30% 减伤并反击），可额外叠加 10 秒 +20% BREAK 效率并眩晕目标 1.5 秒。', section: 'traits' },
+      { question: '反击空窗期如何维持坦度？', answer: '可用 Wind Tackle 获取 10 秒 15% 减伤并击退小型目标，在两轮反击之间衔接，最后用固有技 Skyfall 砸地收尾。', section: 'skills' },
+      { question: '栖息地与移动能力记录是什么？', answer: '官方基础形态列出栖息地为 Russet Highlands，移动能力为 Bilateral。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: 'Counter Strike 與 Wind Counter 如何聯動破韌？', answer: '受擊即觸發特性 Counter Strike（10 秒 +25% BREAK 效率）；若在敵人攻擊瞬間施放 Wind Counter（30% 減傷並反擊），可額外疊加 10 秒 +20% BREAK 效率並暈眩目標 1.5 秒。', section: 'traits' },
+      { question: '反擊空窗期如何維持坦度？', answer: '可用 Wind Tackle 取得 10 秒 15% 減傷並擊退小型目標，在兩輪反擊之間銜接，最後用固有技 Skyfall 砸地收尾。', section: 'skills' },
+      { question: '棲息地與移動能力記錄是什麼？', answer: '官方基礎形態列出棲息地為 Russet Highlands，移動能力為 Bilateral。', section: 'mobility' },
+    ],
+  },
+  '075': {
+    en: [
+      { question: 'Why is Tunneling central to Minespine’s BREAK output?', answer: 'Earth Affinity allows Minespine to cast skills while in the Tunneling state and deal +20% extra BREAK. Pair Tunneling with sustained multi-hit Seismic Wave (8s) or piercing Earth Spikes.', section: 'traits' },
+      { question: 'How do Seismic Wave and Meteors differ?', answer: 'Seismic Wave deals continuous AoE shockwaves every second for 8s, whereas Innate skill Meteors bursts all stored mineral energy overhead for concentrated AoE impact.', section: 'skills' },
+      { question: 'What traversal utility does Minespine offer?', answer: 'Mobility lists Tunnel for underground traversal; Basic Form habitats are not currently listed on the Wiki.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: '为什么掘地状态（Tunneling）对 Minespine 破韧最关键？', answer: '特性 Earth Affinity 允许它在掘地期间直接施放技能，并额外造成 20% BREAK，非常适合在掘地态下衔接持续 8 秒的 Seismic Wave 或穿透型 Earth Spikes。', section: 'traits' },
+      { question: 'Seismic Wave 与 Meteors 在输出节奏上有什么区别？', answer: 'Seismic Wave 偏持续压制（8 秒内每秒释放冲击波），固有技 Meteors 则是将背部矿物能量倾泻至空中砸落的范围爆发。', section: 'skills' },
+      { question: '大世界移动能力与栖息地状态？', answer: '移动能力为 Tunnel（掘地）；当前官方基础形态页面暂未列出栖息地。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: '為什麼掘地狀態（Tunneling）對 Minespine 破韌最關鍵？', answer: '特性 Earth Affinity 允許它在掘地期間直接施放技能，並額外造成 20% BREAK，非常適合在掘地態下銜接持續 8 秒的 Seismic Wave 或穿透型 Earth Spikes。', section: 'traits' },
+      { question: 'Seismic Wave 與 Meteors 在輸出節奏上有什麼區別？', answer: 'Seismic Wave 偏持續壓制（8 秒內每秒釋放衝擊波），固有技 Meteors 則是將背部礦物能量傾瀉至空中砸落的範圍爆發。', section: 'skills' },
+      { question: '大世界移動能力與棲息地狀態？', answer: '移動能力為 Tunnel（掘地）；目前官方基礎形態頁面暫未列出棲息地。', section: 'mobility' },
+    ],
+  },
+  '017': {
+    en: [
+      { question: 'How does Leafy generate grass fields for its kit?', answer: 'Off-field trait Power of Nature spawns grass under a teammate after they cast 3 skills, and Cyclone of Leaves generates a 20s grassland around Leafy. Both set up Vitality Blooms and Vine Entanglement.', section: 'traits' },
+      { question: 'What buffs and control require standing on grass?', answer: 'Vitality Blooms restores 2.4 EP/s to Grass teammates for 12s and upgrades nearby grass to restore 1% HP/s; Vine Entanglement stuns enemies standing on grass for 3s. Lotus Bloom separately heals the whole team for 15% of Leafy’s max HP and grants +15% Grass Enhancement for 30s.', section: 'skills' },
+      { question: 'Where is Leafy’s published habitat?', answer: 'The Basic Form Wiki page lists The Mistwoods.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: 'Leafy 如何稳定铺设草地触发技能联动？', answer: '后台特性 Power of Nature 会在队友施放 3 次技能后于其脚下生成草地；登场后施放 Cyclone of Leaves 也可在周围生成持续 20 秒的草地，为后续技能铺场。', section: 'traits' },
+      { question: '哪些回复与控制依赖草地条件？', answer: 'Vitality Blooms 为范围内草系队友提供 12 秒每秒 2.4 EP 回复，并将周围草地升级为每秒 1% 生命回复；Vine Entanglement 对站在草地上的敌人附加 3 秒眩晕；固有技 Lotus Bloom 则全队瞬抬 15% 最大生命并提供 30 秒 +15% 草系增伤。', section: 'skills' },
+      { question: '官方记录的栖息地在哪里？', answer: '基础形态官方页面列出栖息地为 The Mistwoods。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: 'Leafy 如何穩定鋪設草地觸發技能聯動？', answer: '後台特性 Power of Nature 會在隊友施放 3 次技能後於其腳下生成草地；登場後施放 Cyclone of Leaves 也可在周圍生成持續 20 秒的草地，為後續技能鋪場。', section: 'traits' },
+      { question: '哪些回復與控制依賴草地條件？', answer: 'Vitality Blooms 為範圍內草系隊友提供 12 秒每秒 2.4 EP 回復，並將周圍草地升級為每秒 1% 生命回復；Vine Entanglement 對站在草地上的敵人附加 3 秒暈眩；固有技 Lotus Bloom 則全隊瞬抬 15% 最大生命並提供 30 秒 +15% 草系增傷。', section: 'skills' },
+      { question: '官方記錄的棲息地在哪裡？', answer: '基礎形態官方頁面列出棲息地為 The Mistwoods。', section: 'habitats' },
+    ],
+  },
+  '052': {
+    en: [
+      { question: 'How do you maximize Surge healing and Dark Tide mitigation?', answer: 'Both Surge (4% max HP base team heal) and Dark Tide (15% BREAK damage reduction for 20s) absorb up to 4 puddles within 10m to multiply healing or add stacks. Cast Surf first—it creates 4 puddles in one skill.', section: 'skills' },
+      { question: 'How do Radiant Charm and Sea in Wrath boost Water teams?', answer: 'Radiant Charm passively grants +16% Water damage to opposite-sex teammates, and Innate skill Sea in Wrath adds +20% Water damage for the whole team for 30s.', section: 'traits' },
+      { question: 'Are habitats or mobility listed for Piopiota?', answer: 'Neither habitats nor mobility abilities are currently listed on the official Basic Form Wiki entry.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: '如何吃满 Surge 治疗与 Dark Tide 减伤的水洼加成？', answer: 'Surge（基础全队 4% 最大生命治疗）与 Dark Tide（20 秒 15% 破韧减伤）在 10 米内均可吸收最多 4 个水洼翻倍/叠层。实战中先放 Surf 即可一次性制造 4 个水洼直接吃满。', section: 'skills' },
+      { question: '对水系队伍的增伤手段有哪些？', answer: '特性 Radiant Charm 为队内异性伊莫常驻提供 +16% 水属性伤害；固有技 Sea in Wrath 另为全队附加 30 秒 +20% 水属性增伤。', section: 'traits' },
+      { question: '官方是否标注了栖息地与移动能力？', answer: '当前官方基础形态记录暂未列出栖息地与大世界移动能力。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: '如何吃滿 Surge 治療與 Dark Tide 減傷的水窪加成？', answer: 'Surge（基礎全隊 4% 最大生命治療）與 Dark Tide（20 秒 15% 破韌減傷）在 10 公尺內均可吸收最多 4 個水窪翻倍／疊層。實戰中先放 Surf 即可一次性製造 4 個水窪直接吃滿。', section: 'skills' },
+      { question: '對水系隊伍的增傷手段有哪些？', answer: '特性 Radiant Charm 為隊內異性伊莫常駐提供 +16% 水屬性傷害；固有技 Sea in Wrath 另為全隊附加 30 秒 +20% 水屬性增傷。', section: 'traits' },
+      { question: '官方是否標註了棲息地與移動能力？', answer: '目前官方基礎形態記錄暫未列出棲息地與大世界移動能力。', section: 'habitats' },
+    ],
+  },
+  '080': {
+    en: [
+      { question: 'How does Arc Surge stack with Spotlight Moment and Self-Destruction?', answer: 'Arc Surge grants +12% Lightning damage for 20s to teammates who receive Luminelle’s skill buffs. Spotlight Moment gives Lightning teammates +27% Basic Attack DMG and +16% BREAK efficiency for 20s, while Self-Destruction creates a 30s electric field granting +20% Lightning damage.', section: 'traits' },
+      { question: 'Which channeled beam fits your team?', answer: 'Healing Impact heals any ally in range (2% HP/s) and cleanses self after 3s; Lightning Discharge heals Lightning allies (2% HP/s); Water Rush steals up to 2 Energy/s while healing Water allies (2% HP/s).', section: 'skills' },
+      { question: 'Where is Luminelle found and what mobility does it have?', answer: 'Official Basic Form records list Tideblossom Coast as habitat and Glow as mobility.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: 'Arc Surge 如何与 Spotlight Moment、Self-Destruction 叠乘雷系增益？', answer: '特性 Arc Surge 使获得 Luminelle 技能增益的队友额外获得 20 秒 +12% 雷伤；Spotlight Moment 为雷系队友提供 20 秒 +27% 普攻伤害与 +16% 破韧效率；固有技 Self-Destruction 生成 30 秒 +20% 雷伤电场。', section: 'traits' },
+      { question: '三条引导光束怎么按队伍属性挑选？', answer: 'Healing Impact 通用治疗全队（2% HP/秒，引导 3 秒驱散自身负面）；Lightning Discharge 专治雷系队友；Water Rush 专治水系队友且每秒偷取敌人 2 点能量。', section: 'skills' },
+      { question: '栖息地与移动能力是什么？', answer: '官方基础形态列出栖息地为 Tideblossom Coast，移动能力为 Glow。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: 'Arc Surge 如何與 Spotlight Moment、Self-Destruction 疊乘雷系增益？', answer: '特性 Arc Surge 使獲得 Luminelle 技能增益的隊友額外獲得 20 秒 +12% 雷傷；Spotlight Moment 為雷系隊友提供 20 秒 +27% 普攻傷害與 +16% 破韌效率；固有技 Self-Destruction 生成 30 秒 +20% 雷傷電場。', section: 'traits' },
+      { question: '三條引導光束怎麼按隊伍屬性挑選？', answer: 'Healing Impact 通用治療全隊（2% HP/秒，引導 3 秒驅散自身負面）；Lightning Discharge 專治雷系隊友；Water Rush 專治水系隊友且每秒偷取敵人 2 點能量。', section: 'skills' },
+      { question: '棲息地與移動能力是什麼？', answer: '官方基礎形態列出棲息地為 Tideblossom Coast，移動能力為 Glow。', section: 'mobility' },
+    ],
+  },
+  '047': {
+    en: [
+      { question: 'How many Ice Debuff stacks do Biting Wind and Frost Tail Strike need?', answer: 'Biting Wind grants +15% Crit Rate against targets with more than 5 stacks of Ice Debuff, while Frost Tail Strike can consume 10 stacks for +85% extra damage. Build stacks with Ice Strikes (5 stacks) and Boomerang Blade before cashing out.', section: 'traits' },
+      { question: 'Why keep track of Boomerang Blade’s Energy drain?', answer: 'Boomerang Blade continuously consumes Energy while spinning to apply Ice Debuff stacks; press the skill again to recall it once you reach your target stack threshold.', section: 'skills' },
+      { question: 'Where is Glynsera’s habitat and mobility?', answer: 'Official Basic Form data lists Beast Fang Ridge as habitat and Hustle as mobility.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: 'Biting Wind 与 Frost Tail Strike 分别需要多少层冰霜异常（Ice Debuff）？', answer: '目标超过 5 层 Ice Debuff 时触发特性 Biting Wind（+15% 暴击率）；达到 10 层时可用 Frost Tail Strike 消耗 10 层打出 +85% 额外爆发。建议先用 Ice Strikes（直接叠 5 层）与 Boomerang Blade 铺层再引爆。', section: 'traits' },
+      { question: '使用 Boomerang Blade 时需要注意什么能耗机制？', answer: '冰刃在场旋转期间会持续消耗能量，叠够目标层数后再次按键收回，避免空转耗尽 EP。', section: 'skills' },
+      { question: '栖息地与移动能力记录？', answer: '官方基础形态列出栖息地为 Beast Fang Ridge，移动能力为 Hustle。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: 'Biting Wind 與 Frost Tail Strike 分別需要多少層冰霜異常（Ice Debuff）？', answer: '目標超過 5 層 Ice Debuff 時觸發特性 Biting Wind（+15% 暴擊率）；達到 10 層時可用 Frost Tail Strike 消耗 10 層打出 +85% 額外爆發。建議先用 Ice Strikes（直接疊 5 層）與 Boomerang Blade 鋪層再引爆。', section: 'traits' },
+      { question: '使用 Boomerang Blade 時需要注意什麼能耗機制？', answer: '冰刃在場旋轉期間會持續消耗能量，疊夠目標層數後再次按鍵收回，避免空轉耗盡 EP。', section: 'skills' },
+      { question: '棲息地與移動能力記錄？', answer: '官方基礎形態列出棲息地為 Beast Fang Ridge，移動能力為 Hustle。', section: 'habitats' },
+    ],
+  },
+  '003': {
+    en: [
+      { question: 'How do the three Kick skills differ on a successful dodge?', answer: 'All three grant brief invincibility and deal 120% damage on a dodge, but Fire Kick adds +20% DMG for 20s, Pebble Kick applies 8s Lockdown, and Lightning Kick applies 5s Paralysis. Match the kick to buffing vs crowd control.', section: 'skills' },
+      { question: 'When should you dump EP with Burn Breaker?', answer: 'At max charge, Burn Breaker consumes all remaining EP and adds +30% extra damage for every extra 10 EP spent—pair it with Fire Kick’s 20s +20% damage buff and Scorching Flames (+25% damage vs countered elements).', section: 'traits' },
+      { question: 'Where is Scorchhowl listed?', answer: 'Official Basic Form records list Beast Fang Ridge as habitat and Hustle as mobility.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: '三个踢技（Kick）在成功闪避后的收益区别是什么？', answer: '三者均带短暂无敌且闪避成功打 120% 伤害，但附加效果不同：Fire Kick 获 20 秒 +20% 增伤，Pebble Kick 附加 8 秒定身，Lightning Kick 附加 5 秒麻痹，按输出/控场需求选择。', section: 'skills' },
+      { question: 'Burn Breaker 什么时候蓄满倾泻能量收益最高？', answer: '满蓄力会消耗全部剩余 EP，每额外消耗 10 EP 提升 30% 伤害；建议先用 Fire Kick 触发 20 秒增伤，并对特性 Scorching Flames（对克制目标 +25% 伤害）生效的目标高 EP 收割。', section: 'traits' },
+      { question: '栖息地与移动能力记录？', answer: '官方基础形态列出栖息地为 Beast Fang Ridge，移动能力为 Hustle。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: '三個踢技（Kick）在成功閃避後的收益區別是什麼？', answer: '三者均帶短暫無敵且閃避成功打 120% 傷害，但附加效果不同：Fire Kick 獲 20 秒 +20% 增傷，Pebble Kick 附加 8 秒定身，Lightning Kick 附加 5 秒麻痺，按輸出／控場需求選擇。', section: 'skills' },
+      { question: 'Burn Breaker 什麼時候蓄滿傾瀉能量收益最高？', answer: '滿蓄力會消耗全部剩餘 EP，每額外消耗 10 EP 提升 30% 傷害；建議先用 Fire Kick 觸發 20 秒增傷，並對特性 Scorching Flames（對克制目標 +25% 傷害）生效的目標高 EP 收割。', section: 'traits' },
+      { question: '棲息地與移動能力記錄？', answer: '官方基礎形態列出棲息地為 Beast Fang Ridge，移動能力為 Hustle。', section: 'habitats' },
+    ],
+  },
+  '009': {
+    en: [
+      { question: 'How do you keep Air Superiority (+20% Crit Rate) active?', answer: 'Holding either Scream Splitter (+30% DMG for 15s on multi-hit) or Lightning Splitter (5s Paralysis on multi-hit) automatically transitions Cornet into the Fly state right after casting, activating Air Superiority immediately.', section: 'traits' },
+      { question: 'What is the difference between the three Tornado skills?', answer: 'Leaf Tornado absorbs puddles for +100% extra damage, Water Tornado drains 4 Energy per hit, and standard Tornado pulls targets inward. Equipping all three Movements also expands Avian Harmony Ensemble’s AoE.', section: 'skills' },
+      { question: 'What habitat and mobility does Cornet have?', answer: 'Official Basic Form records list The Argent Strait as habitat and Take Off as mobility.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: '如何无缝触发飞行态特性 Air Superiority（+20% 暴击率）？', answer: '长按施放 Scream Splitter（多段命中同一目标获 15 秒 +30% 增伤）或 Lightning Splitter（多段命中麻痹 5 秒），施放完毕会自动进入飞行状态，直接吃满 +20% 暴击率。', section: 'traits' },
+      { question: '三类龙卷与固有技有哪些特殊联动？', answer: 'Leaf Tornado 吸水洼 +100% 伤害、Water Tornado 每次命中扣敌 4 点能量；此外若装备全部三项 Movement 技能，固有技 Avian Harmony Ensemble 的光束范围会扩大。', section: 'skills' },
+      { question: '栖息地与移动能力记录？', answer: '官方基础形态列出栖息地为 The Argent Strait，移动能力为 Take Off。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: '如何無縫觸發飛行態特性 Air Superiority（+20% 暴擊率）？', answer: '長按施放 Scream Splitter（多段命中同一目標獲 15 秒 +30% 增傷）或 Lightning Splitter（多段命中麻痺 5 秒），施放完畢會自動進入飛行狀態，直接吃滿 +20% 暴擊率。', section: 'traits' },
+      { question: '三類龍捲與固有技有哪些特殊聯動？', answer: 'Leaf Tornado 吸水窪 +100% 傷害、Water Tornado 每次命中扣敵 4 點能量；此外若裝備全部三項 Movement 技能，固有技 Avian Harmony Ensemble 的光束範圍會擴大。', section: 'skills' },
+      { question: '棲息地與移動能力記錄？', answer: '官方基礎形態列出棲息地為 The Argent Strait，移動能力為 Take Off。', section: 'mobility' },
+    ],
+  },
+  '068': {
+    en: [
+      { question: 'How do you maintain Power of Fire (+30% DMG) while using Flaming Claws?', answer: 'Power of Fire requires more than 5 stacks of Fire Debuff, while both hits of Flaming Claws consume 2 stacks each (4 total) for +30% Might bonus damage. Open with Lava Breath or Hot Breath (each applies 8 stacks) so you stay above 5 stacks or quickly re-apply.', section: 'traits' },
+      { question: 'How do Fiery Charge and Gale Charge differ?', answer: 'Both dive and end Fly when cast airborne; Fiery Charge grants a 5% max HP shield for 10s on hit, while Gale Charge reflects incoming flying projectiles during the rush.', section: 'skills' },
+      { question: 'What mobility utility does Infergon provide?', answer: 'Mobility lists Bilateral; Basic Form habitats are not currently listed on the Wiki.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: '如何兼顾 Power of Fire（+30% 伤害）与 Flaming Claws 耗层？', answer: '特性要求目标高于 5 层火异常，而 Flaming Claws 两段各消耗 2 层（共耗 4 层）换取 30% Might 额外伤害。建议先用 Lava Breath 或固有技 Hot Breath（均一次性挂 8 层）起手再衔接两段爪击。', section: 'traits' },
+      { question: 'Fiery Charge 与 Gale Charge 怎么选？', answer: '两者在飞行中施放都会俯冲落地；Fiery Charge 命中提供 10 秒 5% 最大生命护盾，Gale Charge 则在冲锋期间反弹飞行投射物。', section: 'skills' },
+      { question: '移动能力与栖息地状态？', answer: '移动能力为 Bilateral；当前官方基础形态页面暂未列出栖息地。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: '如何兼顧 Power of Fire（+30% 傷害）與 Flaming Claws 耗層？', answer: '特性要求目標高於 5 層火異常，而 Flaming Claws 兩段各消耗 2 層（共耗 4 層）換取 30% Might 額外傷害。建議先用 Lava Breath 或固有技 Hot Breath（均一次性掛 8 層）起手再銜接兩段爪擊。', section: 'traits' },
+      { question: 'Fiery Charge 與 Gale Charge 怎麼選？', answer: '兩者在飛行中施放都會俯衝落地；Fiery Charge 命中提供 10 秒 5% 最大生命護盾，Gale Charge 則在衝鋒期間反彈飛行投射物。', section: 'skills' },
+      { question: '移動能力與棲息地狀態？', answer: '移動能力為 Bilateral；目前官方基礎形態頁面暫未列出棲息地。', section: 'mobility' },
+    ],
+  },
+  '025': {
+    en: [
+      { question: 'How do you trigger Stealth’s +30% BREAK efficiency fastest?', answer: 'Stealth builds Momentum up to 6 stacks on skill damage and doubles Momentum gain while tunneling, granting +30% BREAK efficiency for 20s at max stacks. Multi-hit skills like The Luminus Gust or Leaf Slash (5.5s) stack it quickly.', section: 'traits' },
+      { question: 'What sets Charged Blow and Verdant Beam apart?', answer: 'Charged Blow allows moving while charging before delivering 2 quick swings, whereas Verdant Beam ramps its Might upward on consecutive hits along the camera aim line.', section: 'skills' },
+      { question: 'Where is Shrubclaw found and what mobility does it carry?', answer: 'Official Basic Form records list Berylline Causeway as habitat and Tunnel as mobility.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: '如何最快叠满 Stealth 的 6 层 Momentum 获取 +30% 破韧效率？', answer: '技能造成伤害可叠 Momentum（掘地期间叠层翻倍），满 6 层获得 20 秒 +30% BREAK 效率；配合持续 5.5 秒的多段技能 The Luminus Gust 或 Leaf Slash 叠层最快。', section: 'traits' },
+      { question: 'Charged Blow 与 Verdant Beam 的输出特点区别？', answer: 'Charged Blow 支持移动蓄力并快速挥击两段，灵活性高；Verdant Beam 沿镜头方向持续扫射，连续命中会逐步提升 Might。', section: 'skills' },
+      { question: '栖息地与移动能力记录？', answer: '官方基础形态列出栖息地为 Berylline Causeway，移动能力为 Tunnel。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: '如何最快疊滿 Stealth 的 6 層 Momentum 取得 +30% 破韌效率？', answer: '技能造成傷害可疊 Momentum（掘地期間疊層翻倍），滿 6 層獲得 20 秒 +30% BREAK 效率；配合持續 5.5 秒的多段技能 The Luminus Gust 或 Leaf Slash 疊層最快。', section: 'traits' },
+      { question: 'Charged Blow 與 Verdant Beam 的輸出特點區別？', answer: 'Charged Blow 支援移動蓄力並快速揮擊兩段，靈活性高；Verdant Beam 沿鏡頭方向持續掃射，連續命中會逐步提升 Might。', section: 'skills' },
+      { question: '棲息地與移動能力記錄？', answer: '官方基礎形態列出棲息地為 Berylline Causeway，移動能力為 Tunnel。', section: 'habitats' },
+    ],
+  },
+  '026': {
+    en: [
+      { question: 'How does Geoclaw activate Frostbite Sunder (+35% BREAK)?', answer: 'Frostbite Sunder adds +35% BREAK against targets with more than 5 stacks of Ice Debuff. Build stacks using Basic Attacks and Icy Gravel Dance’s moving Ice Storm before committing BREAK bursts.', section: 'traits' },
+      { question: 'Which skills offer control and terrain utility?', answer: 'Ice Spikes can be cast while tunneling to freeze targets for 1s and dash out of the ground; Frost Slam creates a 5s ice wall in front.', section: 'skills' },
+      { question: 'What mobility ability is published for Geoclaw?', answer: 'Mobility lists Tunnel; Basic Form habitats are not currently listed on the Wiki.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: 'Geoclaw 如何触发 Frostbite Sunder 的 +35% 破韧加成？', answer: '目标超过 5 层 Ice Debuff 时触发 +35% BREAK。普攻与移动冰暴 Icy Gravel Dance 都能持续叠层，叠满后再集中破韧。', section: 'traits' },
+      { question: '技能组自带哪些控场与地形手段？', answer: 'Ice Spikes 可在掘地态直接施放并冻结目标 1 秒同时破土突进；Frost Slam 则在前方生成持续 5 秒的冰墙。', section: 'skills' },
+      { question: '移动能力与栖息地状态？', answer: '移动能力为 Tunnel；当前官方基础形态页面暂未列出栖息地。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: 'Geoclaw 如何觸發 Frostbite Sunder 的 +35% 破韌加成？', answer: '目標超過 5 層 Ice Debuff 時觸發 +35% BREAK。普攻與移動冰暴 Icy Gravel Dance 都能持續疊層，疊滿後再集中破韌。', section: 'traits' },
+      { question: '技能組自帶哪些控場與地形手段？', answer: 'Ice Spikes 可在掘地態直接施放並凍結目標 1 秒同時破土突進；Frost Slam 則在前方生成持續 5 秒的冰牆。', section: 'skills' },
+      { question: '移動能力與棲息地狀態？', answer: '移動能力為 Tunnel；目前官方基礎形態頁面暫未列出棲息地。', section: 'mobility' },
+    ],
+  },
+  'wiki-048': {
+    en: [
+      { question: 'How do Pinecone Marks feed Heavy Tail Strike vs Blazing Fist Barrage?', answer: 'Pinecone Bomb (and its Dark/Wind pinecone variants) applies the Pinecone Mark. Consuming that mark with Heavy Tail Strike adds +50% damage, launches, and stuns for 2.5s; consuming it with Blazing Fist Barrage empowers the next Basic Attack into Punch Rush (60 Might).', section: 'skills' },
+      { question: 'Why weave a Basic Attack after every skill?', answer: 'Raging Fire turns the next Basic Attack within 10s of any skill into the final-hit strike with Might boosted from 4 to 25—weaving one Basic Attack between skills maximizes trait uptime.', section: 'traits' },
+      { question: 'Where is Squashel’s published habitat?', answer: 'The official Basic Form record lists Blitzwood.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: '松果标记（Pinecone Mark）交给 Heavy Tail Strike 还是 Blazing Fist Barrage？', answer: '先用松果炸弹系列挂上【松果】标记：若需强控与击飞，用 Heavy Tail Strike 消耗标记（+50% 伤害并眩晕 2.5 秒）；若需爆发输出，用 Blazing Fist Barrage 消耗标记强化下次普攻为 60 Might 的 Punch Rush。', section: 'skills' },
+      { question: '为什么技能之间建议穿插一次普攻？', answer: '特性 Raging Fire 会让施放技能后 10 秒内的下一次普攻直接打出末段攻击，且 Might 从 4 跃升至 25，技能穿插普攻收益极高。', section: 'traits' },
+      { question: '官方记录的栖息地在哪里？', answer: '官方基础形态页面列出栖息地为 Blitzwood。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: '松果標記（Pinecone Mark）交給 Heavy Tail Strike 還是 Blazing Fist Barrage？', answer: '先用松果炸彈系列掛上【松果】標記：若需強控與擊飛，用 Heavy Tail Strike 消耗標記（+50% 傷害並暈眩 2.5 秒）；若需爆發輸出，用 Blazing Fist Barrage 消耗標記強化下次普攻為 60 Might 的 Punch Rush。', section: 'skills' },
+      { question: '為什麼技能之間建議穿插一次普攻？', answer: '特性 Raging Fire 會讓施放技能後 10 秒內的下一次普攻直接打出末段攻擊，且 Might 從 4 躍升至 25，技能穿插普攻收益極高。', section: 'traits' },
+      { question: '官方記錄的棲息地在哪裡？', answer: '官方基礎形態頁面列出棲息地為 Blitzwood。', section: 'habitats' },
+    ],
+  },
+  '022': {
+    en: [
+      { question: 'How does Witchin counter enemy shields and healing?', answer: 'Malice Burst cuts enemy shield gains by 44% for 20s, while Oozing Malice cuts enemy healing received by 44% for 20s—making Witchin a specialized anti-sustain Regen pick.', section: 'skills' },
+      { question: 'How do Prank and Euphoric Sonic Blast sustain EP?', answer: 'Every 18s, Prank makes the next skill apply 10s Curse so Dark Basic Attacks restore 0.4 EP per hit, while Euphoric Sonic Blast directly restores 10 Energy on cast.', section: 'traits' },
+      { question: 'What habitat and mobility are published for Witchin?', answer: 'Official Basic Form records list The Mistwoods as habitat and Luminous Seed as mobility.', section: 'habitats' },
+    ],
+    'zh-Hans': [
+      { question: 'Witchin 如何针对高护盾或高回复敌人？', answer: 'Malice Burst 使目标 20 秒内后续护盾量降低 44%，Oozing Malice 则使目标 20 秒内受治疗量降低 44%，是少见的双反制型回复/功能手。', section: 'skills' },
+      { question: '能量回复循环怎么运作？', answer: '特性 Prank 每 18 秒使下个技能附加 10 秒诅咒（暗系普攻命中每次回 0.4 EP），搭配直接回复 10 Energy 的 Euphoric Sonic Blast 维持循环。', section: 'traits' },
+      { question: '栖息地与移动能力记录？', answer: '官方基础形态列出栖息地为 The Mistwoods，移动能力为 Luminous Seed。', section: 'habitats' },
+    ],
+    'zh-Hant': [
+      { question: 'Witchin 如何針對高護盾或高回復敵人？', answer: 'Malice Burst 使目標 20 秒內後續護盾量降低 44%，Oozing Malice 則使目標 20 秒內受治療量降低 44%，是少見的雙反制型回復／功能手。', section: 'skills' },
+      { question: '能量回復循環怎麼運作？', answer: '特性 Prank 每 18 秒使下個技能附加 10 秒詛咒（暗系普攻命中每次回 0.4 EP），搭配直接回復 10 Energy 的 Euphoric Sonic Blast 維持循環。', section: 'traits' },
+      { question: '棲息地與移動能力記錄？', answer: '官方基礎形態列出棲息地為 The Mistwoods，移動能力為 Luminous Seed。', section: 'habitats' },
+    ],
+  },
+  '082': {
+    en: [
+      { question: 'How much EP can Bubbles restore at maximum stacks?', answer: 'Bubbles lasts 15s and stores up to 6 bubbles (1 per Water teammate skill inside the field, or filled instantly via Crazy Bubbles). Detonating all 6 restores 24 EP (4 EP each), plus +10 EP after absorbing a puddle created by trait Bubble (every 12s)—up to 34 EP in one burst.', section: 'skills' },
+      { question: 'What team buffs and enemy debuffs does Erlath provide?', answer: 'Crazy Bubbles raises teammate Water damage by 16% for 30s; Here Comes the Bubble slows enemies by 15% and cuts their EP recovery by 20% while speeding up allies by 15%.', section: 'traits' },
+      { question: 'Where is Erlath’s habitat and mobility?', answer: 'Official Basic Form records list Tideblossom Coast as habitat and Floaty Bubble as mobility.', section: 'mobility' },
+    ],
+    'zh-Hans': [
+      { question: 'Bubbles 引爆满层最多能回多少 EP？', answer: '气泡场最多存 6 个气泡（队友在场内放水技能各生 1 个，或用固有技 Crazy Bubbles 直接秒造 6 个）；引爆每个回 4 EP（共 24 EP），若吸收特性 Bubble（每 12 秒）生成的水洼再额外回 10 EP，单轮最高 34 EP。', section: 'skills' },
+      { question: '除了回能，Erlath 还提供哪些团队增益与干扰？', answer: 'Crazy Bubbles 附带 30 秒 +16% 全队水伤；Here Comes the Bubble 为范围队友提速 15%，同时降低敌人 15% 移速与 20% 能量恢复速率。', section: 'traits' },
+      { question: '栖息地与移动能力记录？', answer: '官方基础形态列出栖息地为 Tideblossom Coast，移动能力为 Floaty Bubble。', section: 'mobility' },
+    ],
+    'zh-Hant': [
+      { question: 'Bubbles 引爆滿層最多能回多少 EP？', answer: '氣泡場最多存 6 個氣泡（隊友在場內放水技能各生 1 個，或用固有技 Crazy Bubbles 直接秒造 6 個）；引爆每個回 4 EP（共 24 EP），若吸收特性 Bubble（每 12 秒）生成的水窪再額外回 10 EP，單輪最高 34 EP。', section: 'skills' },
+      { question: '除了回能，Erlath 還提供哪些團隊增益與干擾？', answer: 'Crazy Bubbles 附帶 30 秒 +16% 全隊水傷；Here Comes the Bubble 為範圍隊友提速 15%，同時降低敵人 15% 移速與 20% 能量恢復速率。', section: 'traits' },
+      { question: '棲息地與移動能力記錄？', answer: '官方基礎形態列出棲息地為 Tideblossom Coast，移動能力為 Floaty Bubble。', section: 'mobility' },
+    ],
+  },
 };

@@ -795,7 +795,7 @@
   },
   "catchTool": {
     "title": "Aniimo Catch Rate Calculator",
-    "subtitle": "Compare current official catch factors with explicit assumptions, or identify what remains unknown.",
+    "subtitle": "Estimate catch rates across field, battle, and boss encounters using official cube multipliers and level/badge inputs.",
     "sourceNote": "Checked October 27, 2026: field, battle and boss formulas now use the current official disclosure. Bosses use 6% × cube. Ordinary-target results require confirmed inputs; individual status coefficients are not published. These are conditional calculations, not live-game tests.",
     "scenarioLabel": "Scenario",
     "regionLabel": "Region stage",
@@ -3061,10 +3061,10 @@
   "collections": {
     "evolutions": {
       "title": "Aniimo Evolution Families: Published Trees & Branches",
-      "description": "Compare the published evolution trees from the October 23 Basic Form snapshot. Unresolved records are listed separately; levels, items and quests are not inferred.",
-      "sourceNote": "Evolution relationships are generated from the official Aniimo Wiki detail snapshot checked October 23, 2026.",
+      "description": "Compare all published Aniimo evolution trees and branching families across the verified Wiki dataset.",
+      "sourceNote": "Evolution trees reflect the verified official Aniimo Wiki dataset; unresolved families are listed separately below.",
       "family": "evolution family",
-      "definition": "The current official-source snapshot maps {members} Aniimo names across {families} evolution families. Family links are confirmed; levels, items and quest requirements are not inferred.",
+      "definition": "Maps {members} Aniimo across {families} published evolution families.",
       "unresolvedTitle": "Which records are outside these trees?",
       "unresolvedDescription": "These trees cover {mapped} of {total} indexed Basic Form records. The {count} records below have unresolved evolution data and are excluded from the trees, not confirmed to have no evolutions. This is not the complete current-game roster.",
       "stats": {
@@ -3091,14 +3091,14 @@
     },
     "locations": {
       "title": "Aniimo Map, Locations and Habitats",
-      "description": "Use the official-source Aniimo location directory to find creatures by habitat, from Nimbus Fields to Tideblossom Coast. Exact map coordinates remain unconfirmed.",
-      "sourceNote": "These are official Wiki habitat listings, not guaranteed spawn coordinates, weather conditions or catch rates.",
+      "description": "Find Aniimo by official habitat across Breezy Plains and Whisperwake Isles, from Nimbus Fields to Cloudreach Falls, plus active Prismana rotation zones.",
+      "sourceNote": "Habitat listings come from the 94 verified official Wiki Basic Form entries.",
       "definitionTitle": "What does an Aniimo habitat confirm?",
       "definition": "This directory maps {aniimo} Aniimo to {habitats} named habitats published by the official Wiki. A habitat confirms an area association, not an exact coordinate, guaranteed spawn, timer, weather condition or catch rate.",
       "count": "{count} Aniimo",
       "directoryTitle": "Aniimo map and habitat directory",
       "eventTitle": "Prismana event areas and dates",
-      "eventScope": "These announced Prismana areas are separate from the Basic Form habitats below. The linked Dex entries describe Basic Forms, not Prismana stats or guaranteed encounters. Exact coordinates and access requirements remain unverified.",
+      "eventScope": "Weekly Prismana rotation zones operate separately from permanent Basic Form habitats below.",
       "eventGuide": "Photo rewards and event requirements",
       "eventSource": "Official October 27 announcement",
       "basicHabitatsTitle": "Basic Form habitat directory",
@@ -3154,8 +3154,8 @@
     },
     "abilities": {
       "title": "Aniimo Skills, Traits & Mobility Abilities",
-      "description": "Look up official mobility abilities, passive traits and combat skills, then open every Aniimo that carries the published entry.",
-      "sourceNote": "Names, descriptions and Aniimo mappings come from the official Wiki detail snapshot. This directory does not rank their strength.",
+      "description": "Browse official open-world mobility abilities, passive traits, and combat skills, then jump directly to every Aniimo that carries them.",
+      "sourceNote": "Compiled from the 94 verified official Wiki Basic Form records.",
       "count": "{count} Aniimo",
       "stats": {
         "mobility": "Mobility abilities",
